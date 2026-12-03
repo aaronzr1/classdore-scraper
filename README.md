@@ -2,6 +2,8 @@
 
 Scrapes course information from Vanderbilt University's course catalog and uploads it to Redis.
 
+The active term is **Spring 2027 (`termCode=1080`)**, configured in `pipeline_config.py`. Listing discovery explicitly requests that term; detail refreshes reject an empty or different-term baseline. Uploads reject wrong-term records, preserve existing Spring 2027 records when individual detail requests fail, and remove course keys for other terms. No database flush is used.
+
 ## File Structure
 
 - `scraper.py` - Entry point with CLI arguments
@@ -30,7 +32,7 @@ python scraper.py -c 8 -b 500
 
 GitHub Actions schedules `.github/workflows/scrape.yml` from `main`. Each run checks out `data-pipeline` and syncs code from `main`, preserving the latest committed `data/`:
 
-- **Daily full scrape** at **3:30 AM America/Chicago** — discovers listings, merges newly found courses into the saved listing set, then refreshes details. The timezone follows Central daylight/standard time automatically (08:30 UTC in summer, 09:30 UTC in winter).
+- **Daily full scrape** at **3:30 AM America/Chicago** — discovers Spring 2027 listings, replaces the saved listing set after successful discovery, then refreshes details. Empty, wrong-term, or failed discovery preserves the previous listing file and fails the run. The timezone follows Central daylight/standard time automatically (08:30 UTC in summer, 09:30 UTC in winter).
 - **Hourly delta scrape** at **minute 17** — refreshes details for all known listings, without repeating listing discovery. This uses the listing set saved by the latest successful full scrape.
 
 Runs are serialized so scrapes do not overlap or overwrite each other's data. Waiting runs are queued, including the daily full scrape. GitHub can delay scheduled runs; the triggering cron expression determines the scrape mode regardless of the actual start time. There is no additional random delay.
@@ -38,6 +40,8 @@ Runs are serialized so scrapes do not overlap or overwrite each other's data. Wa
 Manual runs perform a full scrape by default; select `details_only` for a delta run. `skip_scrape`, `skip_upload`, and `skip_commit` independently disable those steps. Reserve full runs for the overnight window when possible to minimize traffic.
 
 After scraping, the workflow uploads results to Redis and commits `data/` to the `data-pipeline` branch.
+
+Redis uploads skip unchanged fields by default and replace the compressed serving snapshot atomically. An upload failure leaves the previous snapshot available. For a future term rollover, update the term code, year, and season together in `pipeline_config.py`, then complete a full scrape before resuming delta runs; changing only the term codes on old course IDs is not a valid migration.
 
 Dependencies are installed into `.venv` with `uv`. To run the workflow regression tests locally:
 
