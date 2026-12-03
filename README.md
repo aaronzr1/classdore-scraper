@@ -28,12 +28,24 @@ python scraper.py -c 8 -b 500
 
 ## Scheduling (GitHub Actions)
 
-All scraping runs via GitHub Actions (`.github/workflows/scrape.yml`) on the `data-pipeline` branch:
+GitHub Actions schedules `.github/workflows/scrape.yml` from `main`. Each run checks out `data-pipeline` and syncs code from `main`, preserving the latest committed `data/`:
 
-- **Daily full scrape** at 3:30 AM CT (8:30 UTC) — regenerates listings, then scrapes details
-- **Hourly delta scrape** — scrapes details only using existing listings (with a random delay to spread load)
+- **Daily full scrape** at **3:30 AM America/Chicago** — discovers listings, merges newly found courses into the saved listing set, then refreshes details. The timezone follows Central daylight/standard time automatically (08:30 UTC in summer, 09:30 UTC in winter).
+- **Hourly delta scrape** at **minute 17** — refreshes details for all known listings, without repeating listing discovery. This uses the listing set saved by the latest successful full scrape.
+
+Runs are serialized so scrapes do not overlap or overwrite each other's data. Waiting runs are queued, including the daily full scrape. GitHub can delay scheduled runs; the triggering cron expression determines the scrape mode regardless of the actual start time. There is no additional random delay.
+
+Manual runs perform a full scrape by default; select `details_only` for a delta run. `skip_scrape`, `skip_upload`, and `skip_commit` independently disable those steps. Reserve full runs for the overnight window when possible to minimize traffic.
 
 After scraping, the workflow uploads results to Redis and commits `data/` to the `data-pipeline` branch.
+
+Dependencies are installed into `.venv` with `uv`. To run the workflow regression tests locally:
+
+```bash
+uv venv
+uv pip install --python .venv/bin/python -r requirements-dev.txt
+.venv/bin/python -m unittest discover -s tests -v
+```
 
 ## Data Files
 

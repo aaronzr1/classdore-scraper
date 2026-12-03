@@ -2,7 +2,8 @@ name: Scrape data, upload to redis, and push (data-pipeline)
 
 on:
   schedule:
-    - cron: "30 8 * * *"  # 3:30 AM CT → 8:30 UTC (full scrape)
+    - cron: "30 3 * * *"  # 3:30 AM Central, including daylight saving time
+      timezone: "America/Chicago"
     - cron: "17 * * * *"  # Every hour at minute 17 (delta scrape)
   workflow_dispatch:
     inputs:
@@ -27,6 +28,13 @@ on:
         type: boolean
         default: false
 
+# Serialize readers/writers of data-pipeline, and never replace a waiting full
+# scrape with an hourly run. Checkout happens after the run acquires this lock.
+concurrency:
+  group: data-pipeline
+  cancel-in-progress: false
+  queue: max
+
 jobs:
   scrape-data:
     runs-on: ubuntu-latest
@@ -39,14 +47,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GH_PAT }} # personal access token with repo write access
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Install deps
-        run: pip install -r requirements.txt
 
       - name: Set Git identity
         run: |
@@ -69,6 +69,19 @@ jobs:
             echo "No changes to merge"
           fi
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Install deps
+        run: |
+          uv venv
+          uv pip install --python .venv/bin/python -r requirements.txt
+
       - name: Delete data.json (debug)
         if: inputs.delete_data_json
         run: |
@@ -79,41 +92,40 @@ jobs:
             echo "data/data.json does not exist"
           fi
 
-      - name: Determine scrape type and add random delay
+      - name: Determine scrape type
         id: scrape_type
+        if: ${{ !inputs.skip_scrape }}
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          DETAILS_ONLY: ${{ inputs.details_only }}
         run: |
-          HOUR=$(date -u +%H)
-          MINUTE=$(date -u +%M)
-          if [ "$HOUR" = "08" ] && [ "$MINUTE" = "30" ]; then
-            echo "Running full scrape (scheduled 3:30 AM CT)"
-            echo "is_delta=false" >> $GITHUB_OUTPUT
-          else
+          # Use the triggering schedule, not the runner's (possibly delayed) clock.
+          if [ "$DETAILS_ONLY" = "true" ] || { [ "$EVENT_NAME" = "schedule" ] && [ "$EVENT_SCHEDULE" = "17 * * * *" ]; }; then
             echo "Running delta scrape (hourly)"
-            echo "is_delta=true" >> $GITHUB_OUTPUT
-            # Random delay between 0-20 minutes (0-1200 seconds)
-            DELAY=$((RANDOM % 1201))
-            echo "Adding random delay of $DELAY seconds (~$((DELAY / 60)) minutes)"
-            sleep $DELAY
+            echo "is_delta=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Running full scrape (daily at 3:30 AM Central or manually requested)"
+            echo "is_delta=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Run scraper
-        if: steps.check_upload_only.outputs.skip == 'false' && !inputs.skip_scrape
+        if: ${{ !inputs.skip_scrape }}
         run: |
-          if [ "${{ inputs.details_only }}" = "true" ]; then
-            echo "Running details-only scrape (using existing course_listings.json)"
-            python scraper.py -d
-          elif [ "${{ steps.scrape_type.outputs.is_delta }}" = "true" ]; then
+          if [ "${{ steps.scrape_type.outputs.is_delta }}" = "true" ]; then
             echo "Running delta scrape (using existing course_listings.json)"
-            python scraper.py -d
+            .venv/bin/python scraper.py -d
           else
             echo "Running full scrape (listings + details)"
-            python scraper.py
+            .venv/bin/python scraper.py
           fi
 
       - name: Check if data.json has changes
         id: check_data_changes
         run: |
-          if git diff --quiet -- data/data.json; then
+          # Stage first so newly created files are detected as well as edits.
+          git add -- data/course_listings.json data/data.json
+          if git diff --cached --quiet -- data/data.json; then
             echo "No changes detected in data/data.json"
             echo "has_changes=false" >> $GITHUB_OUTPUT
           else
@@ -123,12 +135,14 @@ jobs:
 
       - name: Upload to Redis
         if: steps.check_data_changes.outputs.has_changes == 'true' && !inputs.skip_upload
-        run: python upload_to_redis.py data/data.json
+        run: .venv/bin/python upload_to_redis.py data/data.json
 
       - name: Commit and push (data-pipeline branch)
         if: ${{ !inputs.skip_commit }}
         run: |
-          git add data/course_listings.json
-          git add data/data.json
-          git commit -m "Automated output for $(date -u +"%Y-%m-%d %H:%M:%S UTC")" || echo "No changes"
-          git push origin data-pipeline
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Automated output for $(date -u +"%Y-%m-%d %H:%M:%S UTC")"
+            git push origin data-pipeline
+          fi
