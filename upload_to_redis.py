@@ -6,7 +6,49 @@ from redis.commands.search.field import TextField, NumericField, TagField
 from redis.commands.search.indexDefinition import IndexDefinition, IndexType
 from pipeline_config import TARGET_TERM_CODE, is_target_course, validate_courses
 
-BATCH_SIZE = 500
+BATCH_SIZE = 100
+OOM_RETRY_DELAYS = (2, 4, 8, 16, 30, 30)
+
+
+def write_course_batch(r, courses):
+    """Retry only OOM-rejected, idempotent writes after allowing index GC to run."""
+    pending = list(courses)
+    for attempt in range(len(OOM_RETRY_DELAYS) + 1):
+        if not pending:
+            return
+        pipe = r.pipeline(transaction=False)
+        for course in pending:
+            pipe.json().set(f"course:{course['id']}", "$", course)
+        results = pipe.execute(raise_on_error=False)
+        failed = []
+        for course, result in zip(pending, results, strict=True):
+            if isinstance(result, redis.exceptions.OutOfMemoryError):
+                failed.append(course)
+            elif isinstance(result, Exception):
+                raise result
+        if not failed:
+            return
+        if attempt == len(OOM_RETRY_DELAYS):
+            raise redis.exceptions.OutOfMemoryError(
+                f"Redis still cannot fit {len(failed)} course updates after bounded retries"
+            )
+        delay = OOM_RETRY_DELAYS[attempt]
+        print(f"Redis memory limit: retrying {len(failed)} rejected writes after {delay}s for index GC", flush=True)
+        time.sleep(delay)
+        pending = failed
+
+
+def write_snapshot(r, compressed):
+    for attempt in range(len(OOM_RETRY_DELAYS) + 1):
+        try:
+            r.set("courses:all:compressed", compressed)
+            return
+        except redis.exceptions.OutOfMemoryError:
+            if attempt == len(OOM_RETRY_DELAYS):
+                raise
+            delay = OOM_RETRY_DELAYS[attempt]
+            print(f"Redis memory limit: retrying snapshot after {delay}s for index GC", flush=True)
+            time.sleep(delay)
 
 def create_index(r: redis.Redis):
     try:
@@ -90,7 +132,7 @@ def upload_courses(r: redis.Redis, courses, skip_unchanged=True):
     # Free obsolete-term storage before adding/updating current-term documents.
     prune_other_terms(r)
 
-    pipe = r.pipeline(transaction=False)
+    pending_courses = []
     count = 0
 
     new_courses = 0
@@ -111,32 +153,23 @@ def upload_courses(r: redis.Redis, courses, skip_unchanged=True):
             existing = r.exists(key)
 
         if not existing:
-            pipe.json().set(key, "$", course, nx=True)
+            pending_courses.append(course)
             new_courses += 1
+        elif skip_unchanged and existing == course:
+            skipped_courses += 1
         else:
-            if not skip_unchanged:
-                # Replace entire document with one command (much more efficient)
-                pipe.json().set(key, "$", course)
-                updated_courses += 1
-            else:
-                # Update only changed fields - we have the full existing data
-                updated = False
-                for field, new_val in course.items():
-                    old_val = existing.get(field)
-                    if old_val != new_val:
-                        pipe.json().set(key, f"$.{field}", new_val)
-                        updated = True
-                if updated:
-                    updated_courses += 1
-                else:
-                    skipped_courses += 1
+            # Each JSON write reindexes the document. One complete replacement
+            # avoids reindexing once per changed field and accumulating garbage.
+            pending_courses.append(course)
+            updated_courses += 1
 
         count += 1
         pbar.update(1)
 
-        if count % BATCH_SIZE == 0 or count == len(merged_courses):
+        if len(pending_courses) >= BATCH_SIZE or count == len(merged_courses):
             batch_start = time.time()
-            pipe.execute()
+            write_course_batch(r, pending_courses)
+            pending_courses = []
             batch_end = time.time()
             elapsed = batch_end - start_time
             batch_time = batch_end - batch_start
@@ -149,7 +182,7 @@ def upload_courses(r: redis.Redis, courses, skip_unchanged=True):
 
     compressed = base64.b64encode(zlib.compress(json.dumps(merged_courses).encode()))
     # SET replaces atomically; a rejected write must not erase the serving snapshot.
-    r.set("courses:all:compressed", compressed)
+    write_snapshot(r, compressed)
 
     total_elapsed = time.time() - start_time
     print(f"\nAll courses uploaded in {total_elapsed:.1f} seconds")
@@ -160,7 +193,7 @@ def main():
     parser = argparse.ArgumentParser(description="Upload course data to Redis with optional skip-unchanged")
     parser.add_argument("data_file", help="Path to JSON data file")
     parser.add_argument("--skip-unchanged", action=argparse.BooleanOptionalAction, default=True,
-                        help="Skip unchanged fields (enabled by default)")
+                        help="Skip unchanged courses (enabled by default)")
     args = parser.parse_args()
 
     # Load environment variables from .env
