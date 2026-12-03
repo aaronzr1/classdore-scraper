@@ -10534,7 +10534,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "36",
-        "enrolled": "36",
+        "enrolled": "35",
         "wl_capacity": "15",
         "wl_occupied": "1",
         "attributes": [
@@ -11111,7 +11111,7 @@
         "session": "Regular Academic Session",
         "dates": "1/11/27 - 4/26/27",
         "requirements": "",
-        "description": "Theories and practices for addressing ambiguous, real-world challenges with design thinking; observation; problem framing; ideation; prototyping; iterative testing; interdisciplinary teamwork on a sustained project. Emphasis on core design literacy and creative confidence applicable across sectors-engineering, business, social impact-and preparation for advanced coursework. Serves as repeat credit for ENGM 3890-01 in Spring 2026 and ENGM 3890-02 in Fall 2025. [3]",
+        "description": "Theories and practices for addressing ambiguous, real-world challenges with design thinking; observation; problem framing; ideation; prototyping; iterative testing; interdisciplinary teamwork on a sustained project. Emphasis on core design literacy and creative confidence applicable across sectors\u00bfengineering, business, social impact\u00bfand preparation for advanced coursework. Serves as repeat credit for ENGM 3890-01 in Spring 2026 and ENGM 3890-02 in Fall 2025. [3]",
         "notes": null,
         "status": "Open",
         "capacity": "30",
@@ -25395,7 +25395,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -94575,9 +94575,9 @@
         "notes": "Travel embedded course during Spring Break to Porto and Lisbon in Portugal. Structural theory and analysis of historic structures with a hands-on lab component. History of structural innovations and relationships of architects and structural engineers. Material durability of structures. Current innovations such as adapting old buildings for modern usage and using new materials. You must register through YES and will be placed on a waitlist. You must also apply to the course using the application at this link : https://forms.gle/c8148SxAPbpJTApJ8. If you are accepted into the class, you will be removed from the waitlist and offered enrollment. If you accept that enrollment, you will be charged a non-refundable program fee of $4,800. If you are eligible for financial aid, your aid package will be increased to cover the cost of this program fee. Valid passport and ability to travel internationally to Spain is a requirement for this course.",
         "status": "Wait list",
         "capacity": "0",
-        "enrolled": "0",
+        "enrolled": "5",
         "wl_capacity": "50",
-        "wl_occupied": "32",
+        "wl_occupied": "29",
         "attributes": [
             "Additional fees associated with travel/accomodatn",
             "Travel: Travel Fee Applies",
@@ -124911,7 +124911,7 @@
         "capacity": "90",
         "enrolled": "87",
         "wl_capacity": "40",
-        "wl_occupied": "13",
+        "wl_occupied": "12",
         "attributes": [
             "Eligible for Communication of Science and Tech",
             "Eligible for Data Science Minor"
@@ -156216,7 +156216,7 @@
         "capacity": "130",
         "enrolled": "128",
         "wl_capacity": "25",
-        "wl_occupied": "12",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -156466,7 +156466,7 @@
         "capacity": "130",
         "enrolled": "130",
         "wl_capacity": "25",
-        "wl_occupied": "19",
+        "wl_occupied": "17",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -157124,7 +157124,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "10",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -157488,7 +157488,7 @@
         "capacity": "25",
         "enrolled": "24",
         "wl_capacity": "15",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -157609,7 +157609,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "15",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -159719,7 +159719,7 @@
         "capacity": "96",
         "enrolled": "96",
         "wl_capacity": "12",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": null,
         "meeting_days": [
             "W"
@@ -160639,10 +160639,10 @@
         "wl_occupied": "0",
         "attributes": null,
         "meeting_days": [
-            "R"
+            "T"
         ],
         "meeting_times": [
-            "09:00a - 11:50a"
+            "01:00p - 03:50p"
         ],
         "meeting_dates": [
             "1/11/27-4/26/27"
@@ -171087,7 +171087,7 @@
         "notes": "MBA and MAccV only",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "8",
+        "enrolled": "7",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -174033,14 +174033,16 @@
         "session": "Regular Academic Session",
         "dates": "1/11/27 - 4/26/27",
         "requirements": "Prerequisite: IDS 2300",
-        "description": "Application of design thinking to an external sponsor's challenge; interdisciplinary teamwork; research; idea generation and refinement; prototyping; solution testing; final presentation to sponsor. Simulated industry project environment. Builds on skills from IDS 2300 Design Discovery. Emphasis on applied problem-solving in corporate and organizational contexts with measurable stakeholder impact. Prerequisite: IDS 2300. [3]",
+        "description": "Application of design thinking to an external sponsor\u00bfs challenge; interdisciplinary teamwork; research; idea generation and refinement; prototyping; solution testing; final presentation to sponsor. Simulated industry project environment. Builds on skills from IDS 2300 Design Discovery. Emphasis on applied problem-solving in corporate and organizational contexts with measurable stakeholder impact. Prerequisite: IDS 2300. [3]\u00bf\u00bf",
         "notes": null,
         "status": "Cancelled Section",
         "capacity": "30",
         "enrolled": "0",
         "wl_capacity": "20",
         "wl_occupied": "0",
-        "attributes": null,
+        "attributes": [
+            "Immersion: Exp. or Culm. (Instructor guidance)"
+        ],
         "meeting_days": [],
         "meeting_times": [],
         "meeting_dates": [],
@@ -192815,7 +192817,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "10",
+        "enrolled": "9",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -194964,7 +194966,7 @@
         "notes": "SPED 8810 is only for Professional students",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "3",
         "wl_occupied": "0",
         "attributes": null,
@@ -195079,11 +195081,11 @@
         "requirements": "",
         "description": "Initial course in the use of single case research methodology within special education. Overview of behavioral measurement, single case research designs, and methods of data analysis. Critical analysis of research articles. Development of a single case research proposal is required. [3]",
         "notes": "SPED 8810 is only for Professional students",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "18",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "5",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": null,
         "meeting_days": [
             "W"
@@ -217953,7 +217955,7 @@
         "notes": "This section is for MSN, PMC and DNP students only. Students can self-enroll in any open section.",
         "status": "Open",
         "capacity": "42",
-        "enrolled": "38",
+        "enrolled": "39",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
