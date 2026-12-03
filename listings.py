@@ -6,6 +6,8 @@ import json
 from datetime import datetime
 from bs4 import BeautifulSoup
 from tqdm.asyncio import tqdm
+from urllib.parse import urlencode
+from pipeline_config import TARGET_TERM_CODE
 
 def find_total_records(soup):
     """
@@ -19,13 +21,13 @@ def find_total_records(soup):
     """
     script_tag = soup.find('script', string=re.compile('totalRecords'))
 
-    total_records = 0
     if script_tag:
         match = re.search(r'totalRecords\s*:\s*(\d+)', script_tag.string)
-        if match: 
-            total_records = int(match.group(1))
-    
-    return total_records
+        if match:
+            return int(match.group(1))
+    if soup.get_text(" ", strip=True) == "No classes found.":
+        return 0
+    raise ValueError("Invalid catalog response: missing totalRecords")
 
 async def fetch(url):
     """
@@ -39,8 +41,14 @@ async def fetch(url):
     """
     # Create a new session context for this specific search to maintain state
     async with aiohttp.ClientSession() as search_session:
+        # The listing search ignores termCode query parameters. Set the term in
+        # this session using the same endpoint as the catalog's term selector.
+        async with search_session.get(term_selection_url()) as response:
+            response.raise_for_status()
+            await response.read()
         # First, get the initial search URL
         async with search_session.get(url) as response:
+            response.raise_for_status()
             content = await response.read()
 
         total_records = find_total_records(BeautifulSoup(content, "lxml"))
@@ -54,6 +62,7 @@ async def fetch(url):
         # Fetch additional pages SEQUENTIALLY using the same session
         for i in range(additional_pages):
             async with search_session.get(page_url + str(i + 2)) as add_response:
+                add_response.raise_for_status()
                 content += await add_response.read()
 
         soup = BeautifulSoup(content, "lxml")
@@ -75,6 +84,8 @@ def scrape_listings_for_keyword(soup, keyword, retry_attempt=0):
             term_code = onclick_text.split("termCode : '")[1].split("'")[0]
 
         if class_number and term_code:
+            if term_code != TARGET_TERM_CODE:
+                raise ValueError(f"Catalog returned term {term_code}; expected {TARGET_TERM_CODE}")
             new_data.append({
                 'classNumber': class_number,
                 'termCode': term_code,
@@ -86,27 +97,31 @@ def scrape_listings_for_keyword(soup, keyword, retry_attempt=0):
     return new_data
 
 def update_course_listings(new_data):
-    # load existing data
-    try:
-        with open('data/course_listings.json', 'r') as file:
-            existing_data = json.load(file)
-    except FileNotFoundError:
-        existing_data = []
-
-    # duplicate detection
-    existing_set = set((entry["classNumber"], entry["termCode"]) for entry in existing_data)
-
-    # add unique entries
+    # A completed full discovery replaces the baseline; never accumulate old terms.
+    if not new_data or any(entry['termCode'] != TARGET_TERM_CODE for entry in new_data):
+        raise ValueError(f"Refusing empty or wrong-term listings; expected {TARGET_TERM_CODE}")
+    unique = {}
     for entry in new_data:
         pair = (entry["classNumber"], entry["termCode"])
-        if pair not in existing_set:
-            existing_data.append(entry)
-            existing_set.add(pair)
+        unique.setdefault(pair, entry)
 
     # ensure data directory exists
     os.makedirs('data', exist_ok=True)
-    with open('data/course_listings.json', 'w') as file:
-        json.dump(existing_data, file, indent=4)
+    with open('data/course_listings.json.tmp', 'w') as file:
+        json.dump(sorted(unique.values(), key=lambda entry: entry['classNumber']), file, indent=4)
+    os.replace('data/course_listings.json.tmp', 'data/course_listings.json')
+
+
+def listing_search_url(keyword):
+    return "https://more.app.vanderbilt.edu/more/SearchClassesExecute!search.action?" + urlencode(
+        {"keywords": keyword}
+    )
+
+
+def term_selection_url():
+    return "https://more.app.vanderbilt.edu/more/SelectTerm!selectTerm.action?" + urlencode(
+        {"selectedTermCode": TARGET_TERM_CODE}
+    )
 
 async def process_keyword(url, addon, session, semaphore, retry_attempt=0):
     """Process a single keyword with rate limiting. Returns (scraped data, success status, url, addon)."""
@@ -126,8 +141,6 @@ async def iterate_keywords(max_concurrent=10):
     Parameters:
     max_concurrent (int): Maximum number of concurrent requests (default: 10)
     """
-    base_url = "https://more.app.vanderbilt.edu/more/SearchClassesExecute!search.action?keywords="
-
     edges = [100, 110, 385, 799, 850, 899] # keywords that have over 300 entries (gets truncated)
     # skip *999 series since it's mostly phd dissertation research (7999, 8999, 9999 have 300+ each)
 
@@ -140,7 +153,7 @@ async def iterate_keywords(max_concurrent=10):
             addons = [f"{i:03d}"]
 
         for addon in addons:
-            url = base_url + addon
+            url = listing_search_url(addon)
             urls_and_addons.append((url, addon))
 
     # Create semaphore for rate limiting
@@ -149,6 +162,7 @@ async def iterate_keywords(max_concurrent=10):
     # Collect all results in memory and track failures
     all_new_data = []
     failed_items = []
+    remaining_failures = []
 
     # Create aiohttp session
     async with aiohttp.ClientSession() as session:
@@ -179,7 +193,11 @@ async def iterate_keywords(max_concurrent=10):
                 all_new_data.extend(data)
                 if not success:
                     print(f"Retry also failed for keyword '{addon}'")
+                    remaining_failures.append(addon)
+
+    if remaining_failures:
+        raise RuntimeError(f"Discovery incomplete for {len(remaining_failures)} keywords; preserving previous listings")
 
     # Write all results once at the end
     print("Writing course listings to file...")
-    update_course_listings(all_new_data) 
+    update_course_listings(all_new_data)

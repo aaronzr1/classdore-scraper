@@ -1,9 +1,10 @@
-import os, time, argparse, json, zlib, base64
+import os, time, argparse, json, zlib, base64, re
 import redis
 from tqdm import tqdm
 from dotenv import load_dotenv
 from redis.commands.search.field import TextField, NumericField, TagField
 from redis.commands.search.indexDefinition import IndexDefinition, IndexType
+from pipeline_config import TARGET_TERM_CODE, is_target_course, validate_courses
 
 BATCH_SIZE = 500
 
@@ -52,18 +53,31 @@ def create_index(r: redis.Redis):
             print("Index already exists, skipping creation.")
         else:
             raise
+def prune_other_terms(r: redis.Redis):
+    """Discard only course documents for other terms; keep the current term/index."""
+    stale = []
+    for key in r.scan_iter(match="course:*", count=BATCH_SIZE):
+        name = key.decode() if isinstance(key, bytes) else key
+        match = re.fullmatch(r"course:cn\d+tc(\d+)", name)
+        if match and match[1] != TARGET_TERM_CODE:
+            stale.append(key)
+    removed = 0
+    for start in range(0, len(stale), BATCH_SIZE):
+        removed += r.delete(*stale[start:start + BATCH_SIZE])
+    print(f"Removed {removed} course keys outside term {TARGET_TERM_CODE}")
+
+
 def upload_courses(r: redis.Redis, courses, skip_unchanged=True):
+    # Validate before any deletion or write, including when invoked outside CI.
+    validate_courses(courses)
     # Merge with existing compressed data to avoid losing data from failed scrapes
     existing_courses = {}
-    try:
-        compressed = r.get("courses:all:compressed")
-        if compressed:
-            decompressed = zlib.decompress(base64.b64decode(compressed))
-            existing_data = json.loads(decompressed.decode())
-            existing_courses = {c["id"]: c for c in existing_data}
-            print(f"Loaded {len(existing_courses)} existing courses from Redis for merging")
-    except Exception as e:
-        print(f"No existing compressed data found or error loading: {e}")
+    compressed = r.get("courses:all:compressed")
+    if compressed:
+        decompressed = zlib.decompress(base64.b64decode(compressed))
+        existing_data = json.loads(decompressed.decode())
+        existing_courses = {c["id"]: c for c in existing_data if is_target_course(c)}
+        print(f"Loaded {len(existing_courses)} existing current-term courses from Redis for merging")
 
     # Merge: new data overwrites existing entries with same ID
     for course in courses:
@@ -72,6 +86,9 @@ def upload_courses(r: redis.Redis, courses, skip_unchanged=True):
     # Use merged data for upload
     merged_courses = list(existing_courses.values())
     print(f"Uploading {len(merged_courses)} total courses ({len(courses)} from file, {len(merged_courses) - len(courses)} preserved from Redis)")
+
+    # Free obsolete-term storage before adding/updating current-term documents.
+    prune_other_terms(r)
 
     pipe = r.pipeline(transaction=False)
     count = 0
@@ -131,8 +148,7 @@ def upload_courses(r: redis.Redis, courses, skip_unchanged=True):
     pbar.close()
 
     compressed = base64.b64encode(zlib.compress(json.dumps(merged_courses).encode()))
-    # Delete old data first to avoid OOM during rename
-    r.delete("courses:all:compressed")
+    # SET replaces atomically; a rejected write must not erase the serving snapshot.
     r.set("courses:all:compressed", compressed)
 
     total_elapsed = time.time() - start_time
@@ -143,7 +159,8 @@ def upload_courses(r: redis.Redis, courses, skip_unchanged=True):
 def main():
     parser = argparse.ArgumentParser(description="Upload course data to Redis with optional skip-unchanged")
     parser.add_argument("data_file", help="Path to JSON data file")
-    parser.add_argument("--skip-unchanged", action="store_true", help="Skip unchanged fields (only update changed fields)")
+    parser.add_argument("--skip-unchanged", action=argparse.BooleanOptionalAction, default=True,
+                        help="Skip unchanged fields (enabled by default)")
     args = parser.parse_args()
 
     # Load environment variables from .env
@@ -151,12 +168,11 @@ def main():
     redis_url = os.getenv("REDIS_URL", "redis://localhost:6379")
     r = redis.Redis.from_url(redis_url)
 
-    # Clear all data from Redis (comment out if you want to update existing data)
-    # r.flushall()
-
     # Load course data
     with open(args.data_file, "r", encoding="utf-8") as f:
         courses = json.load(f)
+
+    validate_courses(courses)
 
     # Ensure numeric fields are ints
     for c in courses:

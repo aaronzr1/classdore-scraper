@@ -6,6 +6,7 @@ import asyncio
 from bs4 import BeautifulSoup
 from tqdm.asyncio import tqdm
 from datetime import datetime
+from pipeline_config import TARGET_TERM_CODE, is_target_course
 
 def extract_class_details(soup):
     header = soup.find("h1").text.strip()
@@ -172,10 +173,13 @@ async def process_listing(listing, session, semaphore, save_failed_html=False):
         await asyncio.sleep(0.3)  # Small delay to avoid rate limiting
         try:
             async with session.get(url) as response:
+                response.raise_for_status()
                 html = await response.text()
 
             soup = BeautifulSoup(html, 'lxml')
             current_data = scrape_course_details(soup, listing['termCode'])
+            if not is_target_course(current_data):
+                raise ValueError(f"Details do not belong to configured term {TARGET_TERM_CODE}")
             return current_data, True, listing
         except Exception as e:
             # Save one failed HTML for debugging
@@ -197,6 +201,8 @@ async def iterate_listings(max_concurrent=10, batch_size=500):
     """
     with open('data/course_listings.json', 'r') as file:
         data = json.load(file)
+    if not data or any(entry['termCode'] != TARGET_TERM_CODE for entry in data):
+        raise ValueError(f"Listings must contain only term {TARGET_TERM_CODE}; refresh the baseline before a delta scrape")
 
     # Load existing data once at the start
     try:
@@ -205,7 +211,11 @@ async def iterate_listings(max_concurrent=10, batch_size=500):
     except FileNotFoundError:
         existing_data = []
 
-    existing_data_dict = {entry["id"]: entry for entry in existing_data}
+    active_ids = {f"cn{entry['classNumber']}tc{entry['termCode']}" for entry in data}
+    existing_data_dict = {
+        entry["id"]: entry for entry in existing_data
+        if entry["id"] in active_ids and is_target_course(entry)
+    }
 
     # Create semaphore for rate limiting
     semaphore = asyncio.Semaphore(max_concurrent)
@@ -214,6 +224,7 @@ async def iterate_listings(max_concurrent=10, batch_size=500):
     current_batch = []
     failed_listings = []
     completed_count = 0
+    successful_count = 0
 
     # Create aiohttp session
     async with aiohttp.ClientSession() as session:
@@ -228,6 +239,7 @@ async def iterate_listings(max_concurrent=10, batch_size=500):
             result_data, success, listing = await coro
             current_batch.append(result_data)
             completed_count += 1
+            successful_count += int(success)
 
             if not success:
                 failed_listings.append(listing)
@@ -259,6 +271,7 @@ async def iterate_listings(max_concurrent=10, batch_size=500):
                 result_data, success, listing = await coro
                 if result_data:
                     current_batch.append(result_data)
+                    successful_count += 1
                 if not success:
                     print(f"Retry also failed for listing '{listing}'")
 
@@ -267,3 +280,6 @@ async def iterate_listings(max_concurrent=10, batch_size=500):
                 existing_data_dict = batch_update_course_details(current_batch, existing_data_dict)
                 write_course_details(existing_data_dict)
                 print(f"\nWrote {len(current_batch)} retried listings")
+
+    if not successful_count:
+        raise RuntimeError("No course details were refreshed; refusing to publish stale data")
