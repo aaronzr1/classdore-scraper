@@ -124,7 +124,7 @@ jobs:
         id: check_data_changes
         run: |
           # Stage first so newly created files are detected as well as edits.
-          git add -- data/course_listings.json data/data.json
+          git add -f -- data/course_listings.json data/data.json
           if git diff --cached --quiet -- data/data.json; then
             echo "No changes detected in data/data.json"
             echo "has_changes=false" >> $GITHUB_OUTPUT

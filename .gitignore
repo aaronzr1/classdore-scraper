@@ -1,2 +1,5 @@
 .env
 **/__pycache__
+
+# Generated scrape output (explicitly staged by the data-pipeline workflow).
+/data/
