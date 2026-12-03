@@ -41,7 +41,7 @@ Manual runs perform a full scrape by default; select `details_only` for a delta 
 
 After scraping, the workflow uploads results to Redis and commits `data/` to the `data-pipeline` branch.
 
-Redis uploads skip unchanged fields by default and replace the compressed serving snapshot atomically. An upload failure leaves the previous snapshot available. For a future term rollover, update the term code, year, and season together in `pipeline_config.py`, then complete a full scrape before resuming delta runs; changing only the term codes on old course IDs is not a valid migration.
+Redis uploads skip unchanged courses by default, write each changed course once in batches of at most 100, and retry memory-limit rejections with bounded delays so the search index can reclaim garbage. The compressed serving snapshot is replaced atomically; an upload failure leaves the previous snapshot available. For a future term rollover, update the term code, year, and season together in `pipeline_config.py`, then complete a full scrape before resuming delta runs; changing only the term codes on old course IDs is not a valid migration.
 
 Dependencies are installed into `.venv` with `uv`. To run the workflow regression tests locally:
 

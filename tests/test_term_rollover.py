@@ -148,6 +148,7 @@ class UploadTests(unittest.TestCase):
         r.get.return_value = snapshot(existing)
         r.scan_iter.return_value = [b"course:cn1tc1080", b"course:cn3tc1060", b"course:custom", b"courses:all:compressed"]
         r.delete.return_value = 1
+        r.pipeline.return_value.execute.return_value = [True]
         r.json.return_value.get.side_effect = lambda key: next((c for c in existing if key == 'course:' + c['id']), None)
         updated = course("1")
         updated["enrolled"] = 11
@@ -156,7 +157,7 @@ class UploadTests(unittest.TestCase):
         r.delete.assert_called_once_with(b"course:cn3tc1060")
         published = json.loads(zlib.decompress(base64.b64decode(r.set.call_args.args[1])))
         self.assertEqual({c["id"] for c in published}, {"cn1tc1080", "cn2tc1080"})
-        r.pipeline.return_value.json.return_value.set.assert_called_once_with('course:cn1tc1080', '$.enrolled', 11)
+        r.pipeline.return_value.json.return_value.set.assert_called_once_with('course:cn1tc1080', '$', updated)
         validate_courses(published)
 
     def test_corrupt_serving_snapshot_fails_before_deletions_or_writes(self):
@@ -174,10 +175,39 @@ class UploadTests(unittest.TestCase):
         r.scan_iter.return_value = [b"course:cn1tc1080"]
         r.json.return_value.get.return_value = course()
         r.set.side_effect = redis.exceptions.OutOfMemoryError("memory limit")
-        with patch.object(upload, "tqdm"), redirect_stdout(io.StringIO()):
+        with patch.object(upload, "tqdm"), patch.object(upload.time, "sleep"), redirect_stdout(io.StringIO()):
             with self.assertRaises(redis.exceptions.OutOfMemoryError):
                 upload.upload_courses(r, [course()])
         r.delete.assert_not_called()
+
+    def test_memory_retry_only_replays_rejected_writes(self):
+        r = MagicMock()
+        first, second = MagicMock(), MagicMock()
+        r.pipeline.side_effect = [first, second]
+        first.execute.return_value = [True, redis.exceptions.OutOfMemoryError('memory limit')]
+        second.execute.return_value = [True]
+        with patch.object(upload.time, 'sleep') as sleep, redirect_stdout(io.StringIO()):
+            upload.write_course_batch(r, [course('1'), course('2')])
+        self.assertEqual(first.json.return_value.set.call_count, 2)
+        second.json.return_value.set.assert_called_once_with('course:cn2tc1080', '$', course('2'))
+        sleep.assert_called_once_with(2)
+
+    def test_non_memory_errors_fail_immediately(self):
+        r = MagicMock()
+        r.pipeline.return_value.execute.return_value = [redis.exceptions.ResponseError('wrong type')]
+        with patch.object(upload.time, 'sleep') as sleep:
+            with self.assertRaises(redis.exceptions.ResponseError):
+                upload.write_course_batch(r, [course()])
+        sleep.assert_not_called()
+
+    def test_persistent_memory_failure_has_bounded_retries(self):
+        r = MagicMock()
+        r.pipeline.return_value.execute.return_value = [redis.exceptions.OutOfMemoryError('memory limit')]
+        with patch.object(upload.time, 'sleep') as sleep, redirect_stdout(io.StringIO()):
+            with self.assertRaises(redis.exceptions.OutOfMemoryError):
+                upload.write_course_batch(r, [course()])
+        self.assertEqual(r.pipeline.call_count, len(upload.OOM_RETRY_DELAYS) + 1)
+        self.assertEqual(sleep.call_count, len(upload.OOM_RETRY_DELAYS))
 
 
 if __name__ == "__main__":
