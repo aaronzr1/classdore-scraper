@@ -889,7 +889,7 @@
         "capacity": "15",
         "enrolled": "5",
         "wl_capacity": "10",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "TR"
@@ -3496,7 +3496,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "28",
+        "enrolled": "27",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -10023,7 +10023,7 @@
         "notes": "Prerequisite waived for spring 2027.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -10981,7 +10981,7 @@
         "session": "Regular Academic Session",
         "dates": "1/11/27 - 4/26/27",
         "requirements": "",
-        "description": "The themes and art of film in France and the French-speaking world. Offered in French at Vanderbilt in France and in English at Nashville. When offered in English, this course does not count toward the minor, and writing must be done in French to count toward the major. [3] (INT)",
+        "description": "Cinema in France from early moving pictures through late twentieth-century experimentation; surrealism, poetic realism, and the New Wave; major directors and aesthetic innovations in social and political context; close analysis of visual style and narrative. Taught in English. [3] (INT) (CORE A, C) (LE: HFA)",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "12",
@@ -11195,7 +11195,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "15",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -11276,7 +11276,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "23",
+        "enrolled": "22",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -12882,7 +12882,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -16031,7 +16031,7 @@
         "notes": "Course is open to students in the online EdD in leadership and learning in organizations program only.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -20589,7 +20589,7 @@
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "10",
-        "wl_occupied": "9",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Social and Behavioral Sciences"
         ],
@@ -23585,7 +23585,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -23871,7 +23871,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -25236,7 +25236,7 @@
         "notes": null,
         "status": "Closed",
         "capacity": "40",
-        "enrolled": "49",
+        "enrolled": "48",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -27268,7 +27268,7 @@
         "notes": "Course only open to students enrolled in the VU-NYC Engineering Management program.\n         \n            \n            This course takes place on the Vanderbilt NYC Campus. The start and end time listed for this course is in the Eastern Time Zone.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "7",
+        "enrolled": "6",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -42743,7 +42743,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "160",
-        "enrolled": "134",
+        "enrolled": "133",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -43785,7 +43785,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Closed",
         "capacity": "5",
-        "enrolled": "5",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -44636,7 +44636,7 @@
         "notes": "1L Elective Offering.",
         "status": "Open",
         "capacity": "53",
-        "enrolled": "27",
+        "enrolled": "26",
         "wl_capacity": "40",
         "wl_occupied": "0",
         "attributes": null,
@@ -46792,7 +46792,7 @@
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "5",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "W",
@@ -51818,7 +51818,7 @@
         "notes": "Registration only with permission of instructor.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "13",
+        "enrolled": "14",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -53208,7 +53208,7 @@
         "capacity": "75",
         "enrolled": "75",
         "wl_capacity": "50",
-        "wl_occupied": "23",
+        "wl_occupied": "22",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -55102,7 +55102,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "130",
-        "enrolled": "51",
+        "enrolled": "50",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -68428,26 +68428,18 @@
         "requirements": "NSC 1400 as pre-req",
         "description": "Role of GABA in neural function/dysfunction.  GABA receptor structure and function in disorders such as epilepsy, addiction, and anxiety. How primary literature informs our current understanding of inhibition in the nervous system. No credit for students who completed NSC 3891 section 01 offered spring 2021 or spring 2022, or section 03 offered fall 2019.  Prerequisite: NSC 1400 (formerly 2201). [3] (MNS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Cancelled Section",
         "capacity": "20",
-        "enrolled": "20",
+        "enrolled": "0",
         "wl_capacity": "12",
-        "wl_occupied": "10",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Math and Natural Sciences"
         ],
-        "meeting_days": [
-            "MW"
-        ],
-        "meeting_times": [
-            "02:30p - 03:45p"
-        ],
-        "meeting_dates": [
-            "1/11/27-4/26/27"
-        ],
-        "instructors": [
-            "Wegener, Meredyth"
-        ],
+        "meeting_days": [],
+        "meeting_times": [],
+        "meeting_dates": [],
+        "instructors": [],
         "date_added": "2026-10-28T16:21:01.109382"
     },
     {
@@ -69985,7 +69977,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "2",
+        "enrolled": "3",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -70267,7 +70259,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -79593,11 +79585,11 @@
         "requirements": "",
         "description": "Philosophical topics in novels or poetry. Examples include: meaning of life, linguistic meaning, good and evil, aesthetic value, and human freedom. Repeat credit for students who have completed 3618W. [3] (HCA)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "25",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "8",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Humanities and the Creative Arts"
         ],
@@ -79811,7 +79803,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "10",
-        "enrolled": "2",
+        "enrolled": "3",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -80689,7 +80681,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "75",
-        "enrolled": "32",
+        "enrolled": "31",
         "wl_capacity": "22",
         "wl_occupied": "0",
         "attributes": [
@@ -81762,9 +81754,9 @@
         "requirements": "",
         "description": "Discussion and application of concepts related to leadership and civic engagement. Development of research projects related to scholarly and professional experiences beyond the borders of campus. Consideration of the ethical dimensions of working with people, groups, and organizations outside of the university. [3] (No AXLE credit)",
         "notes": "This course takes place on the Vanderbilt NYC Campus. The start and end time listed for this course is in the Eastern Time Zone.",
-        "status": "Closed",
+        "status": "Open",
         "capacity": "15",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -83062,11 +83054,11 @@
         "requirements": "",
         "description": "History of vaccination; specific episodes utilized to prevent illness, disability, and death. Social, ethical, and political controversies that vaccines have generated. Serves as repeat credit for MHS 3890-04 offered Spring 2024. [3] (SBS) (CORE B, D) (LE SBS)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "10",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -83393,7 +83385,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -84010,7 +84002,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -86398,7 +86390,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "26",
+        "enrolled": "25",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -93175,9 +93167,9 @@
         "requirements": "HOD 2100; AI 1010/Pbdy 3890 Co-req; SO JR SR",
         "description": "Special Topics in AI. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.\n         \n            \n            Full course topic: The Machine Joins the Team: AI as an Organizational Actor. Everyone's asking what AI can do. This course asks a digerent question: what happens to organizations, and the people inside them, when AI enters everyday organizational life? Using multi-frame organizational analysis, students will examine AI adoption as a sociotechnical intervention that reshapes structure, motivation, trust, power, culture, and the meaning of work. The course moves beyond simple claims that AI will make organizations more efficient or more innovative, and instead asks how AI changes roles, routines, authority, expertise, accountability, and human agency. Students will analyze cases of AI implementation in organizations, while also reflecting on their own responsibilities as future organizational actors navigating these changes. The goal is not to determine whether AI is good or bad for organizations, but to build the analytical and reflective capacity to make that determination carefully, case by case, and to act on it.Pre-requisites: HOD 2100. Corequisite AI 1010 or PBDY 3890.Not open to FR. Seats are reserved for HOD sophomores, junior, seniors majors and minors. This course will count in Domain 2: Organizational/Group.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "25",
-        "enrolled": "9",
+        "enrolled": "4",
         "wl_capacity": "15",
         "wl_occupied": "4",
         "attributes": null,
@@ -95230,7 +95222,7 @@
         "requirements": "",
         "description": "[Variable credit: 1-3 each semester]",
         "notes": "This course will introduce theoretical and practical aspects of quantum computing.  The first part of the course will discuss the history of the field through the current state of the art. We will then cover the mathematical and physical principles of quantum computing and will rigorously examine some of the most famous algorithms in the field. The second part of the course will be hands-on, where we leverage Python and Qiskit to build real programs for quantum computers. The course may conclude with student presentations about recent research papers or student-led projects. Comfort with Python is necessary for this course. Prerequisites: CS3250; linear algebra; differential equations.\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "15",
         "enrolled": "10",
         "wl_capacity": "15",
@@ -96864,7 +96856,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "12",
+        "wl_occupied": "11",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97063,7 +97055,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "17",
+        "wl_occupied": "16",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97180,11 +97172,11 @@
         "requirements": "Pre- or co-requisite: 1502 or 1602. Not open to students who have earned credit for PHYS 1502L or 1902 without permission.",
         "description": "Laboratory to accompany Physics 1602. Satisfies the AXLE lab course requirement when completed with 1602 (strongly preferred) or 1502. Serves as repeat credit for PHYS 1502L. Not open to students who have earned credit for 1902 without permission. Credit for this course and 1902 will not exceed 5 credit hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. Pre- or co-requisite: 1502 or 1602. [1] (No AXLE credit) (CORE: LB)",
         "notes": "This lab section is currently listed but closed. It will only be opened if sufficient TA staffing becomes available.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "36",
-        "enrolled": "35",
+        "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "16",
+        "wl_occupied": "15",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97264,7 +97256,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "36",
-        "wl_occupied": "12",
+        "wl_occupied": "11",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -104361,7 +104353,7 @@
         "notes": "$2,207.00 music fee (45-minute private lesson 2026-2027) is charged to Non-Bachelor of Music students for enrollments. No adjustment will be made to fee after the last calendar day to drop Blair performance classes. Minors and 2nd Music Majors receive 50% discount.\n         \n            \n            STUDENTS WHO HAVE NOT YET STUDIED PIANO AT VANDERBILT MUST ENROLL IN PIAN 1100 SECTION 00. Students with no prior piano experience should enroll in PIAN 1010.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "2",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -106542,7 +106534,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -112040,7 +112032,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -113616,7 +113608,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "17",
+        "enrolled": "16",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -115505,7 +115497,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "24",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -121859,9 +121851,9 @@
         "requirements": "",
         "description": "The sky, orbits, and gravity. Ancient astronomy. Seasons, the calendar, phases and motions of the moon, tides, and eclipses. Terrestrial planets, giant planets and their moons and rings, asteroids, comets, meteorites, and the sun. Habitable zones for planets and moons, extremophiles, and the possibility of life on other worlds. [3] (MNS) (CORE B, D) (LE MNS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "31",
-        "enrolled": "31",
+        "enrolled": "30",
         "wl_capacity": "40",
         "wl_occupied": "1",
         "attributes": [
@@ -124301,9 +124293,9 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "22",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "5",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: International Cultures",
             "CORE: C-Cultural & Interpretive Investigation",
@@ -127706,7 +127698,7 @@
             "TR"
         ],
         "meeting_times": [
-            "04:15p - 05:30p"
+            "05:45p - 07:10p"
         ],
         "meeting_dates": [
             "1/11/27-4/26/27"
@@ -140738,7 +140730,7 @@
         "notes": "This section is for FNP students only.",
         "status": "Open",
         "capacity": "63",
-        "enrolled": "44",
+        "enrolled": "45",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -141100,7 +141092,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Aznar, Jose J."
+            "Murphy, Patrick R."
         ],
         "date_added": "2026-10-28T16:23:50.841217"
     },
@@ -141222,7 +141214,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Murphy, Patrick R."
+            "Aznar, Jose J."
         ],
         "date_added": "2026-10-28T16:23:50.841223"
     },
@@ -141323,9 +141315,9 @@
         "requirements": "MSN, CRT, or DNP students only",
         "description": "(Previously NURS 6010) This 4-credit hour graduate level course provides advanced in-depth content of complex physiologic and pathophysiologic concepts across the lifespan as a basis for advanced nursing practice. This course builds on undergraduate knowledge of anatomy, physiology, embryology, and pathophysiology. Detailed physiology of major organ systems is included. Emphasis is placed on integrating physiologic concepts to predict, evaluate, and manage pathologic processes. [4]",
         "notes": "This section is for MSN, PMC and DNP students only.\n         \n            \n            Class is fully online",
-        "status": "Closed",
-        "capacity": "40",
-        "enrolled": "43",
+        "status": "Open",
+        "capacity": "45",
+        "enrolled": "44",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -141482,8 +141474,8 @@
         "requirements": "MSN, CRT, or DNP students only",
         "description": "(Previously NURS 6010) This 4-credit hour graduate level course provides advanced in-depth content of complex physiologic and pathophysiologic concepts across the lifespan as a basis for advanced nursing practice. This course builds on undergraduate knowledge of anatomy, physiology, embryology, and pathophysiology. Detailed physiology of major organ systems is included. Emphasis is placed on integrating physiologic concepts to predict, evaluate, and manage pathologic processes. [4]",
         "notes": "This section is for MSN, PMC and DNP students only.\n         \n            \n            Class is fully online",
-        "status": "Closed",
-        "capacity": "40",
+        "status": "Open",
+        "capacity": "45",
         "enrolled": "44",
         "wl_capacity": "0",
         "wl_occupied": "0",
@@ -141645,8 +141637,8 @@
         "description": "(Previously NURS 6010) This 4-credit hour graduate level course provides advanced in-depth content of complex physiologic and pathophysiologic concepts across the lifespan as a basis for advanced nursing practice. This course builds on undergraduate knowledge of anatomy, physiology, embryology, and pathophysiology. Detailed physiology of major organ systems is included. Emphasis is placed on integrating physiologic concepts to predict, evaluate, and manage pathologic processes. [4]",
         "notes": "This section is for MSN, CRT and DNP students only.\n         \n            \n            Class is fully online",
         "status": "Closed",
-        "capacity": "40",
-        "enrolled": "44",
+        "capacity": "45",
+        "enrolled": "45",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -146121,11 +146113,11 @@
         "requirements": "",
         "description": "(Formerly offered as 5150) (Also listed as 2250) Genetics, cell biology, physiology, and diversity of microorganisms; their role in research and\u00a0 impact on human health and the environment.\u00a0No credit for students who have earned credit for 2150 (prior to 2025 Fall) or 2250 (2025 Fall forward). [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "5",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "5",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -152583,7 +152575,7 @@
         "notes": "Course orientation is during DNP intensive week. Students will receive a detailed schedule prior to intensive week.\n         \n            \n            Class is fully online",
         "status": "Open",
         "capacity": "45",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -155532,9 +155524,9 @@
         "requirements": "",
         "description": "Bible narratives from Genesis, Exodus, history books, prophets, writings, Gospels, Apocalypse. Reception of poetic-prophetic revelation in Dante, Milton, Blake, and African American spirituals. Enactment of sacred narratives in Jewish and Christian communities of worship. [3] (HCA) (CORE A, C) (LE HFA)",
         "notes": null,
-        "status": "Open",
+        "status": "Cancelled Section",
         "capacity": "12",
-        "enrolled": "4",
+        "enrolled": "0",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -155545,18 +155537,10 @@
             "Eligible for Jewish Studies",
             "LE: HFA-Humanities and Fine Arts"
         ],
-        "meeting_days": [
-            "TR"
-        ],
-        "meeting_times": [
-            "02:45p - 04:00p"
-        ],
-        "meeting_dates": [
-            "1/11/27-4/26/27"
-        ],
-        "instructors": [
-            "Franke, William P."
-        ],
+        "meeting_days": [],
+        "meeting_times": [],
+        "meeting_dates": [],
+        "instructors": [],
         "date_added": "2026-10-28T16:23:50.842125"
     },
     {
@@ -156071,7 +156055,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "10",
-        "enrolled": "3",
+        "enrolled": "2",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -158913,7 +158897,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "25",
+        "enrolled": "24",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -161493,7 +161477,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "135",
-        "enrolled": "85",
+        "enrolled": "84",
         "wl_capacity": "30",
         "wl_occupied": "0",
         "attributes": [
@@ -161572,11 +161556,11 @@
         "requirements": "Not open to students who have earned credit for PHYS 1501 or 1901 without permission.",
         "description": "Normally accompanied by 1601L. Calculus-based introduction to general physics and its applications. Mechanics, heat, and sound. Potential majors are strongly advised to take MATH 1300 or a higher level calculus course. Prior study of calculus or concurrent enrollment in MATH 1200 or 1300 is expected. Serves as repeat credit for PHYS 1501. Not open to students who have earned credit for 1901 without permission. Credit for this course and 1901 will not exceed 5 hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. [3] (MNS) (LE MNS)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "135",
-        "enrolled": "134",
+        "enrolled": "135",
         "wl_capacity": "30",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -163063,7 +163047,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -170447,7 +170431,7 @@
         "notes": "Refer to your program's class meeting schedule here: https://vanderbilt365.sharepoint.com/sites/VUSNStudents/SitePages/Block-Schedules,-Intensives,-and-Textbooks.aspx",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "38",
+        "enrolled": "39",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -171385,7 +171369,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "9",
+        "enrolled": "8",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -171814,7 +171798,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "3",
+        "enrolled": "4",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -174685,7 +174669,7 @@
         "notes": "This course takes place on the Vanderbilt NYC Campus. The start and end time listed for this course is in the Eastern Time Zone.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "16",
+        "enrolled": "15",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -176243,7 +176227,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -177738,7 +177722,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -179786,11 +179770,11 @@
         "requirements": "HOD 2100; AI 1010/Pbdy 3890 Co-req; SO JR SR",
         "description": "Exploration of special issues on topics related to human and organizational development. May be repeated for credit with change of topic.  [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.\n         \n            \n            Full course topic: The Machine Joins the Team: AI as an Organizational Actor. Everyone's asking what AI can do. This course asks a digerent question: what happens to organizations, and the people inside them, when AI enters everyday organizational life? Using multi-frame organizational analysis, students will examine AI adoption as a sociotechnical intervention that reshapes structure, motivation, trust, power, culture, and the meaning of work. The course moves beyond simple claims that AI will make organizations more efficient or more innovative, and instead asks how AI changes roles, routines, authority, expertise, accountability, and human agency. Students will analyze cases of AI implementation in organizations, while also reflecting on their own responsibilities as future organizational actors navigating these changes. The goal is not to determine whether AI is good or bad for organizations, but to build the analytical and reflective capacity to make that determination carefully, case by case, and to act on it.Pre-requisites: HOD 2100. Corequisite AI 1010 or PBDY 3890.Not open to FR. Seats are reserved for HOD sophomores, junior, seniors majors and minors. This course will count in Domain 2: Organizational/Group.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "20",
-        "enrolled": "16",
+        "enrolled": "17",
         "wl_capacity": "15",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "Human & Organizational Development",
             "HOD Domain 2",
@@ -180245,7 +180229,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "25",
-        "wl_occupied": "21",
+        "wl_occupied": "20",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -184428,7 +184412,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "12",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "Eligible for American Studies Major",
@@ -184904,7 +184888,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -186313,7 +186297,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "57",
+        "enrolled": "56",
         "wl_capacity": "50",
         "wl_occupied": "3",
         "attributes": [
@@ -187287,7 +187271,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "7",
+        "enrolled": "6",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -188362,7 +188346,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "12",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Undergraduate Business Minor",
@@ -189305,7 +189289,7 @@
         "notes": "This course takes place on the Vanderbilt NYC Campus. The start and end time listed for this course is in the Eastern Time Zone.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "23",
+        "enrolled": "22",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -189835,7 +189819,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "20",
-        "wl_occupied": "18",
+        "wl_occupied": "17",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: LB-Inquiry Lab",
@@ -193236,7 +193220,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "13",
+        "enrolled": "14",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -196536,7 +196520,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -197514,7 +197498,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -198460,7 +198444,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -203380,7 +203364,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -207153,7 +207137,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -214677,7 +214661,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "2",
+        "enrolled": "3",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -214799,7 +214783,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "3",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -217624,7 +217608,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "39",
+        "enrolled": "38",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": null,
@@ -218497,7 +218481,7 @@
         "notes": "Course orientation is during DNP intensive week. Students will receive a detailed schedule prior to intensive week.",
         "status": "Open",
         "capacity": "27",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -218896,7 +218880,7 @@
         "notes": "Course orientation is during DNP intensive week. Students will receive a detailed schedule prior to intensive week.",
         "status": "Open",
         "capacity": "31",
-        "enrolled": "29",
+        "enrolled": "30",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -220366,11 +220350,11 @@
         "requirements": "This course requires BSCI 1510 and 1511 as a prequisite. No credit for students who have earned credit for BSCI 3234.",
         "description": "(Formerly offered as 2150) Genetics, cell biology, physiology, and diversity of microorganisms; their role in research and impact on human health and the environment. Prerequisites: 1510 and 1511. No credit for students who have earned credit for BSCI 3234 or 2150. [3] (MNS)",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
-        "capacity": "70",
-        "enrolled": "69",
+        "status": "Open",
+        "capacity": "80",
+        "enrolled": "73",
         "wl_capacity": "20",
-        "wl_occupied": "7",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Next Steps Eligible"
@@ -222085,7 +222069,7 @@
             "TR"
         ],
         "meeting_times": [
-            "04:15p - 05:30p"
+            "05:45p - 07:10p"
         ],
         "meeting_dates": [
             "1/11/27-4/26/27"
@@ -222391,11 +222375,11 @@
         "requirements": "",
         "description": "(Also listed as CS 3891) [Variable credit: 1-3 each semester] No credit for students who have earned credit for 3891.",
         "notes": "This course will introduce theoretical and practical aspects of quantum computing. The first part of the course will discuss the history of the field through the current state of the art. We will then cover the mathematical and physical principles of quantum computing and will rigorously examine some of the most famous algorithms in the field. The second part of the course will be hands-on, where we leverage Python and Qiskit to build real programs for quantum computers. The course may conclude with student presentations about recent research papers or student-led projects. Comfort with Python is necessary for this course.\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "15",
-        "enrolled": "5",
+        "enrolled": "7",
         "wl_capacity": "10",
-        "wl_occupied": "2",
+        "wl_occupied": "0",
         "attributes": null,
         "meeting_days": [
             "TR"
