@@ -1975,7 +1975,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "42",
+        "enrolled": "41",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -2106,7 +2106,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -2972,7 +2972,7 @@
         "capacity": "25",
         "enrolled": "26",
         "wl_capacity": "20",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "Psychological Sciences Course (Graduate School)"
         ],
@@ -3371,7 +3371,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: E-Ethical & Social Engagement",
@@ -7330,7 +7330,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "12",
-        "wl_occupied": "11",
+        "wl_occupied": "10",
         "attributes": [
             "AXLE: History and Culture of the United States",
             "Eligible for Law, History, and Society"
@@ -7450,7 +7450,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -11008,7 +11008,7 @@
         "capacity": "215",
         "enrolled": "215",
         "wl_capacity": "100",
-        "wl_occupied": "72",
+        "wl_occupied": "73",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -11547,7 +11547,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "25",
-        "wl_occupied": "17",
+        "wl_occupied": "18",
         "attributes": null,
         "meeting_days": [
             "M"
@@ -13922,7 +13922,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "75",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Data Science Minor"
@@ -16362,7 +16362,7 @@
         "notes": "The Cognitive Science of Learning and Development Research Forum serves as a venue for delivering and hosting research presentations relevant to cognitive science, learning and development hosted by graduate students and faculty within the Psychological Sciences program, as well as researchers from other departments and Universities. May be repeated for credit. This is a 1 credit year-long course. Students register for 0 credit hours in the Fall and 1 credit hour in the Spring.",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -21929,7 +21929,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "220",
-        "enrolled": "183",
+        "enrolled": "184",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -24422,7 +24422,7 @@
         "notes": "Course is open to students in the online EdD in leadership and learning in organizations program only.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -26142,7 +26142,7 @@
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "15",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Perspectives",
             "Next Steps Eligible"
@@ -26180,11 +26180,11 @@
         "requirements": "ECON 1020 as Prereq",
         "description": "Theoretical study of legal institutions. Economic consequences of legal frameworks as they pertain to individual and group behavior. Prerequisite: ECON 1020. [3] (SBS) (CORE B) (LE SBS)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "15",
-        "wl_occupied": "15",
+        "wl_occupied": "14",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -28064,7 +28064,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "12",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -30563,7 +30563,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "15",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -30998,9 +30998,9 @@
         "requirements": "",
         "description": "Case studies of processes, techniques, and theories of business development, including sales methodologies, data and analytics, motivation and compensation, sales strategy, and sales execution. Serves as repeat credit for students who completed BUSA 3891 offered spring 2023. [3] (SBS)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "36",
-        "enrolled": "35",
+        "enrolled": "36",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -31981,7 +31981,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "3",
         "attributes": null,
         "meeting_days": [
             "T"
@@ -34637,7 +34637,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -37303,7 +37303,7 @@
         "notes": "Satisfies EHIST",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "37",
+        "enrolled": "38",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -37427,7 +37427,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "23",
+        "enrolled": "22",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -37871,7 +37871,7 @@
         "notes": "Course only open to students in the Online Masters in Engineering Management program.\n         \n            \n            Optional Thursday evening class meeting times.",
         "status": "Open",
         "capacity": "17",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -39918,9 +39918,9 @@
         "requirements": "This course requires CS 2201 or 2205 as a Prerequisite and CS 2281L as a Corequisite.",
         "description": "(Also listed as ECE 2281). Introduction to computer architecture from a programmer's perspective. Fundamentals: Boolean logic, combinational and sequential logic circuits, information representation in binary form. The von Neumann instruction set architecture, programmer's model of a processor. Low-level programming using the C language, and its mapping to machine instructions. Memory hierarchy and performance issues. Input/output methods and advanced processors: multi-core, GPUs. Serves as repeat credit for ECE 2281. Prerequisite: CS 2201 or 2205. Corequisite:  CS 2281L. FALL, SPRING [3].",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "30",
-        "enrolled": "29",
+        "enrolled": "28",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -40002,7 +40002,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -40998,7 +40998,7 @@
         "requirements": "This course requires CS 2201 as a Prerequisite and ECE 2281L as a Corequisite.",
         "description": "(Also listed as CS 2281). Introduction to computer architecture from a programmer's perspective. Fundamentals: Boolean logic, combinational and sequential logic circuits, information representation in binary form. The von Neumann instruction set architecture, programmer's model of a processor. Low-level programming using the C language, and its mapping to machine instructions. Memory hierarchy and performance issues. Input/output methods and advanced processors: multi-core, GPUs. ECE 2281 is not open for students who have earned credit for CS 2281 without permission. Serves as repeat credit for CS 2281. Prerequisite: CS 2201. Corequisite:  ECE 2281L. FALL, SPRING [3].",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "30",
         "enrolled": "1",
         "wl_capacity": "5",
@@ -43918,7 +43918,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "16",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -46873,7 +46873,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.\n         \n            \n            Full topic: Aerosol Science and Engineering. The course will introduce key concepts of aerosol science and engineering and the fundamentals of particulate matter transport, formation and growth in natural and engineered systems.  Application areas covered will include nanoparticle technology, advanced materials, energy and environment, and other innovative domains.",
         "status": "Open",
         "capacity": "12",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -51401,7 +51401,7 @@
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "13",
+        "enrolled": "12",
         "wl_capacity": "14",
         "wl_occupied": "0",
         "attributes": [
@@ -54848,7 +54848,7 @@
         "capacity": "130",
         "enrolled": "130",
         "wl_capacity": "50",
-        "wl_occupied": "14",
+        "wl_occupied": "13",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -56909,7 +56909,7 @@
         "capacity": "12",
         "enrolled": "14",
         "wl_capacity": "8",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -59924,7 +59924,7 @@
         "notes": "Course is open to students in the online EdD in leadership and learning in organizations program only.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "13",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -60532,7 +60532,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "5",
-        "wl_occupied": "2",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: International Cultures",
             "CORE: C-Cultural & Interpretive Investigation",
@@ -61604,7 +61604,7 @@
         "notes": "Students enrolled in MATH 1200-04 must also register for either MATH 1200-05, or 06.",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "16",
+        "enrolled": "17",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -65241,7 +65241,7 @@
         "notes": "Students enrolled in MATH 1200-04 must also register for either MATH 1200-05, or 06.\n         \n            \n            All calculus sections will have evening midterm exams 7-8:15pm on 2/4, 3/4, and 4/8, as well as an evening final exam.",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "34",
+        "enrolled": "35",
         "wl_capacity": "25",
         "wl_occupied": "1",
         "attributes": [
@@ -79361,11 +79361,11 @@
         "requirements": "Prerequisite: ECON 3020 or 3022.",
         "description": "Economics of international monetary, financial, and macroeconomic relationships. Effects of monetary and fiscal politics in open economies, balance of payments, exchange rate determination, and international monetary institutions. Prerequisite: 3020 or 3022. [3] (SBS)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "12",
-        "wl_occupied": "12",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Undergraduate Business Minor",
@@ -80349,7 +80349,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "20",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -80429,7 +80429,7 @@
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "15",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -81089,7 +81089,7 @@
         "capacity": "12",
         "enrolled": "13",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -82978,7 +82978,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "10",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: A-Written & Creative Expression",
@@ -83503,11 +83503,11 @@
         "requirements": "Prerequisite or corequisite: PSCI 1100, 1101, 1102, 1103, or 1150.",
         "description": "Foreign policy decision making and strategy. Emphasis on differences between crises that lead to war and those that do not. Foreign relations of Britain, France, Germany, Russia, and Japan. Prerequisite or corequisite: 1100, 1101, 1102, 1103, or 1150. [3] (SBS)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "50",
-        "enrolled": "49",
+        "enrolled": "50",
         "wl_capacity": "10",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for National Security",
@@ -85817,7 +85817,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "18",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -85867,7 +85867,7 @@
         "capacity": "72",
         "enrolled": "72",
         "wl_capacity": "20",
-        "wl_occupied": "2",
+        "wl_occupied": "3",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -86113,7 +86113,7 @@
         "notes": "Required to register for CHEM 2222 (or CHEM 2212), discussion, and CHEM 2222L.\n         \n            \n            Some seats have been reserved for first-year students.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "67",
+        "enrolled": "68",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -86232,7 +86232,7 @@
         "notes": "Required to register for CHEM 2222 (or CHEM 2212), discussion, and CHEM 2222L.\n         \n            \n            Some seats have been reserved for first-year students.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "63",
+        "enrolled": "62",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -86275,7 +86275,7 @@
         "capacity": "72",
         "enrolled": "72",
         "wl_capacity": "20",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -91202,7 +91202,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "20",
-        "wl_occupied": "9",
+        "wl_occupied": "10",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: LB-Inquiry Lab",
@@ -91448,9 +91448,9 @@
         "requirements": "Prerequisite: MATH 1100, MATH 1200, or MATH 1300. Not open to students who have earned credit for ECON 1510.",
         "description": "The use of quantitative data in understanding economic phenomena. Probability, sampling, inference, and regression analysis. Not open to students who have earned credit for 1510. Total credit for this course and 1510 will not exceed 3 credit hours. Credit hours reduced from second course taken (or from test or transfer credit) as appropriate. Prerequisite: Math 1100, 1200, or 1300. [3] (SBS) (CORE LB) (LE SBS)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "40",
-        "enrolled": "39",
+        "enrolled": "40",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -91901,9 +91901,9 @@
         "requirements": "Prerequisite: MATH 1100, MATH 1200, or MATH 1300. Not open to students who have earned credit for ECON 1510.",
         "description": "The use of quantitative data in understanding economic phenomena. Probability, sampling, inference, and regression analysis. Not open to students who have earned credit for 1510. Total credit for this course and 1510 will not exceed 3 credit hours. Credit hours reduced from second course taken (or from test or transfer credit) as appropriate. Prerequisite: Math 1100, 1200, or 1300. [3] (SBS) (CORE LB) (LE SBS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "40",
-        "enrolled": "40",
+        "enrolled": "39",
         "wl_capacity": "20",
         "wl_occupied": "1",
         "attributes": [
@@ -95425,7 +95425,7 @@
         "notes": "This class is an introduction to modern proof assistants, software to verify the correctness of software and mathematical proofs, covering both theoretical foundations and current practice. Topics to be covered: constructive logic, simple and dependent type theory, the Lean proof assistant, auto-formalization using large language models.\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": null,
@@ -96389,7 +96389,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: History and Culture of the United States",
             "Eligible for African American and Diaspora Studies",
@@ -98007,7 +98007,7 @@
         "capacity": "70",
         "enrolled": "32",
         "wl_capacity": "75",
-        "wl_occupied": "24",
+        "wl_occupied": "25",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Data Science Minor"
@@ -98253,7 +98253,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "70",
-        "enrolled": "39",
+        "enrolled": "38",
         "wl_capacity": "75",
         "wl_occupied": "10",
         "attributes": [
@@ -102423,7 +102423,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "26",
-        "wl_occupied": "24",
+        "wl_occupied": "25",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -107347,7 +107347,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "7",
+        "enrolled": "8",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -108367,7 +108367,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "25",
+        "enrolled": "24",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -108700,7 +108700,7 @@
         "capacity": "25",
         "enrolled": "24",
         "wl_capacity": "25",
-        "wl_occupied": "13",
+        "wl_occupied": "14",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Data Science Minor",
@@ -112724,7 +112724,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "19",
+        "enrolled": "18",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -112808,7 +112808,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "20",
-        "wl_occupied": "7",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -113054,7 +113054,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "20",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -119663,7 +119663,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -120233,7 +120233,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "12",
-        "wl_occupied": "8",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -121808,7 +121808,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "31",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "40",
         "wl_occupied": "1",
         "attributes": [
@@ -123473,7 +123473,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "42",
+        "enrolled": "43",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -123906,7 +123906,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -124246,11 +124246,11 @@
         "requirements": "",
         "description": "The history of the Holocaust: its origins, development, and its legacy in the context of Germany and European history. Serves as repeat credit for JS 3100 prior to Fall 2025 or GER 2570. [3] (INT) (CORE C) (LE HFA)",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "22",
         "enrolled": "18",
         "wl_capacity": "5",
-        "wl_occupied": "4",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: International Cultures",
             "CORE: C-Cultural & Interpretive Investigation",
@@ -125655,9 +125655,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "15",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -127429,7 +127429,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "200",
-        "enrolled": "167",
+        "enrolled": "168",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -132965,7 +132965,7 @@
         "notes": "Course only open to students in the Online Masters in Engineering Management program.\n         \n            \n            Optional Monday evening class meeting times",
         "status": "Open",
         "capacity": "17",
-        "enrolled": "2",
+        "enrolled": "3",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -143086,7 +143086,7 @@
         "notes": "FULL TITLE: \"Brain Computer Interfaces\" DESCRIPTION: Brain Computer-Interfaces (BCI's) are direct communication pathways between brain circuits and external devices such as smartphones, cameras, or robotic arms. The course surveys the BCIs that augment, assist and restore brain functions compromised in neurological and neuropsychiatric conditions. The course promotes a multi disciplinary perspective. It will outline how BCIs work for augmenting, assisting, and restoring perception, cognition, memory, emotions, consciousness and motor control. For each domain, the course discusses (i) what BCIs have achieved, (ii) which neuroscientific insights enable these achievements, (iii) how neuro engineering solutions and machine learning decoding algorithms drive progress in the field, and (iv) which societal and ethical considerations accompany these developments. The course encourages critical thinking about the promises and the ethical consequences of using new technologies to improve the human condition. CAPACITY TAGS: A,D. DEPARTMENT CREDIT: Available for elective credit in Psychology and Neuroscience major/minor",
         "status": "Closed",
         "capacity": "45",
-        "enrolled": "46",
+        "enrolled": "45",
         "wl_capacity": "6",
         "wl_occupied": "6",
         "attributes": [
@@ -143766,7 +143766,7 @@
         "notes": "FULL TITLE: \"AI on Trial: Humans, Technology, and the Production of Meaning\" DESCRIPTION: This course examines artificial intelligence through the lens of the humanities, offering critical frameworks for understanding how technologies of thought and communication reshape culture, society, and the process of meaning making. Drawing on philosophy, history, media theory, and cultural studies, we trace a genealogy of techno-criticism from Plato to contemporary debates about machine learning, authorship, and labor. Students from any discipline will learn to analyze AI's promises and perils using humanistic methods: close reading, ethical reasoning, historical comparison, and critical evaluation of evidence. The course foregrounds urgent questions: How do AI training practices raise copyright and fair use concerns? What are the environmental costs of large-scale computation, and how should we weigh them against claimed benefits? How might dependence on AI-generated text affect cognitive skills, critical thinking capacity, and the ability",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "28",
+        "enrolled": "29",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -144536,7 +144536,7 @@
         "notes": "FULL TITLE: Debate and Dialogue on Controversial Issues DESCRIPTION: This course explores methods and strategies for improving public discourse and uses them to discuss major issues in our society. Students in the course will work on improving their reasoning abilities, critical thinking, analytical and listening skills, research skills, and communication effectiveness. CAPACITY TAGS: B, E. DEPARTMENT CREDIT: Available for Public Discourse and Deliberation credit in Communication Studies major/minor.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "20",
+        "enrolled": "21",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -145037,7 +145037,7 @@
         "notes": "FULL TITLE: \"Contemporary Writers at Work: A Literary Salon\" DESCRIPTION: This course is designed as an active critical and real world engagement of contemporary writers featured in the Gertrude C. and Harold S. Vanderbilt Reading Series. We will read books of fiction and poetry and attend as a class literary readings hosted by the English Department. Our goal is to observe how contemporary authors tell stories and test the boundaries of literary form. We will study and examine how writers deploy language, style, voice, and structure at its highest reaches. We will read an exciting cross-section of writers whose works offer insight into the process and ethics of narration and capture of lyric subjectivity, yet also profoundly underscore the human journey. The abiding question we will explore is how writers imaginatively address cultural, social, historical, and political questions of our times and how do literary events and curation serve as a vital cultural practice in society. Additionally, students will get a sense of the ecosystem surrounding literary programming, one that includes an up close perspective of the curatorial process, marketing, and implementation of a vibrant reading series. By the end of the term, students will emerge with a material understanding of how contemporary literature is composed, read, edited, discussed and circulated as a cultural artifact today. CAPACITY TAGS: A,C. DEPARTMENT CREDIT: Available for credit as ENGL 1272: Literature & Structures of Society. No credit for students who have already taken ENGL 1272: Literature & Structures of Society.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "9",
+        "enrolled": "8",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -145298,7 +145298,7 @@
         "notes": "FULL TITLE: \"Black Theater in America\" DESCRIPTION: Using the ten plays of August Wilsons Pittsburgh cycle as roadmap and 18th century productions of Shakespeare by African-Americans as a starting point, this course will focus on the ecology of Black Theater in America. CAPACITY TAGS: A,C. DEPARTMENT CREDIT: Available for elective credit in African American and Diaspora Studies, American Studies, Art, Cinema and Media Arts, or English major/minor.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "20",
+        "enrolled": "21",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -145730,7 +145730,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: C-Cultural & Interpretive Investigation",
@@ -146450,7 +146450,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "23",
+        "enrolled": "24",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -146491,7 +146491,7 @@
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "10",
-        "wl_occupied": "8",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: 2000-level and above W course",
             "AXLE: Humanities and the Creative Arts",
@@ -146533,7 +146533,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "27",
+        "enrolled": "26",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -147533,7 +147533,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "15",
-        "wl_occupied": "11",
+        "wl_occupied": "10",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Public Policy Studies"
@@ -147618,7 +147618,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "15",
-        "wl_occupied": "4",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Public Policy Studies"
@@ -147660,7 +147660,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "15",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Public Policy Studies"
@@ -147953,7 +147953,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "34",
+        "enrolled": "35",
         "wl_capacity": "16",
         "wl_occupied": "0",
         "attributes": [
@@ -148550,7 +148550,7 @@
         "notes": "See English Department Website for a more detailed course description.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -150876,7 +150876,7 @@
         "notes": "Satisfies LHS",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "9",
+        "enrolled": "8",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -151656,7 +151656,7 @@
         "notes": "Course only open to students in the Online Masters in Engineering Management program.\n         \n            \n            Optional Tuesday evening class meeting times.",
         "status": "Open",
         "capacity": "17",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -152263,7 +152263,7 @@
         "requirements": "Prerequisite or corequisite: PSCI 1100, 1101, 1102, 1103, or 1150.",
         "description": "A survey of contemporary Mexican politics from a comparative perspective. Interaction of economic, social, and political forces that led to the demise of one of the world's most durable one-party political regimes and the prolonged transition to democracy. Prerequisite or corequisite: 1100, 1101, 1102, 1103, or 1150. [3] (SBS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "40",
         "enrolled": "39",
         "wl_capacity": "10",
@@ -154451,7 +154451,7 @@
         "notes": "For PhD students only, open to all others with permission.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -154699,7 +154699,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "18",
-        "wl_occupied": "10",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Public Policy Studies"
@@ -158331,7 +158331,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -159201,7 +159201,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "10",
         "wl_occupied": "3",
         "attributes": [
@@ -159368,7 +159368,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "22",
+        "enrolled": "21",
         "wl_capacity": "12",
         "wl_occupied": "1",
         "attributes": [
@@ -159657,9 +159657,9 @@
         "requirements": "Prerequisite: CHEM 1601L. Corequisite: CHEM 1602. Not open to students who have earned credit for CHEM 1020L without permission.",
         "description": "Laboratory to accompany 1602. One three-hour laboratory per week. Satisfies the AXLE lab course requirement when completed with 1602. Not open to students who have earned credit for CHEM 1020L without permission.  Serves as repeat credit for CHEM 1020L. Prerequisite: 1601L. Corequisite: 1602. [1] (No AXLE credit)",
         "notes": "Required to register for 1602 lecture, discussion, and 1602L.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "72",
-        "enrolled": "71",
+        "enrolled": "72",
         "wl_capacity": "12",
         "wl_occupied": "3",
         "attributes": null,
@@ -159857,7 +159857,7 @@
         "notes": "Required to register for 1602 lecture, discussion, and 1602L.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "96",
-        "enrolled": "94",
+        "enrolled": "93",
         "wl_capacity": "12",
         "wl_occupied": "3",
         "attributes": null,
@@ -160690,7 +160690,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "24",
+        "enrolled": "23",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -162299,7 +162299,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "16",
+        "wl_occupied": "17",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -162905,7 +162905,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "15",
+        "wl_occupied": "16",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -163024,7 +163024,7 @@
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "40",
-        "wl_occupied": "8",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -167008,7 +167008,7 @@
         "capacity": "60",
         "enrolled": "42",
         "wl_capacity": "50",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Data Science Minor"
@@ -168819,7 +168819,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "12",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: C-Cultural & Interpretive Investigation",
@@ -168978,7 +168978,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "16",
+        "enrolled": "15",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -171190,7 +171190,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "39",
+        "enrolled": "40",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -171307,7 +171307,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "8",
+        "enrolled": "7",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -174643,7 +174643,7 @@
         "notes": "Rapid advances in electronics, automation, and connected devices are reshaping industries worldwide. This course addresses the growing demand for professionals who can bridge the gap between concept and manufacturable product by empowering students with both the technical foundations and the collaborative, documentation, and outsourcing skills essential to real world product development. Students gain a competitive edge in fields ranging from consumer electronics and IoT to biomedical devices and sustainable technology-sectors driving innovation and shaping the future economy.",
         "status": "Open",
         "capacity": "12",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -176715,7 +176715,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "12",
-        "wl_occupied": "6",
+        "wl_occupied": "7",
         "attributes": [
             "AXLE: International Cultures",
             "CORE: B-Systemic & Structural Reasoning",
@@ -180135,7 +180135,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "25",
-        "wl_occupied": "18",
+        "wl_occupied": "17",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -180333,7 +180333,7 @@
         "notes": "This class is an introduction to modern proof assistants, software to verify the correctness of software and mathematical proofs, covering both theoretical foundations and current practice. Topics to be covered: constructive logic, simple and dependent type theory, the Lean proof assistant, auto-formalization using large language models. Prerequisites: CS 2212 or Math 2100 or Math 2501 or Math 2600\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "8",
+        "enrolled": "7",
         "wl_capacity": "30",
         "wl_occupied": "0",
         "attributes": null,
@@ -183400,7 +183400,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "29",
+        "enrolled": "28",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -183482,7 +183482,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "70",
-        "enrolled": "25",
+        "enrolled": "24",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -184227,7 +184227,7 @@
         "notes": "Open by audition only; consent of instructor is required.",
         "status": "Open",
         "capacity": "180",
-        "enrolled": "154",
+        "enrolled": "155",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -188047,7 +188047,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -188236,7 +188236,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "12",
-        "wl_occupied": "9",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Undergraduate Business Minor",
@@ -191404,7 +191404,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Math and Natural Sciences"
         ],
@@ -199090,7 +199090,7 @@
         "notes": "This class does not have a set weekly meeting time. However, students are required to attend regular office hours and Calculus Cafe sessions scheduled during fixed hours of a day. There is some flexibility on which hours students can choose to attend",
         "status": "Open",
         "capacity": "75",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "30",
         "wl_occupied": "0",
         "attributes": null,
@@ -201427,7 +201427,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "40",
         "wl_occupied": "0",
         "attributes": [
@@ -213678,7 +213678,7 @@
         "notes": null,
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "5",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -213801,7 +213801,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "32",
+        "enrolled": "33",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -216598,7 +216598,7 @@
         "capacity": "50",
         "enrolled": "50",
         "wl_capacity": "40",
-        "wl_occupied": "15",
+        "wl_occupied": "14",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -216848,7 +216848,7 @@
         "capacity": "50",
         "enrolled": "51",
         "wl_capacity": "40",
-        "wl_occupied": "29",
+        "wl_occupied": "30",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -217697,7 +217697,7 @@
         "notes": "Satisfies EHIST",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
