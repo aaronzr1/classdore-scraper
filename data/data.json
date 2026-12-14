@@ -267,7 +267,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -1975,7 +1975,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "42",
+        "enrolled": "43",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -2072,13 +2072,25 @@
         "wl_occupied": "0",
         "attributes": null,
         "meeting_days": [
-            "MTWRFSU"
+            "S",
+            "U",
+            "T",
+            "W",
+            "R"
         ],
         "meeting_times": [
-            "01:00p - 05:00p"
+            "01:30p - 05:30p",
+            "08:30a - 12:30p",
+            "01:30p - 05:30p",
+            "08:30a - 12:30p",
+            "08:30a - 05:30p"
         ],
         "meeting_dates": [
-            "1/9/27-5/8/27"
+            "4/3/27-4/3/27",
+            "4/4/27-4/4/27",
+            "4/6/27-4/6/27",
+            "4/7/27-4/7/27",
+            "4/8/27-4/8/27"
         ],
         "instructors": [
             "Burcham, Michael R."
@@ -2403,7 +2415,7 @@
             "09:10a - 11:50a"
         ],
         "meeting_dates": [
-            "1/11/27-4/26/27"
+            "3/4/27-4/26/27"
         ],
         "instructors": [
             "Rieger, Joerg M."
@@ -2810,7 +2822,7 @@
         "capacity": "45",
         "enrolled": "45",
         "wl_capacity": "12",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -3288,7 +3300,7 @@
         "notes": "Students will be pre-enrolled in HOD 4951-01 and assigned to their final section of 4951 prior to the start of the semester. Refer to YES note for HOD 4950 for Capstone details.",
         "status": "Closed",
         "capacity": "12",
-        "enrolled": "146",
+        "enrolled": "147",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -3916,7 +3928,7 @@
         "notes": "See English Department Website for a more detailed course description.\n         \n            \n            Topic: Neuro-Culture: Literature & Brain Science",
         "status": "Open",
         "capacity": "16",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -4140,7 +4152,7 @@
             "W"
         ],
         "meeting_times": [
-            "12:30p - 03:30p"
+            "05:30p - 08:30p"
         ],
         "meeting_dates": [
             "1/11/27-4/26/27"
@@ -4171,7 +4183,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -6695,9 +6707,9 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "20",
-        "enrolled": "20",
+        "enrolled": "21",
         "wl_capacity": "12",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -7806,7 +7818,7 @@
         "capacity": "12",
         "enrolled": "14",
         "wl_capacity": "15",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "Psychological Sciences Course (Graduate School)"
         ],
@@ -7928,7 +7940,7 @@
         "capacity": "35",
         "enrolled": "21",
         "wl_capacity": "10",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "Next Steps Eligible"
         ],
@@ -8306,7 +8318,7 @@
         "notes": "Please note the HOD Capstone coursework is unique by design. HOD majors (JR and SR) who have (a) successfully completed the HOD 4949 Capstone Design requirements, (b) been approved for the HOD Capstone semester by the HOD Capstone Office and (c) completed the HOD core class prerequisites including HOD 1250, 1300, 2100, 2500, and 2700, WILL BE PRE-ENROLLED CAPSTONE CLASSES HOD 4950, 4951, 4952 and 4953. The content of the four courses is merged and meets on Monday mornings for one class/seminar from 9:05 - 12:00 CT to discuss all four courses. The Monday seminar time for students outside Nashville may vary. Students will receive notification about where to arrive for class and how to prep one week prior to the start of the semester. Students who have not met these requirements and have not been approved will be removed from the courses. Email hod.capstone@vanderbilt.edu with questions about prerequisites.",
         "status": "Open",
         "capacity": "160",
-        "enrolled": "146",
+        "enrolled": "147",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -8387,7 +8399,7 @@
         "notes": "For HDC Students only",
         "status": "Open",
         "capacity": "12",
-        "enrolled": "5",
+        "enrolled": "8",
         "wl_capacity": "3",
         "wl_occupied": "0",
         "attributes": null,
@@ -8463,9 +8475,9 @@
         "requirements": "HDC Majors",
         "description": "This course provides students with an initial clinical field experience in an approved community or organizational setting. Building on foundational counseling skills, students engage in supervised individual and group counseling while participating in a weekly seminar focused on case conceptualization, treatment planning, and ethical practice. The internship meets CACREP standards and prepares students for advanced field placements required for LPC-MHSP licensure in Tennessee. Supervision is provided by both site and faculty supervisors to support professional growth and development. [3]",
         "notes": "Open to HDC students only.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "12",
-        "enrolled": "12",
+        "enrolled": "9",
         "wl_capacity": "3",
         "wl_occupied": "0",
         "attributes": null,
@@ -8874,7 +8886,7 @@
         "notes": "The combined enrollment capacity of EES 1510 and 1515 is 105. Although seats may appear open in a section, if the combined capacity has been reached the course will close.",
         "status": "Open",
         "capacity": "80",
-        "enrolled": "60",
+        "enrolled": "61",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -9033,11 +9045,11 @@
         "session": "Regular Academic Session",
         "dates": "1/11/27 - 4/26/27",
         "requirements": "EES 1510 as co-req",
-        "description": "Laboratory to accompany 1510. Corequisite: 1510. One three-hour laboratory per week. Satisfies the AXLE lab course requirement when completed with 1510. Satisfies the CORE Inquiry Lab requirement when completed with 1510 at Vanderbilt.   [1] (No AXLE credit) (CORE: LB)",
+        "description": "Laboratory to accompany 1510. Corequisite: 1510. One three-hour laboratory per week. Satisfies the AXLE lab course requirement when completed with 1510. Satisfies the CORE Inquiry Lab requirement when completed with 1510 at Vanderbilt. [1] (No AXLE credit) (CORE: LB)",
         "notes": "Requires field trip participation, dates to be announced.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "20",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -9390,7 +9402,7 @@
         "capacity": "16",
         "enrolled": "16",
         "wl_capacity": "8",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: International Cultures",
             "CORE: C-Cultural & Interpretive Investigation",
@@ -9833,7 +9845,7 @@
         "requirements": "",
         "description": "(Also listed as MATH 3100)  Properties of real numbers, compactness and completeness. Limits, sequences and series, uniform convergence, and power series. Basic properties of functions on the real line, and the elementary theory of differentiation and integration. Emphasis on methods of proof used in advanced mathematics courses. No credit for students who have earned credit for 3100. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "5",
         "enrolled": "0",
         "wl_capacity": "5",
@@ -10510,7 +10522,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "36",
-        "enrolled": "35",
+        "enrolled": "34",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -10917,7 +10929,7 @@
         "capacity": "235",
         "enrolled": "235",
         "wl_capacity": "100",
-        "wl_occupied": "18",
+        "wl_occupied": "17",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -11008,7 +11020,7 @@
         "capacity": "215",
         "enrolled": "215",
         "wl_capacity": "100",
-        "wl_occupied": "73",
+        "wl_occupied": "72",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -11052,7 +11064,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "36",
+        "enrolled": "37",
         "wl_capacity": "40",
         "wl_occupied": "0",
         "attributes": null,
@@ -11132,7 +11144,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "40",
-        "wl_occupied": "21",
+        "wl_occupied": "22",
         "attributes": null,
         "meeting_days": [
             "W"
@@ -11508,7 +11520,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "40",
-        "wl_occupied": "13",
+        "wl_occupied": "12",
         "attributes": null,
         "meeting_days": [
             "R"
@@ -12696,7 +12708,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "40",
+        "enrolled": "39",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -12738,7 +12750,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -16083,9 +16095,9 @@
         "requirements": "",
         "description": "Introduction to the \"historian's craft.\" Reconstructing the past using primary documents such as diaries, letters, memoirs, and declassified government papers. Methods of historical research and reasoning through individual projects. Offered on a graded basis only. [3] (SBS)",
         "notes": "The past twenty years have refuted the once widespread notion that our globalizing world is moving toward a future without nations. But what is a nation, and why does nationality remain such a persistent category of identity? This writing seminar focuses on how historians have made sense of nationalism, while interrogating how history has been indispensable to nation-building around the world. Students are introduced to the basic skills and methods of historical analysis and to major debates about the purposes of history. Topics will include nationalism's affinities and tensions with other major modern political ideologies, such as liberalism, imperialism, fascism, socialism, and decolonization, as well as nationalism's relationship to identity categories such as race, class, and gender. Using the skills developed in this class, students will conclude the semester by writing their own original research essay analyzing a topic related to the seminar theme.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "15",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "8",
         "wl_occupied": "8",
         "attributes": [
@@ -17216,7 +17228,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "22",
+        "enrolled": "21",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -19549,7 +19561,7 @@
         "capacity": "17",
         "enrolled": "17",
         "wl_capacity": "10",
-        "wl_occupied": "7",
+        "wl_occupied": "6",
         "attributes": null,
         "meeting_days": [
             "M"
@@ -19867,7 +19879,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "13",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -21103,7 +21115,7 @@
         "notes": "See English Department Website for a more detailed course description.\n         \n            \n            You must submit five pages of your best fiction to lydi.conklin@vanderbilt.edu by November 15th to apply for this course.",
         "status": "Wait list",
         "capacity": "0",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "30",
         "wl_occupied": "1",
         "attributes": [
@@ -21769,7 +21781,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "100",
-        "enrolled": "59",
+        "enrolled": "60",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -21929,7 +21941,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "220",
-        "enrolled": "184",
+        "enrolled": "183",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -22802,7 +22814,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "11",
+        "enrolled": "13",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -24923,8 +24935,7 @@
             "1/11/27-4/23/27"
         ],
         "instructors": [
-            "Perry, Julie A.",
-            "Plummer, Carrie E."
+            "Perry, Julie A."
         ],
         "date_added": "2026-10-28T16:19:35.581415"
     },
@@ -25002,8 +25013,7 @@
             "1/11/27-4/23/27"
         ],
         "instructors": [
-            "Perry, Julie A.",
-            "Plummer, Carrie E."
+            "Perry, Julie A."
         ],
         "date_added": "2026-10-28T16:19:35.581423"
     },
@@ -25402,7 +25412,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "38",
+        "enrolled": "39",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -26016,7 +26026,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "152",
-        "enrolled": "54",
+        "enrolled": "53",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -26184,7 +26194,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "15",
-        "wl_occupied": "14",
+        "wl_occupied": "13",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -26580,9 +26590,9 @@
         "notes": "Total class capacity is 36 with seats reserved for students interested in the VU-NYC program for Fall 2027. If the course appears closed and the total class capacity has not been reached, please contact engineering oas@vanderbilt.edu for permission to enroll in this course if you are applying for the VU-NYC program.",
         "status": "Wait list",
         "capacity": "26",
-        "enrolled": "26",
+        "enrolled": "28",
         "wl_capacity": "16",
-        "wl_occupied": "7",
+        "wl_occupied": "5",
         "attributes": [
             "Eligible for Communication of Science and Tech",
             "Eligible for National Security"
@@ -27702,7 +27712,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -28701,7 +28711,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -32377,9 +32387,9 @@
         "requirements": "",
         "description": "This course will focus on professional development for new genetic counselors. Topics are organized into sections and will address skills needed to secure employment and function as a genetic counselor in both clinical and non-clinical settings. Content addressed will include CV and cover letter development, job searching and expanding roles for genetic counselors, professional conduct, leadership skills, professional development.",
         "notes": null,
-        "status": "Open",
+        "status": "Closed",
         "capacity": "8",
-        "enrolled": "7",
+        "enrolled": "8",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -32631,7 +32641,7 @@
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "15",
-        "wl_occupied": "5",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Perspectives"
         ],
@@ -37064,7 +37074,7 @@
         "notes": "Must have permission of the Director of Honors. Registration must be completed through the Neuroscience Program Office. See instructions at https://as.vanderbilt.edu/neuroscience/the-honorsprogram/",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -38394,7 +38404,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "6",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "Eligible for Undergraduate Business Minor",
             "Eligible for the Sports and Society Minor"
@@ -39639,7 +39649,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "28",
+        "enrolled": "29",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -40164,7 +40174,7 @@
         "notes": "Instructor approval required for students outside the biomedical informatics degree program to enroll. Please contact rischelle.jenkins@vanderbilt.edu to register",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -40565,7 +40575,7 @@
         "notes": null,
         "status": "Closed",
         "capacity": "17",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -42119,7 +42129,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "100",
-        "enrolled": "49",
+        "enrolled": "48",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -42710,7 +42720,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "160",
-        "enrolled": "139",
+        "enrolled": "140",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -43470,7 +43480,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "5",
-        "enrolled": "3",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -43672,7 +43682,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "5",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -44441,7 +44451,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "6",
+        "enrolled": "5",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -45455,7 +45465,7 @@
         "notes": "Satisfies LHS",
         "status": "Wait list",
         "capacity": "30",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "5",
         "wl_occupied": "4",
         "attributes": [
@@ -50305,7 +50315,7 @@
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.\n         \n            \n            Instructor: Seyi Osundeko",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -51362,7 +51372,7 @@
         "notes": "Course is open to students in the online EdD in leadership and learning in organizations program only.",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "4",
+        "enrolled": "6",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -51565,7 +51575,7 @@
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -51777,7 +51787,7 @@
         "notes": "Registration only with permission of instructor.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -52968,7 +52978,7 @@
         "notes": "Instructor approval required to enroll. Student: please ask instructor to email Blair Registrar to enroll you in this class.",
         "status": "Open",
         "capacity": "5",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -55061,7 +55071,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "130",
-        "enrolled": "50",
+        "enrolled": "51",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -55221,7 +55231,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "130",
-        "enrolled": "130",
+        "enrolled": "129",
         "wl_capacity": "50",
         "wl_occupied": "24",
         "attributes": [
@@ -56307,9 +56317,9 @@
         "notes": "This course continues to guide students in acquiring the fundamentals of German for meaningful communication in an authentic cultural context. Students will develop basic language skills through practice in listening, speaking, reading, and writing. Topics of discussion include travel, education, health, entertainment, shopping, and Germany's role in the European Union. Students will read and discuss German texts from a variety of media to enhance their knowledge of German, Austria, and Swiss cultures. Prerequisite GER 1101 or equivalent.",
         "status": "Wait list",
         "capacity": "12",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "8",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -58238,7 +58248,7 @@
         "notes": "In this seminar-style course, we will use a systems thinking approach to explore water and health holistically. Topics include the relationship between water sources (e.g., groundwater, rivers, and lakes) and water used for WASH services (drinking water, sanitation, and hygiene), agriculture, and industry. We will explore how wastewater can be used as a public health surveillance tool.  We will apply human body systems and sensitive subpopulations approaches to contaminated drinking water to understand who is at increased risk of unsafe water. The scope will include rural-to-urban areas in the US and will address global water challenges. The course will include several field trips and guest speakers who will provide real-world context for water and health. Not open to FR or SO. Seats are reserved for HOD senior and junior majors and minors. This course will count in Domain 3: Community/Policy.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "15",
         "wl_occupied": "1",
         "attributes": [
@@ -58926,9 +58936,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "15",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "5",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -59208,7 +59218,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "10",
-        "enrolled": "8",
+        "enrolled": "7",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -59963,7 +59973,7 @@
         "notes": "This course takes place on the Vanderbilt NYC Campus. The start and end time listed for this course is in the Eastern Time Zone.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -60405,7 +60415,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "16",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "12",
         "wl_occupied": "1",
         "attributes": [
@@ -60939,7 +60949,7 @@
         "notes": "Students enrolled in MATH 1200-01 must also register for either MATH 1200-02, or 03.",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "16",
+        "enrolled": "17",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -65243,7 +65253,7 @@
         "capacity": "36",
         "enrolled": "35",
         "wl_capacity": "25",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -65640,8 +65650,8 @@
         "requirements": "MATH 1301 and PHYS 1601 are corequisites for this course.",
         "description": "Vector analysis of two- and three-dimensional equilibrium of particles, rigid bodies, trusses, frames, and machines. Internal forces, shear and moment diagrams, cables, centroids, moments of inertia, and friction. Credit offered for only one of CE 2200 or BME 2100. Corequisites: MATH 1301, PHYS 1601. FALL, SPRING, SUMMER [3]",
         "notes": null,
-        "status": "Closed",
-        "capacity": "20",
+        "status": "Open",
+        "capacity": "25",
         "enrolled": "22",
         "wl_capacity": "0",
         "wl_occupied": "0",
@@ -65964,7 +65974,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "53",
+        "enrolled": "52",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -66970,7 +66980,7 @@
         "notes": "Satisfies EHIST",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -67256,7 +67266,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "27",
+        "enrolled": "28",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -68059,7 +68069,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "8",
+        "enrolled": "7",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": null,
@@ -68414,7 +68424,7 @@
         "notes": "Students enrolled in MATH 1200-01 must also register for either MATH 1200-02, or 03.\n         \n            \n            All calculus sections will have evening midterm exams 7-8:15pm on 2/4, 3/4, and 4/8, as well as an evening final exam.",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "30",
+        "enrolled": "31",
         "wl_capacity": "25",
         "wl_occupied": "0",
         "attributes": [
@@ -68578,7 +68588,7 @@
         "capacity": "18",
         "enrolled": "18",
         "wl_capacity": "15",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -68777,7 +68787,7 @@
         "notes": "MBA Only",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "31",
+        "enrolled": "30",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -70251,7 +70261,7 @@
         "notes": "MBA only.",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "30",
+        "enrolled": "31",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -70414,7 +70424,7 @@
         "notes": "MMark and MBA",
         "status": "Wait list",
         "capacity": "30",
-        "enrolled": "45",
+        "enrolled": "44",
         "wl_capacity": "5",
         "wl_occupied": "1",
         "attributes": [
@@ -75734,7 +75744,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "16",
-        "enrolled": "18",
+        "enrolled": "17",
         "wl_capacity": "10",
         "wl_occupied": "1",
         "attributes": [
@@ -79277,11 +79287,11 @@
         "requirements": "Prerequisite: H&OD first or second majors and Sophomore, Junior, or Senior Registration Group.",
         "description": "The course provides a general overview of social, economic, and other environmental factors impacting the world of work and helps students in understanding how organizations are responding to this changing landscape. The course also enables students to critically engage this context by developing competencies and skills which will be applicable in a diversity of settings. [3]",
         "notes": "Not open to first year students. Seats are reserved for HOD SO, JR, and SR majors and minors. This course will count in Domain 1: Individual/Interpersonal.",
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "15",
-        "wl_occupied": "13",
+        "wl_occupied": "15",
         "attributes": [
             "Human & Organizational Development",
             "HOD Domain 1",
@@ -79827,7 +79837,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -80109,7 +80119,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "20",
-        "wl_occupied": "7",
+        "wl_occupied": "6",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -80150,7 +80160,7 @@
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "15",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -80228,7 +80238,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "100",
-        "enrolled": "15",
+        "enrolled": "17",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": null,
@@ -80507,7 +80517,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "12",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -80710,7 +80720,7 @@
         "capacity": "125",
         "enrolled": "125",
         "wl_capacity": "25",
-        "wl_occupied": "24",
+        "wl_occupied": "23",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Medical School Catalog",
@@ -80798,7 +80808,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "22",
+        "enrolled": "21",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -80929,7 +80939,7 @@
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "12",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "Eligible for Medicine Health and Society",
             "Eligible for Psychology",
@@ -82396,7 +82406,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "9",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -82978,7 +82988,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "10",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: A-Written & Creative Expression",
@@ -83222,7 +83232,7 @@
         "notes": null,
         "status": "Closed",
         "capacity": "296",
-        "enrolled": "296",
+        "enrolled": "295",
         "wl_capacity": "10",
         "wl_occupied": "10",
         "attributes": [
@@ -83427,7 +83437,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "4",
+        "enrolled": "5",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -83965,7 +83975,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "17",
+        "enrolled": "19",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -84204,7 +84214,7 @@
         "notes": "Required to register for CHEM 2222 lecture, discussion, and 2222L.\n         \n            \n            Learning Assistants will be present in this lecture.\n         \n            \n            Students registering for Sec 01 of 2222 should register for Sec 21, 32, 52, 54, or 55 for discussion.",
         "status": "Open",
         "capacity": "120",
-        "enrolled": "106",
+        "enrolled": "105",
         "wl_capacity": "25",
         "wl_occupied": "0",
         "attributes": [
@@ -84247,7 +84257,7 @@
         "notes": "Enrollment in this course is limited to students in the Doctor of Ministry degree program in integrative chaplaincy. Instruction is delivered online.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "24",
+        "enrolled": "23",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -84369,9 +84379,9 @@
         "notes": "Required to register for CHEM 2222 lecture, discussion, and 2222L.\n         \n            \n            Learning Assistants will be present in this lecture.\n         \n            \n            Students registering for Sec 04 of 2222 should register for Sec 25, 31, 43, 44, 51, or 62 for discussion.",
         "status": "Wait list",
         "capacity": "156",
-        "enrolled": "155",
+        "enrolled": "156",
         "wl_capacity": "20",
-        "wl_occupied": "17",
+        "wl_occupied": "16",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Medicine Health and Society",
@@ -84658,9 +84668,9 @@
         "requirements": "",
         "description": "This course will introduce students to the Vanderbilt Divinity School Doctor of Ministry Research Project and guide them through the process of completing a successful proposal for their projects. [4]",
         "notes": null,
-        "status": "Closed",
+        "status": "Open",
         "capacity": "5",
-        "enrolled": "5",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -84824,7 +84834,7 @@
         "notes": "Students registering for Sec 01 of 2222 lecture should register for Sec 21, 32, 52, 54, or 55 for discussion.",
         "status": "Open",
         "capacity": "24",
-        "enrolled": "22",
+        "enrolled": "21",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -85774,9 +85784,9 @@
         "notes": "Students registering for Sec 04 of 2222 should register for Sec 25, 31, 43, 44, 51, or 62 for discussion",
         "status": "Wait list",
         "capacity": "26",
-        "enrolled": "25",
+        "enrolled": "26",
         "wl_capacity": "12",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Medicine Health and Society",
@@ -86721,7 +86731,7 @@
         "capacity": "40",
         "enrolled": "38",
         "wl_capacity": "15",
-        "wl_occupied": "7",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for National Security",
@@ -86996,7 +87006,7 @@
         "notes": "Please contact professor Mario Avila at mario.avila@vanderbilt.edu if you have any questions.",
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "21",
+        "enrolled": "25",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -87076,7 +87086,7 @@
         "notes": "If you are a student outside of Owen and are interested in enrolling in MGT 6552, please contact professor Mario Avila at mario.avila@vanderbilt.edu.",
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "20",
+        "enrolled": "23",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -88215,7 +88225,7 @@
         "notes": "Enrollment in this course is limited to students in the Doctor of Ministry degree program in integrative chaplaincy. Instruction is delivered online.",
         "status": "Open",
         "capacity": "37",
-        "enrolled": "33",
+        "enrolled": "34",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -88525,9 +88535,9 @@
         "requirements": "",
         "description": "Students will complete and defend their Doctor of Ministry Research Project. [4]",
         "notes": null,
-        "status": "Open",
+        "status": "Closed",
         "capacity": "7",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -89211,7 +89221,7 @@
         "notes": "Students enrolled in MATH 1200-10 must also register for either MATH 1200-11, or 12.\n         \n            \n            All calculus sections will have evening midterm exams 7-8:15pm on 2/4, 3/4, and 4/8, as well as an evening final exam.",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "25",
         "wl_occupied": "0",
         "attributes": [
@@ -89332,7 +89342,7 @@
         "notes": "Students enrolled in MATH 1200-10 must also register for either MATH 1200-11, or 12.",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "17",
+        "enrolled": "16",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -90171,7 +90181,7 @@
         "requirements": "",
         "description": "Theory and practice in speaking before an audience. Problems of preparation, content, organization, language, and delivery are treated. [3] (HCA) (CORE A, C) (LE HFA)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "15",
         "enrolled": "14",
         "wl_capacity": "12",
@@ -90876,7 +90886,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "20",
-        "enrolled": "21",
+        "enrolled": "20",
         "wl_capacity": "10",
         "wl_occupied": "3",
         "attributes": [
@@ -91366,7 +91376,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "20",
-        "wl_occupied": "16",
+        "wl_occupied": "17",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: LB-Inquiry Lab",
@@ -91452,7 +91462,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "20",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: LB-Inquiry Lab",
@@ -92818,9 +92828,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "12",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "3",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "T"
@@ -93250,7 +93260,7 @@
         "notes": "Please contact professor Mario Avila at mario.avila@vanderbilt.edu if you have any questions.",
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "21",
+        "enrolled": "26",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -93954,9 +93964,9 @@
         "requirements": "MSE 1500 is required as a corequisite for MSE 1500L",
         "description": "Laboratory for MSE 1500. One three-hour laboratory per week. Corequisite: MSE 1500. SPRING. [1]",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "12",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "3",
         "wl_occupied": "0",
         "attributes": null,
@@ -94988,7 +94998,7 @@
         "requirements": "Prerequisites: CS3250, CS 3251, CS 3270, one of MATH 2810, MATH 2820, or MATH 3640, and one of CS 3262, CS 4260, CS 4262, CS 4267, or ECE 4363.",
         "description": "[Variable credit: 1-3 each semester]",
         "notes": "As machine learning models are increasingly being employed to aid critical decision-making in high-stakes domains such as healthcare, autonomous driving, finance, and law, it becomes important to ensure that relevant stakeholders are able to understand the behavior of these models. Such an understanding helps determine if, when, and how much to rely on the outputs generated by these models. This course aims to familiarize students with the recent advances in the emerging field of eXplainable Artificial Intelligence (XAI). In this course, we will learn the notion of explainability from the perspective of different end users (e.g., doctors, ML researchers/engineers), discuss in detail different classes of interpretable models and post hoc explanations (e.g., rule-based and prototype-based models, feature attributions, counterfactual explanations, mechanistic interpretability), and explore the connections between explainability and fairness, robustness, and privacy.\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "20",
         "enrolled": "13",
         "wl_capacity": "24",
@@ -95425,7 +95435,7 @@
         "notes": "This class is an introduction to modern proof assistants, software to verify the correctness of software and mathematical proofs, covering both theoretical foundations and current practice. Topics to be covered: constructive logic, simple and dependent type theory, the Lean proof assistant, auto-formalization using large language models.\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": null,
@@ -95864,8 +95874,8 @@
         "description": "Variable credit [1-3] each semester",
         "notes": "What does it mean for AI systems to be good? How do we evaluate them? Why does that matter? This course focuses on verified benchmark datasets as the foundational infrastructures of how AI systems are measured and assessed. Drawing on literature from dataset creation, categorization and measurement, the course traces a history of how AI systems are evaluated on technical tasks, towards how social impacts (safety, bias, existential risk) are measured today through verified benchmarks. Assignments include an anatomy of benchmark dataset, and final assignment will be proposing a benchmark dataset to measure the capabilities of AI systems.",
         "status": "Open",
-        "capacity": "30",
-        "enrolled": "10",
+        "capacity": "24",
+        "enrolled": "9",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": null,
@@ -96571,9 +96581,9 @@
         "requirements": "Prerequisite: GC 7525",
         "description": "Genetic Counseling Practicum 4 is the last part of a Genetic Counseling Practicum series that provides students the opportunity to integrate knowledge, skills and attitudes (KSA's) of genetic counseling in a clinical setting. Within the RIME framework, the goal of this course is to consistently demonstrate the Reporter, Interpreter, and Manager level skills learned from their previous clinical experiences (GC7510, GC7515, GC7520, GC7525), and integrate skills from the educator level at time across various practice domains. As part of this course, students will attend case conferences with colleagues in which students will present and discuss clinical cases. Depending on the clinic, students may also attend clinical case conferences or other meetings. Prerequisite: GC7525",
         "notes": null,
-        "status": "Open",
+        "status": "Closed",
         "capacity": "8",
-        "enrolled": "7",
+        "enrolled": "8",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -97131,7 +97141,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "15",
+        "wl_occupied": "14",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97250,7 +97260,7 @@
         "notes": "The maximum enrollment is limited to 36 students due to classroom capacity. No additional seats will be made available.",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "18",
         "wl_occupied": "1",
         "attributes": [
@@ -97875,7 +97885,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "100",
-        "enrolled": "36",
+        "enrolled": "35",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -97959,7 +97969,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "150",
-        "enrolled": "129",
+        "enrolled": "131",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -98007,7 +98017,7 @@
         "capacity": "70",
         "enrolled": "32",
         "wl_capacity": "75",
-        "wl_occupied": "25",
+        "wl_occupied": "24",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Data Science Minor"
@@ -98539,7 +98549,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "70",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "75",
         "wl_occupied": "0",
         "attributes": [
@@ -101426,7 +101436,7 @@
         "notes": "This course can also count towards the Business Minor.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -102835,7 +102845,7 @@
         "notes": "$2,207.00 music fee (45-minute private lesson 2026-2027) is charged to Non-Bachelor of Music students for enrollments. No adjustment will be made to fee after the last calendar day to drop Blair performance classes. Minors and 2nd Music Majors receive 50% discount.\n         \n            \n            STUDENTS WHO HAVE NOT YET STUDIED PIANO AT VANDERBILT MUST ENROLL IN PIAN 1100 SECTION 00. Students with no prior piano experience should enroll in PIAN 1010.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "2",
+        "enrolled": "3",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -102999,7 +103009,7 @@
         "notes": "$1,575.00 music fee (30-minute private lesson 2026-2027) is charged to Non-Bachelor of Music students for enrollments. No adjustment will be made to fee after the last calendar day to drop Blair performance classes. Minors and 2nd Music Majors receive 50% discount.\n         \n            \n            STUDENTS WHO HAVE NOT YET STUDIED PIANO AT VANDERBILT MUST ENROLL IN PIAN 1100 SECTION 00. Students with no prior piano experience should enroll in PIAN 1010.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -103202,7 +103212,7 @@
         "notes": "$2,768.00 music fee (60-minute private lesson 2026-2027) is charged to Non-Bachelor of Music students for enrollments. No adjustment will be made to fee after the last calendar day to drop Blair performance classes. Minors and 2nd Music Majors receive 50% discount.\n         \n            \n            STUDENTS WHO HAVE NOT YET STUDIED PIANO AT VANDERBILT MUST ENROLL IN PIAN 1100 SECTION 00. Students with no prior piano experience should enroll in PIAN 1010.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -110801,7 +110811,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -111553,6 +111563,8 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
+            "Mcconnell, Vic L.",
+            "Cashion, Gregory L. (Secondary)",
             "Gokhale, Sanjiv B. (Secondary)"
         ],
         "date_added": "2026-10-28T16:22:25.387168"
@@ -111631,6 +111643,8 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
+            "Mcconnell, Vic L.",
+            "Cashion, Gregory L. (Secondary)",
             "Gokhale, Sanjiv B. (Secondary)"
         ],
         "date_added": "2026-10-28T16:22:25.387174"
@@ -112072,7 +112086,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -113563,7 +113577,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -116406,13 +116420,22 @@
         "wl_occupied": "0",
         "attributes": null,
         "meeting_days": [
-            "MTWRFSU"
+            "S",
+            "U",
+            "T",
+            "W"
         ],
         "meeting_times": [
-            "08:00a - 12:00p"
+            "08:30a - 12:30p",
+            "01:30p - 05:30p",
+            "08:30a - 12:30p",
+            "01:30p - 05:30p"
         ],
         "meeting_dates": [
-            "1/9/27-5/8/27"
+            "4/3/27-4/3/27",
+            "4/4/27-4/4/27",
+            "4/6/27-4/6/27",
+            "4/7/27-4/7/27"
         ],
         "instructors": [
             "Owens, David A."
@@ -117373,24 +117396,16 @@
         "requirements": "MGT 6371 as co-req",
         "description": "This course builds upon the business process innovation concepts introduced in the introductory operations management course and examines material, information, and cash flows between firms within a supply chain. Topics include supply chain strategy, demand forecasting and inventory management methods for short and long lifecycle products, supply chain collaboration and coordination, and operational methods for managing supply chain risk. Prerequisite: MGT 6371. [2]",
         "notes": null,
-        "status": "Closed",
+        "status": "Cancelled Section",
         "capacity": "0",
-        "enrolled": "12",
+        "enrolled": "0",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
-        "meeting_days": [
-            "TR"
-        ],
-        "meeting_times": [
-            "09:45a - 11:15a"
-        ],
-        "meeting_dates": [
-            "3/15/27-4/30/27"
-        ],
-        "instructors": [
-            "Alan, Yasin"
-        ],
+        "meeting_days": [],
+        "meeting_times": [],
+        "meeting_dates": [],
+        "instructors": [],
         "date_added": "2026-10-28T16:22:25.387494"
     },
     {
@@ -117492,7 +117507,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -118082,7 +118097,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "15",
         "wl_occupied": "1",
         "attributes": [
@@ -119575,7 +119590,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -121168,7 +121183,7 @@
         "notes": "This section is for MSN, PMC and DNP students only. Students can self-enroll in any open section.",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "33",
+        "enrolled": "34",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -125080,7 +125095,7 @@
         "capacity": "90",
         "enrolled": "90",
         "wl_capacity": "40",
-        "wl_occupied": "14",
+        "wl_occupied": "12",
         "attributes": [
             "Eligible for Communication of Science and Tech",
             "Eligible for Data Science Minor"
@@ -126688,9 +126703,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "15",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -127429,7 +127444,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "200",
-        "enrolled": "167",
+        "enrolled": "168",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -128573,9 +128588,9 @@
         "requirements": "Prerequisite: PHYS 1601, MATH 1301, CS 1101 or 1103 or 1104.",
         "description": "Structure and mechanics of the musculoskeletal system and the properties and strength of biological materials. Application of Newtonian mechanics, statics, and strength of materials to bone, muscle, tendon, other biological material, and medical devices. Credit offered for only one of BME 2100 or CE 2200. Prerequisite: PHYS 1601, MATH 1301, CS 1101 or 1103 or 1104. [3]",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "35",
-        "enrolled": "34",
+        "enrolled": "35",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -128651,8 +128666,8 @@
         "requirements": "Prerequisite: MATH 1301. Corequisite: CHEM 1602",
         "description": "A foundation for advanced work in chemical engineering. Process problems of a chemical and physico-chemical nature. Emphasis on stoichiometry, material balances, and energy balances required for design computation. Prerequisite: MATH 1301. Corequisite: CHEM 1602. FALL, SPRING. [3]",
         "notes": null,
-        "status": "Wait list",
-        "capacity": "24",
+        "status": "Open",
+        "capacity": "30",
         "enrolled": "24",
         "wl_capacity": "10",
         "wl_occupied": "0",
@@ -128768,9 +128783,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Closed",
+        "status": "Open",
         "capacity": "15",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -128813,7 +128828,7 @@
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -130083,7 +130098,7 @@
         "notes": null,
         "status": "Closed",
         "capacity": "60",
-        "enrolled": "60",
+        "enrolled": "59",
         "wl_capacity": "5",
         "wl_occupied": "5",
         "attributes": [
@@ -130170,7 +130185,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "20",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -131377,7 +131392,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -132325,9 +132340,9 @@
         "requirements": "Prerequisite: Math 2501, 2600, or all of 2100, 2300, and 2410.",
         "description": "Properties of real numbers, compactness and completeness. Limits, sequences and series, uniform convergence, and power series. Basic properties of functions on the real line, and the elementary theory of differentiation and integration. Emphasis on methods of proof used in advanced mathematics courses. Prerequisite: 2501, 2600, or all of 2100, 2300, and 2410. [3] (MNS)",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "20",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -134929,7 +134944,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "10",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -135637,11 +135652,11 @@
         "requirements": "",
         "description": "tudy of the seven chakras, or energy centers, of the body. Emphasis on aligning the chakras through gentle yoga practice (beginner level), and cultivating student well-being. Offered on a pass/fail basis. FALL, SPRING. [1]",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "5",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": null,
         "meeting_days": [
             "TR"
@@ -136712,7 +136727,7 @@
         "notes": "$1,575.00 music fee (30-minute private lesson 2026-2027) is charged to Non-Bachelor of Music students for enrollments. No adjustment will be made to fee after the last calendar day to drop Blair performance classes. Minors and 2nd Music Majors receive 50% discount.\n         \n            \n            Students who have not yet studied voice at Vanderbilt must enroll in VOIC 1100 section 00",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -137440,11 +137455,11 @@
         "requirements": "JAPN 1102 enrollment reqts",
         "description": "No credit for students who have earned credit for a more advanced Japanese language course. Prerequisite: 1012 or 1101. [4] (INT) (CORE LA)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "10",
-        "enrolled": "9",
+        "enrolled": "11",
         "wl_capacity": "5",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -137649,7 +137664,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "22",
+        "enrolled": "21",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -138614,11 +138629,11 @@
         "requirements": "Prerequisite: ECON 3010 or 3012..",
         "description": "International trade in goods and services. Patterns of trade; gains and losses from trade, tariffs, and other commercial policies; economic integration; and international factor movements. Offered on a graded basis only. Prerequisite: 3010 or 3012. [3] (SBS)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "12",
-        "wl_occupied": "12",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for European Studies",
@@ -139185,7 +139200,7 @@
         "notes": "Topic: Media, Culture, and Identity",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -143301,7 +143316,7 @@
         "notes": "FULL TITLE: \"How to Survive a Warming Planet: Understanding Climate Mitigation, Adaptation, and Resilience\" DESCRIPTION: The course moves beyond climate change science or impacts of the climate crisis to examine existing and potential climate policy responses, and their social, environmental, and ethical dimensions. Drawing from social science, public health, and environmental science fields, students will take a comparative, case-based approach to understanding policies of climate mitigation, adaptation, and resilience across the world. Exploring different nations, regions, and global efforts to reduce emissions and adapt to climate impacts, students will learn about how government, corporations, and civil society shape climate action and how to evaluate climate policies for their social and environmental impacts. Policies of particular interest may include but are not limited to systems of climate governance, finance, energy transitions, disaster preparedness, food system and water sustainability, and urban planning. CAPACITY TAGS: B,E. DEPARTMENT CREDIT: Available for elective credit in Climate and Environmental Studies major/minor.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "19",
+        "enrolled": "18",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -143766,7 +143781,7 @@
         "notes": "FULL TITLE: \"AI on Trial: Humans, Technology, and the Production of Meaning\" DESCRIPTION: This course examines artificial intelligence through the lens of the humanities, offering critical frameworks for understanding how technologies of thought and communication reshape culture, society, and the process of meaning making. Drawing on philosophy, history, media theory, and cultural studies, we trace a genealogy of techno-criticism from Plato to contemporary debates about machine learning, authorship, and labor. Students from any discipline will learn to analyze AI's promises and perils using humanistic methods: close reading, ethical reasoning, historical comparison, and critical evaluation of evidence. The course foregrounds urgent questions: How do AI training practices raise copyright and fair use concerns? What are the environmental costs of large-scale computation, and how should we weigh them against claimed benefits? How might dependence on AI-generated text affect cognitive skills, critical thinking capacity, and the ability",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "29",
+        "enrolled": "30",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -143851,11 +143866,11 @@
         "requirements": "A&S Sophomore, Junior, Senior, or transfer students only. Max 2 course enrollments",
         "description": "Topics vary.  Courses in this series explore big questions and complex problems from a variety of disciplinary perspectives. As part of the new A&S College Core, Exploratory Core courses are designed for the second year, are broad in topic, and help students discover paths to new interests and more specialized study. Students are limited to two completions of CORE 2500. Limited to A&S students. Not open to freshmen. [3]",
         "notes": "FULL TITLE: \"Climate Futures\" DESCRIPTION: Climate change is changing the world around us, from the food we grow and the cities we live in to energy, health, ecosystems, and the economy. But what can we actually do about it? Climate Futures explores practical solutions to climate change and asks how societies can build a more sustainable and resilient future. Students will examine approaches to reducing greenhouse gas emissions, adapting to climate impacts, and emerging technologies such as geoengineering. Through real-world examples from around the world and our local communities, we will explore solutions in energy, agriculture, cities, ecosystems, health, and policy. Students will learn how to evaluate evidence, work with climate and sustainability data, discuss competing ideas, and communicate solutions clearly. The course is designed for students from all majors who are curious about climate change and want to understand how science, technology, policy, and human choices can shape our future. CAPACITY TAGS: A,D. DEPARTMENT CREDIT: Available for elective credit in Earth and Environmental Sciences major/minor, and Climate and Environmental Studies major/minor.",
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "5",
-        "wl_occupied": "4",
+        "wl_occupied": "5",
         "attributes": [
             "CORE: A-Written & Creative Expression",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -143896,7 +143911,7 @@
         "notes": "FULL TITLE: Immigration in the Ancient and Modern Mediterranean DESCRIPTION: In this course, processes of immigration in the ancient world (especially Greece) and the European Union will serve as a springboard to study the effect of human mobility on social, economic, and political developments in the past and today, especially regarding the role of immigration in communication and cultural exchange. By analyzing historical literary/legal documents and archaeological material, together with foundational ideas from the fields of political science and sociology, this course will evaluate how immigration has played a major role in the evolution of ancient and modern societies. CAPACITY TAGS: C.E. DEPARTMENT CREDIT: Available for elective credit in Classical Studies and Mediterranean Studies major/minor",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "18",
+        "enrolled": "17",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -146137,7 +146152,7 @@
         "description": "Thermodynamic basis of chemical equilibrium. Analysis of chemical kinetic data and application to the design of chemical reactors. Batch, semibatch, and flow reactors are considered in both steady-state and transient operation. Brief treatments of catalysis and physical and chemical adsorption. Prerequisite: CHBE 2200. SPRING. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
-        "capacity": "45",
+        "capacity": "38",
         "enrolled": "28",
         "wl_capacity": "15",
         "wl_occupied": "0",
@@ -146913,9 +146928,9 @@
         "requirements": "",
         "description": "Close study and criticism of poems. The nature of poetry, and the process of literary explication. [3] (HCA) (CORE A, C) (LE HFA)",
         "notes": "Please see English Department website for a more detailed description.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "16",
-        "enrolled": "16",
+        "enrolled": "15",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -147088,7 +147103,7 @@
         "notes": "See English Department Website for a more detailed course description. Please contact n.tooley@vanderbilt.edu to confirm your prerequisites for departmental consent and to be enrolled in this course.",
         "status": "Open",
         "capacity": "12",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -150311,7 +150326,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -150713,7 +150728,7 @@
         "notes": "Open to all SO, JR and non-HOD FR. Not open to Seniors. Lab days for this class are on Wednesdays - if you are a student athlete that travels on multiple Wednesdays, please do not enroll. LAB ABSENCES CANNOT BE ACCOMMODATED.",
         "status": "Wait list",
         "capacity": "30",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "15",
         "wl_occupied": "4",
         "attributes": [
@@ -151082,7 +151097,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "15",
-        "wl_occupied": "10",
+        "wl_occupied": "11",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -152550,7 +152565,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "38",
+        "enrolled": "37",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -153085,7 +153100,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "52",
+        "enrolled": "53",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -155699,7 +155714,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -156563,7 +156578,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -158113,9 +158128,9 @@
         "requirements": "Prerequisite: CHEM 1601. Corequisite: CHEM 1602L. Not open to students who have earned credit for CHEM 1020 without permission.",
         "description": "Continuation of 1601. General principles of chemistry for science and engineering students. Composition and structure of matter, chemical reactions, bonding, solution chemistry, and kinetics. Thermodynamics, equilibrium, acids and bases, electrochemistry, and coordination compounds. Three lectures per week and a recitation period. Not open to students who have earned credit for CHEM 1020 without permission. Serves as repeat credit for 1020. Prerequisite: 1601. Corequisite: 1602L. [3] (MNS) (CORE D) (LE MNS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "25",
-        "enrolled": "25",
+        "enrolled": "23",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -158289,7 +158304,7 @@
         "notes": "Students will be pre-enrolled in HOD 4952-01. Refer to YES note for HOD 4950 for Capstone details.",
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "146",
+        "enrolled": "147",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -158331,7 +158346,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "20",
+        "enrolled": "19",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -158415,7 +158430,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "15",
         "wl_occupied": "2",
         "attributes": [
@@ -158870,9 +158885,9 @@
         "requirements": "Prerequisite: CHEM 1601. Corequisite: CHEM 1602L. Not open to students who have earned credit for CHEM 1020 without permission.",
         "description": "Continuation of 1601. General principles of chemistry for science and engineering students. Composition and structure of matter, chemical reactions, bonding, solution chemistry, and kinetics. Thermodynamics, equilibrium, acids and bases, electrochemistry, and coordination compounds. Three lectures per week and a recitation period. Not open to students who have earned credit for CHEM 1020 without permission. Serves as repeat credit for 1020. Prerequisite: 1601. Corequisite: 1602L. [3] (MNS) (CORE D) (LE MNS)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "25",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "15",
         "wl_occupied": "3",
         "attributes": [
@@ -159737,7 +159752,7 @@
         "notes": "Students will be pre-enrolled in HOD 4953-01. Refer to YES note for HOD 4950 for Capstone details.",
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "146",
+        "enrolled": "147",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -160732,7 +160747,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "31",
+        "enrolled": "30",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -161494,7 +161509,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "135",
-        "enrolled": "134",
+        "enrolled": "133",
         "wl_capacity": "30",
         "wl_occupied": "3",
         "attributes": [
@@ -161651,11 +161666,11 @@
         "requirements": "Not open to students who have earned credit for PHYS 1501 or 1901 without permission.",
         "description": "Normally accompanied by 1601L. Calculus-based introduction to general physics and its applications. Mechanics, heat, and sound. Potential majors are strongly advised to take MATH 1300 or a higher level calculus course. Prior study of calculus or concurrent enrollment in MATH 1200 or 1300 is expected. Serves as repeat credit for PHYS 1501. Not open to students who have earned credit for 1901 without permission. Credit for this course and 1901 will not exceed 5 hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. [3] (MNS) (LE MNS)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "30",
-        "wl_occupied": "30",
+        "wl_occupied": "29",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -161735,11 +161750,11 @@
         "requirements": "Pre- or co-requisite 1501 or 1601. Not open to students who have earned credit for PHYS 1501L or 1901 without permission.",
         "description": "Laboratory to accompany Physics 1501 and Physics 1601. Satisfies the AXLE lab course requirement when completed with 1501 or 1601. Serves as repeat credit for PHYS 1501L. Not open to students who have earned credit for 1901 without permission. Credit for this course and 1901 will not exceed 5 credit hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. Pre- or co-requisite 1501 or 1601. [1] (No AXLE credit) (CORE: LB)",
         "notes": "The maximum enrollment is limited to 36 students due to classroom capacity. No additional seats will be made available.",
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "36",
-        "enrolled": "35",
+        "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "18",
+        "wl_occupied": "17",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -161778,7 +161793,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "0",
+        "enrolled": "48",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -161817,7 +161832,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "20",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -162096,11 +162111,11 @@
         "requirements": "Pre- or co-requisite 1501 or 1601. Not open to students who have earned credit for PHYS 1501L or 1901 without permission.",
         "description": "Laboratory to accompany Physics 1501 and Physics 1601. Satisfies the AXLE lab course requirement when completed with 1501 or 1601. Serves as repeat credit for PHYS 1501L. Not open to students who have earned credit for 1901 without permission. Credit for this course and 1901 will not exceed 5 credit hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. Pre- or co-requisite 1501 or 1601. [1] (No AXLE credit) (CORE: LB)",
         "notes": "The maximum enrollment is limited to 36 students due to classroom capacity. No additional seats will be made available.",
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "18",
+        "wl_occupied": "17",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -162299,7 +162314,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "17",
+        "wl_occupied": "16",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -163024,7 +163039,7 @@
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "40",
-        "wl_occupied": "12",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -163264,7 +163279,7 @@
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "40",
-        "wl_occupied": "38",
+        "wl_occupied": "37",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -163911,7 +163926,7 @@
         "notes": "Students enrolled in MATH 1201 01 must also register for either MATH 1201 02 or MATH 1201 03.\n         \n            \n            All calculus sections will have evening midterm exams 7-8:15pm on 2/4, 3/4, and 4/8, as well as an evening final exam.",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "34",
+        "enrolled": "35",
         "wl_capacity": "25",
         "wl_occupied": "4",
         "attributes": [
@@ -164034,9 +164049,9 @@
         "requirements": "Not open to students who have earned credit for MATH 1100, 1300, or 1301 without permission. MATH 1200 is a prerequisite to this course.",
         "description": "A second semester calculus course covering Integration with a particular view toward modeling problems in the social sciences using differential equations.  Antiderivatives, the Fundamental Theorem of Calculus, areas and volumes, techniques of integration. First-order differential equations. Linear approximation, Euler's and Newton's methods. Probability. Students who have earned credit for 1100 or 1301 will earn only two credits for this course. Not open to students who have earned credit for MATH 1100, 1300, or 1301 without permission. Total credit for this course and MATH 1100 or 1301 will not exceed 6 credit hours; Total credit for this course and MATH 1300 will not exceed 5 credit hours. Credit hours reduced from second course taken (or from test or transfer credit) as appropriate. Prerequisite: 1200. [3] (MNS) (CORE B) (LE MNS)",
         "notes": "Students enrolled in MATH 1201 01 must also register for either MATH 1201 02 or MATH 1201 03",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "18",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "15",
         "wl_occupied": "3",
         "attributes": [
@@ -167918,7 +167933,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "10",
+        "enrolled": "9",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -168730,7 +168745,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "34",
+        "enrolled": "33",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -169217,7 +169232,7 @@
         "notes": "Course only open to students enrolled in the VU-NYC Engineering Management program\n         \n            \n            This course takes place on the Vanderbilt NYC Campus. The start and end time listed for this course is in the Eastern Time Zone.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "3",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -171541,7 +171556,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "11",
+        "enrolled": "10",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": null,
@@ -171658,7 +171673,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": null,
@@ -171736,7 +171751,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "2",
+        "enrolled": "1",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -172245,9 +172260,9 @@
         "requirements": "",
         "description": "Second year M.G.C. students will meet as a group in the Fall and Spring semesters for group supervision. The weekly one-hour sessions will be moderated by a counseling professional who is independent of the M.G.C. program. Transition to more peer-directed conversations will be encouraged as students advance through the program. Skills introduced in GC 7600 will be practices and layered with topics of life management through self-care, professional burnout in a helping profession, understanding one's role in the healthcare team and finding a professional self. Sessions will be confidential and require attendance, a reflective writing component and participation in discussion forums, for this pass/fail class. Pre-requisite: GC 7600",
         "notes": "Enrollment limited to 2nd-Year students only.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "8",
-        "enrolled": "7",
+        "enrolled": "8",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -175143,7 +175158,7 @@
         "description": "Technical elective courses of special current interest. [1-3]",
         "notes": "Engineering Your Life and Career is an experiential seminar that applies habits familiar to engineers and designers to one of the most consequential and uncertain challenges students face: how to build a life and career. Students use those same habits to clarify what they are learning about themselves, explore multiple possible futures, test those possibilities through people and experiences, and translate what they learn into intentional action. The course is an entry point into Vanderbilts Career Ecosystem and is designed for engineering students without assuming that an engineering degree points to a single kind of future. Students learn to use Vanderbilt Pathways, faculty, alumni and parents, peers, employers, experiential learning, Study Away, professional advisers, 10,000 Anchors, and AI-enabled resources as sources of information and evidence. The purpose is not to optimize toward one predetermined answer, but to develop a repeatable method for making assumptions visible, learning, testing, adapting, and deciding what to do next. Suggested for first- and second-year students. Open elective credit only.",
         "status": "Open",
-        "capacity": "50",
+        "capacity": "38",
         "enrolled": "19",
         "wl_capacity": "10",
         "wl_occupied": "0",
@@ -178226,9 +178241,9 @@
         "notes": null,
         "status": "Open",
         "capacity": "110",
-        "enrolled": "84",
+        "enrolled": "86",
         "wl_capacity": "25",
-        "wl_occupied": "4",
+        "wl_occupied": "2",
         "attributes": null,
         "meeting_days": [
             "TR"
@@ -178264,8 +178279,8 @@
         "requirements": "Prerequisite: EECE 2112; CS 1100 or 1101 or 1103 or 1104.",
         "description": "Design of analog and digital electromechanical sensors and actuators, signal and power electronics, and application of digital microcontrollers to mechatronic systems. Prerequisite: EECE 2112; CS 1100 or 1101 or 1103 or 1104. SPRING. [3]",
         "notes": null,
-        "status": "Wait list",
-        "capacity": "28",
+        "status": "Open",
+        "capacity": "30",
         "enrolled": "28",
         "wl_capacity": "25",
         "wl_occupied": "1",
@@ -178532,10 +178547,10 @@
         "description": "Design of analog and digital electromechanical sensors and actuators, signal and power electronics, and application of digital microcontrollers to mechatronic systems. Prerequisite: EECE 2112; CS 1100 or 1101 or 1103 or 1104. SPRING. [3]",
         "notes": null,
         "status": "Wait list",
-        "capacity": "28",
-        "enrolled": "28",
+        "capacity": "30",
+        "enrolled": "30",
         "wl_capacity": "25",
-        "wl_occupied": "2",
+        "wl_occupied": "0",
         "attributes": null,
         "meeting_days": [
             "W"
@@ -179106,7 +179121,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "16",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -179678,7 +179693,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.\n         \n            \n            Full course topic: The Machine Joins the Team: AI as an Organizational Actor. Everyone's asking what AI can do. This course asks a digerent question: what happens to organizations, and the people inside them, when AI enters everyday organizational life? Using multi-frame organizational analysis, students will examine AI adoption as a sociotechnical intervention that reshapes structure, motivation, trust, power, culture, and the meaning of work. The course moves beyond simple claims that AI will make organizations more efficient or more innovative, and instead asks how AI changes roles, routines, authority, expertise, accountability, and human agency. Students will analyze cases of AI implementation in organizations, while also reflecting on their own responsibilities as future organizational actors navigating these changes. The goal is not to determine whether AI is good or bad for organizations, but to build the analytical and reflective capacity to make that determination carefully, case by case, and to act on it.Pre-requisites: HOD 2100. Corequisite AI 1010 or PBDY 3890.Not open to FR. Seats are reserved for HOD sophomores, junior, seniors majors and minors. This course will count in Domain 2: Organizational/Group.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "19",
+        "enrolled": "18",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -179761,7 +179776,7 @@
         "notes": "Please note that, due to the nature of simulations, attendance is required from the first day of the course forward. The last day to enroll is prior to the first day of class.",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "30",
+        "enrolled": "31",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -180094,7 +180109,7 @@
         "notes": "Please note that, due to the nature of simulations, attendance is required from the first day of the course forward. The last day to enroll is prior to the first day of class.",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "49",
+        "enrolled": "48",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -181776,7 +181791,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "20",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -182213,7 +182228,7 @@
         "notes": "Course is open to students in the online EdD in leadership and learning in organizations program only.",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -182965,9 +182980,9 @@
         "requirements": "Not open to students who have earned credit for CS 1104 or CS 2204 without permission.",
         "description": "An intensive introduction to algorithm development and problem solving on the computer. Structured problem definition, top down and modular algorithm design. Running, debugging, and testing programs. Program documentation. FALL, SPRING. [3]",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "30",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -183250,7 +183265,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "HOD Domain 1"
         ],
@@ -183607,7 +183622,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Undergraduate Business Minor"
@@ -183649,7 +183664,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Undergraduate Business Minor"
@@ -183689,7 +183704,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "18",
+        "enrolled": "17",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -184061,7 +184076,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "70",
-        "enrolled": "40",
+        "enrolled": "39",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -185056,7 +185071,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -185212,7 +185227,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "33",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -188438,24 +188453,16 @@
         "requirements": "First Year MBA students only",
         "description": "Focuses on internally available, generally proprietary, accounting information, which is not required for disclosure in external financial statements. Users of these internal information sources are managers, directors, investment bankers, consultants, internal and external auditors, and others. This course is divided into two parts: decision making and performance evaluation. The course begins with a discussion of the basic vocabulary and mechanics of managerial accounting systems. The remainder of the coursefocuses on identifying and extracting relevant information from managerial accounting systems as an input to decision making and performance evaluation. Course objectives are reinforced through the course readings, case write-ups and discussions, problem solving, and exams. Prerequisite: MGT 6311. Limited to first year MBA students only. [2]",
         "notes": null,
-        "status": "Closed",
+        "status": "Cancelled Section",
         "capacity": "0",
         "enrolled": "0",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
-        "meeting_days": [
-            "MW"
-        ],
-        "meeting_times": [
-            "09:45a - 11:15a"
-        ],
-        "meeting_dates": [
-            "1/11/27-2/26/27"
-        ],
-        "instructors": [
-            "Land, Hunter"
-        ],
+        "meeting_days": [],
+        "meeting_times": [],
+        "meeting_dates": [],
+        "instructors": [],
         "date_added": "2026-10-28T16:27:36.697452"
     },
     {
@@ -188563,7 +188570,7 @@
         "notes": "Prerequisites waived for Spring 2027",
         "status": "Open",
         "capacity": "32",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -188603,24 +188610,16 @@
         "requirements": "First Year MBA students only",
         "description": "Focuses on internally available, generally proprietary, accounting information, which is not required for disclosure in external financial statements. Users of these internal information sources are managers, directors, investment bankers, consultants, internal and external auditors, and others. This course is divided into two parts: decision making and performance evaluation. The course begins with a discussion of the basic vocabulary and mechanics of managerial accounting systems. The remainder of the coursefocuses on identifying and extracting relevant information from managerial accounting systems as an input to decision making and performance evaluation. Course objectives are reinforced through the course readings, case write-ups and discussions, problem solving, and exams. Prerequisite: MGT 6311. Limited to first year MBA students only. [2]",
         "notes": null,
-        "status": "Closed",
+        "status": "Cancelled Section",
         "capacity": "0",
-        "enrolled": "2",
+        "enrolled": "0",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
-        "meeting_days": [
-            "MW"
-        ],
-        "meeting_times": [
-            "11:30a - 01:00p"
-        ],
-        "meeting_dates": [
-            "1/11/27-2/26/27"
-        ],
-        "instructors": [
-            "Land, Hunter"
-        ],
+        "meeting_days": [],
+        "meeting_times": [],
+        "meeting_dates": [],
+        "instructors": [],
         "date_added": "2026-10-28T16:27:36.697462"
     },
     {
@@ -189707,9 +189706,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "40",
-        "enrolled": "40",
+        "enrolled": "41",
         "wl_capacity": "20",
-        "wl_occupied": "18",
+        "wl_occupied": "17",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: LB-Inquiry Lab",
@@ -190027,7 +190026,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -192194,7 +192193,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "16",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -192559,7 +192558,7 @@
         "notes": "Learn brain anatomy underlying language. Understand nonscientific methods used to study language such as neuroimaging and Lesion approaches. Explore brain basis of the lexical processing of nouns, verbs and morphology, and the comprehension of sentences. Investigate the neural substrate and behavioral manifestation of language disorders such as aphasia. Examine the cortical machinery of reading and writing, and their disorders such as dyslexia and dysgraphia. Develop the ability to critically evaluate the literature. [3]",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "10",
+        "enrolled": "9",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": null,
@@ -194453,7 +194452,7 @@
         "notes": "This course is for MEd job embedded students",
         "status": "Open",
         "capacity": "48",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -195577,24 +195576,16 @@
         "requirements": "",
         "description": "Addresses the impact of national and global economic developments on the business environment. The determinants of national income, inflation, interest rates, unemployment rates, business cycles, exchange rates, and foreign investment are discussed, with particular attention to the increasingly important linkages among the world's economies as well as some key institutional differences across countries. Supplementary case studies and debates provide opportunities to integrate theory with decision analysis. [2] (Limited to first year MBA students only)",
         "notes": null,
-        "status": "Closed",
+        "status": "Cancelled Section",
         "capacity": "0",
-        "enrolled": "5",
+        "enrolled": "0",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
-        "meeting_days": [
-            "TR"
-        ],
-        "meeting_times": [
-            "11:30a - 01:00p"
-        ],
-        "meeting_dates": [
-            "3/15/27-4/30/27"
-        ],
-        "instructors": [
-            "Jaffe, Roxanne L."
-        ],
+        "meeting_days": [],
+        "meeting_times": [],
+        "meeting_dates": [],
+        "instructors": [],
         "date_added": "2026-10-28T16:27:36.697960"
     },
     {
@@ -196883,7 +196874,7 @@
         "capacity": "12",
         "enrolled": "2",
         "wl_capacity": "5",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "T"
@@ -200505,7 +200496,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "20",
-        "wl_occupied": "2",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Undergraduate Business Minor"
@@ -201990,7 +201981,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -202224,7 +202215,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -202471,7 +202462,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "10",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -208116,7 +208107,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -211617,7 +211608,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "3",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -212951,7 +212942,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "10",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": null,
         "meeting_days": [
             "TR"
@@ -213194,7 +213185,7 @@
         "capacity": "50",
         "enrolled": "50",
         "wl_capacity": "10",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "Corporate Finance Specialization",
             "Finance Concentration",
@@ -213676,24 +213667,16 @@
         "requirements": "",
         "description": "Financial professionals increasingly build quantitative models and analyze data using Python and AI-assisted coding tools. This course teaches students to construct financial models in Python by integrating AI coding assistants into a disciplined workflow: specify the analysis, define how to test it, prompt AI to generate the code, and critique the output before trusting it. Topics include Monte Carlo simulation, portfolio optimization, risk management (Value at Risk, tail risk, and drawdowns), machine learning for trading signals, and text analysis of financial documents using large language model APIs. Students build a multi-asset portfolio analysis as a running example, adding analytical capability each week and deploying their final work as a live tool. No prior programming experience is required; Python fundamentals are taught in the first two weeks. [2]",
         "notes": null,
-        "status": "Closed",
+        "status": "Cancelled Section",
         "capacity": "0",
-        "enrolled": "4",
+        "enrolled": "0",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
-        "meeting_days": [
-            "TR"
-        ],
-        "meeting_times": [
-            "08:00a - 09:30a"
-        ],
-        "meeting_dates": [
-            "3/15/27-4/30/27"
-        ],
-        "instructors": [
-            "Blocher, Jesse A."
-        ],
+        "meeting_days": [],
+        "meeting_times": [],
+        "meeting_dates": [],
+        "instructors": [],
         "date_added": "2026-10-28T16:40:48.546095"
     },
     {
@@ -213840,7 +213823,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "2",
+        "enrolled": "3",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -215043,7 +215026,7 @@
         "notes": "Instructor consent required to enroll.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -216178,7 +216161,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -216260,7 +216243,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "20",
+        "enrolled": "18",
         "wl_capacity": "10",
         "wl_occupied": "1",
         "attributes": [
@@ -216805,7 +216788,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "28",
+        "enrolled": "29",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -217174,7 +217157,7 @@
         "notes": "This section is for MSN, PMC and DNP students only. Students can self-enroll in any open section.",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "25",
+        "enrolled": "26",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -220775,7 +220758,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "18",
-        "enrolled": "16",
+        "enrolled": "17",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -221611,11 +221594,11 @@
         "requirements": "",
         "description": "(Also listed as CS 3891) [Variable credit: 1-3 each semester] No credit for students who have earned credit for 3891.",
         "notes": "As machine learning models are increasingly being employed to aid critical decision-making in high-stakes domains such as healthcare, autonomous driving, finance, and law, it becomes important to ensure that relevant stakeholders are able to understand the behavior of these models. Such an understanding helps determine if, when, and how much to rely on the outputs generated by these models. This course aims to familiarize students with the recent advances in the emerging field of eXplainable Artificial Intelligence (XAI). In this course, we will learn the notion of explainability from the perspective of different end users (e.g., doctors, ML researchers/engineers), discuss in detail different classes of interpretable models and post hoc explanations (e.g., rule-based and prototype-based models, feature attributions, counterfactual explanations, mechanistic interpretability), and explore the connections between explainability and fairness, robustness, and privacy. This course will also cover the latest research on understanding large language models and integrated intelligent models in complex systems, and highlight the unique opportunities and challenges.\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "18",
-        "enrolled": "16",
+        "enrolled": "17",
         "wl_capacity": "5",
-        "wl_occupied": "2",
+        "wl_occupied": "3",
         "attributes": null,
         "meeting_days": [
             "TR"
@@ -222598,9 +222581,9 @@
         "requirements": "",
         "description": "Private equity, venture capital, investment process, private credit, and other forms of alternative capital. Serves as repeat credit for BUSA 3891 section 02 Special Topics: Private Capital Markets in Fall 2023.  [1.5] (SBS)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "66",
-        "enrolled": "65",
+        "enrolled": "66",
         "wl_capacity": "6",
         "wl_occupied": "1",
         "attributes": [
@@ -224233,9 +224216,9 @@
         "requirements": "",
         "description": "Open by audition to all Vanderbilt students, this select sixteen voice choral ensemble performs music in a variety of styles. At least two formal concerts each semester. [1] Biddlecombe.",
         "notes": "'Students should visit http://blair.vanderbilt.edu/vuchoral for audition procedures. Chorale is open only to students who have participated in wither MUSE 1020 or 2120 in a previous semester.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "16",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
