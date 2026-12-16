@@ -1092,7 +1092,7 @@
         "notes": "Course only open to students in the Online Masters in Engineering Management program.\n         \n            \n            Optional Monday evening class meeting times",
         "status": "Open",
         "capacity": "17",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -5188,7 +5188,7 @@
         "description": "Based on research and current developments in electrical engineering of special interest to staff and students. [3]",
         "notes": "Introduction to Applied Artificial Intelligence in Engineering. AI principles, methods, and tools with an engineering focus. Application of AI for Internet of Things (IoT), robotics, smart grids, signal processing, and predictive maintenance.",
         "status": "Open",
-        "capacity": "5",
+        "capacity": "15",
         "enrolled": "3",
         "wl_capacity": "0",
         "wl_occupied": "0",
@@ -10986,10 +10986,13 @@
         "wl_occupied": "1",
         "attributes": [
             "AXLE: International Cultures",
+            "CORE: A-Written & Creative Expression",
+            "CORE: C-Cultural & Interpretive Investigation",
             "Eligible for European Studies",
             "Eligible for Film Studies",
             "Eligible for Gender and Sexuality Studies",
-            "Additional fees associated with travel/accomodatn"
+            "Additional fees associated with travel/accomodatn",
+            "LE: HFA-Humanities and Fine Arts"
         ],
         "meeting_days": [
             "TR"
@@ -19967,7 +19970,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -25875,7 +25878,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -26718,11 +26721,11 @@
         "requirements": "Prerequisite: one of BME 3200, DS 1000, DS 2100, ECON 1500, ECON 1510, MATH 1010, MATH 1011, MATH 2810, MATH 2820, MATH 2821, PSY 2100, PSY-PC 2110, or SOC 2100.",
         "description": "(Previously BUS 2700) Provides an overview of operations in both service and manufacturing organizations. Process analysis, queuing, inventory management, quality management, lean operations, and optimization. Prerequisite: one of BME 3200, DS 1000, DS 2100, ECON 1500, ECON 1510, MATH 1010, MATH 1011, MATH 2810, MATH 2820, MATH 2821, PSY 2100, PSY-PC 2110, or SOC 2100. [1.5]",
         "notes": null,
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "6",
-        "wl_occupied": "5",
+        "wl_occupied": "6",
         "attributes": [
             "Eligible for Undergraduate Business Minor",
             "Next Steps Eligible"
@@ -47153,7 +47156,7 @@
         "notes": "Course is open to students in the online EdD in leadership and learning in organizations program only.",
         "status": "Open",
         "capacity": "14",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -50308,7 +50311,7 @@
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.\n         \n            \n            Instructor: Seyi Osundeko",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "13",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -59247,7 +59250,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "10",
-        "enrolled": "11",
+        "enrolled": "10",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -59410,11 +59413,11 @@
         "requirements": "First Year MBA students only",
         "description": "Considers management practice and business leadership from a personal ethical perspective.  We explore how ethical concerns color, change, detract, and/or add to one's approach to life in work and other organizations, as both leader and member. The issues raised and discussed create opportunities to inquire into our own ethics and to gain insights into our own approaches to leadership and collaborative work. We consider a range of approaches people in businesses use to assure (and fail to assure) ethical business practice. Circumstances drawn from case studies and contemporary events, as well as experiences of members of the class, are used as springboards for discussions. Second year MBA students only. [2]",
         "notes": "This section is for 1st year MBA students only.",
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "42",
         "enrolled": "42",
         "wl_capacity": "2",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "MW"
@@ -59529,7 +59532,7 @@
         "notes": "This section is for 1st year MBA students only.",
         "status": "Open",
         "capacity": "42",
-        "enrolled": "27",
+        "enrolled": "28",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -60086,7 +60089,7 @@
         "notes": "Course is open to students in the online EdD in leadership and learning in organizations program only.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "20",
+        "enrolled": "21",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -66404,7 +66407,7 @@
         "capacity": "16",
         "enrolled": "16",
         "wl_capacity": "20",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "Law and Business Class"
         ],
@@ -67206,7 +67209,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "30",
+        "enrolled": "31",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -80342,7 +80345,7 @@
         "notes": "Students enrolled in MATH 2400-04 must also register for either MATH 2400-05 or MATH 2400-06",
         "status": "Wait list",
         "capacity": "30",
-        "enrolled": "31",
+        "enrolled": "30",
         "wl_capacity": "20",
         "wl_occupied": "5",
         "attributes": [
@@ -80422,7 +80425,7 @@
         "notes": "Students enrolled in MATH 2400-04 must also register for either MATH 2400-05 or MATH 2400-06",
         "status": "Wait list",
         "capacity": "15",
-        "enrolled": "16",
+        "enrolled": "15",
         "wl_capacity": "15",
         "wl_occupied": "2",
         "attributes": [
@@ -80877,7 +80880,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -81384,7 +81387,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "52",
+        "enrolled": "51",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -81878,7 +81881,7 @@
         "notes": "This course takes place on the Vanderbilt NYC Campus. The start and end time listed for this course is in the Eastern Time Zone.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -83219,7 +83222,7 @@
         "capacity": "296",
         "enrolled": "296",
         "wl_capacity": "20",
-        "wl_occupied": "15",
+        "wl_occupied": "14",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Medicine Health and Society",
@@ -83836,7 +83839,7 @@
         "notes": "This course is designed for individuals interested in conducting pediatric healthcare research with children and their families. The class explores current inquiry paradigms, research processes and procedures, methodology and elements of design, and evidence-based techniques for supporting children and families during healthcare research encounters and improving the quality and efficacy of medical and psychosocial care and research with/for children.\n         \n            \n            Instructor permission is required to enroll.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "7",
         "wl_occupied": "0",
         "attributes": [
@@ -85944,7 +85947,7 @@
         "capacity": "72",
         "enrolled": "72",
         "wl_capacity": "15",
-        "wl_occupied": "5",
+        "wl_occupied": "6",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -87506,7 +87509,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "3",
+        "enrolled": "2",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -90910,7 +90913,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "10",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: A-Written & Creative Expression",
@@ -95866,7 +95869,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Orr, William"
         ],
         "date_added": "2026-10-28T16:22:25.386130"
     },
@@ -98116,7 +98119,7 @@
         "capacity": "12",
         "enrolled": "12",
         "wl_capacity": "12",
-        "wl_occupied": "5",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: A-Written & Creative Expression",
@@ -98764,9 +98767,9 @@
         "requirements": "",
         "description": "For students who need to improve their writing. Emphasis on writing skills, with some analysis of modern nonfiction writing. [3] (No AXLE credit)",
         "notes": "See English Department Website for a more detailed course description.\n         \n            \n            Now You See Me: The Mark of the Writer",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "15",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "8",
         "wl_occupied": "0",
         "attributes": [
@@ -112497,7 +112500,7 @@
         "notes": "MBA students",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "34",
+        "enrolled": "35",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -118623,7 +118626,7 @@
         "notes": null,
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -122457,7 +122460,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "32",
+        "enrolled": "33",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": null,
@@ -122734,7 +122737,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "34",
+        "enrolled": "33",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": null,
@@ -125024,9 +125027,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Closed",
+        "status": "Open",
         "capacity": "15",
-        "enrolled": "15",
+        "enrolled": "13",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -126601,11 +126604,11 @@
         "requirements": "",
         "description": "This course builds on foundational developmental theory to explore developmentally appropriate counseling practices and interventions across the lifespan. Emphasis is placed on integrating clinical skills with an understanding of psychopathology within systemic and cultural contexts. Students apply course concepts to settings aligned with their professional goals, developing a comprehensive, culturally responsive approach to counseling practice. [3]",
         "notes": "Open to HDC students only.",
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "30",
-        "enrolled": "30",
+        "enrolled": "35",
         "wl_capacity": "5",
-        "wl_occupied": "5",
+        "wl_occupied": "0",
         "attributes": null,
         "meeting_days": [
             "W"
@@ -127590,7 +127593,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "12",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: History and Culture of the United States",
             "Eligible for American Studies Major",
@@ -127959,7 +127962,7 @@
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -132521,7 +132524,7 @@
         "capacity": "20",
         "enrolled": "18",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Math and Natural Sciences"
         ],
@@ -136907,7 +136910,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "23",
+        "enrolled": "24",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -137433,7 +137436,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "10",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "5",
         "wl_occupied": "1",
         "attributes": [
@@ -138331,7 +138334,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "10",
+        "enrolled": "11",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -139479,7 +139482,7 @@
         "capacity": "16",
         "enrolled": "16",
         "wl_capacity": "12",
-        "wl_occupied": "10",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -140707,7 +140710,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "48",
+        "enrolled": "47",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -140724,7 +140727,7 @@
             "3/15/27-4/30/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Kusserow, Paul"
         ],
         "date_added": "2026-10-28T16:23:50.841198"
     },
@@ -141611,7 +141614,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "49",
+        "enrolled": "48",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": null,
@@ -146741,7 +146744,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -147069,7 +147072,7 @@
         "description": "Instruction in poetry writing. Supplementary readings illustrating traditional aspects of poetry. Admission by consent of instructor. May be repeated for credit once if there is no duplication in topic. Students may enroll in more than one section of this course per semester. [3; maximum of 6 credits total for all semesters of ENGL 3250] (HCA)",
         "notes": "See English Department Website for a more detailed course description. Please contact n.tooley@vanderbilt.edu to confirm your prerequisites for departmental consent and to be enrolled in this course.",
         "status": "Open",
-        "capacity": "12",
+        "capacity": "10",
         "enrolled": "7",
         "wl_capacity": "6",
         "wl_occupied": "0",
@@ -151880,7 +151883,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "57",
+        "enrolled": "56",
         "wl_capacity": "6",
         "wl_occupied": "2",
         "attributes": [
@@ -159602,7 +159605,7 @@
         "notes": "Required to register for 1602 lecture, discussion, and 1602L\n         \n            \n            Consent of Instructor and DUS after the first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "48",
-        "enrolled": "31",
+        "enrolled": "32",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -163472,7 +163475,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "60",
         "wl_occupied": "0",
         "attributes": [
@@ -166581,7 +166584,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.\n         \n            \n            Declared Data Science minors will be given priority to register. Students who have not declared the minor will be eligible to register for remaining spots during the all undergraduates registration period.",
         "status": "Open",
         "capacity": "60",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "100",
         "wl_occupied": "0",
         "attributes": [
@@ -168617,7 +168620,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "Eligible for Undergraduate Business Minor"
         ],
@@ -168908,7 +168911,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "5",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": null,
         "meeting_days": [
             "MW"
@@ -171157,7 +171160,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "41",
+        "enrolled": "43",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -179065,7 +179068,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "16",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -182014,7 +182017,7 @@
         "notes": "Social media's role in health communication, health promotion, and public health. Health information creation, dissemination, and engagement across digital platforms. Audience characteristics, health literacy, platform design, misinformation, ethics, equity, and health outcomes. Evaluation and creation of evidence-based health communication for diverse audiences.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -183566,7 +183569,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Undergraduate Business Minor"
@@ -184589,7 +184592,7 @@
         "notes": "Enrollment only by permission of instructor",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -187561,7 +187564,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "19",
-        "enrolled": "10",
+        "enrolled": "11",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -191983,7 +191986,7 @@
         "notes": "Instructor approval required to enroll.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -193169,7 +193172,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "10",
+        "enrolled": "11",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -196535,7 +196538,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -212099,11 +212102,11 @@
         "requirements": "",
         "description": "History of US policing, source of maintenance of its power. Selected police brutality and other misconduct including current events. Police unions, militarization, force continuum, consent decrees, asset forfeiture. Role of media and community. Probing look at role of the police. Serves as repeat credit for SOC 3333 section 01 offered Spring 2023, SOC 3333 section 01 offered Spring 2022, SOC 3333 section 01 offered Spring 2021. [3] (SBS)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "40",
-        "enrolled": "39",
+        "enrolled": "40",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Next Steps Eligible"
@@ -212186,7 +212189,7 @@
         "capacity": "21",
         "enrolled": "21",
         "wl_capacity": "15",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "Eligible for Medicine Health and Society",
             "Human & Organizational Development",
@@ -213484,7 +213487,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "24",
+        "enrolled": "23",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -216758,7 +216761,7 @@
         "capacity": "50",
         "enrolled": "51",
         "wl_capacity": "40",
-        "wl_occupied": "29",
+        "wl_occupied": "28",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
