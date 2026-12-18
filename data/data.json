@@ -1568,7 +1568,7 @@
         "notes": "Refer to your program's class meeting schedule here: https://vanderbilt365.sharepoint.com/sites/VUSNStudents/SitePages/Block-Schedules,-Intensives,-and-Textbooks.aspx",
         "status": "Open",
         "capacity": "144",
-        "enrolled": "119",
+        "enrolled": "117",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -3308,7 +3308,7 @@
         "notes": "Students will be pre-enrolled in HOD 4951-01 and assigned to their final section of 4951 prior to the start of the semester. Refer to YES note for HOD 4950 for Capstone details.",
         "status": "Closed",
         "capacity": "12",
-        "enrolled": "148",
+        "enrolled": "147",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -4822,7 +4822,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "20",
-        "enrolled": "20",
+        "enrolled": "19",
         "wl_capacity": "15",
         "wl_occupied": "4",
         "attributes": [
@@ -6842,9 +6842,9 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "20",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "12",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -8328,7 +8328,7 @@
         "notes": "Please note the HOD Capstone coursework is unique by design. HOD majors (JR and SR) who have (a) successfully completed the HOD 4949 Capstone Design requirements, (b) been approved for the HOD Capstone semester by the HOD Capstone Office and (c) completed the HOD core class prerequisites including HOD 1250, 1300, 2100, 2500, and 2700, WILL BE PRE-ENROLLED CAPSTONE CLASSES HOD 4950, 4951, 4952 and 4953. The content of the four courses is merged and meets on Monday mornings for one class/seminar from 9:05 - 12:00 CT to discuss all four courses. The Monday seminar time for students outside Nashville may vary. Students will receive notification about where to arrive for class and how to prep one week prior to the start of the semester. Students who have not met these requirements and have not been approved will be removed from the courses. Email hod.capstone@vanderbilt.edu with questions about prerequisites.",
         "status": "Open",
         "capacity": "160",
-        "enrolled": "148",
+        "enrolled": "147",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -10939,7 +10939,7 @@
         "capacity": "235",
         "enrolled": "235",
         "wl_capacity": "100",
-        "wl_occupied": "17",
+        "wl_occupied": "18",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -11033,7 +11033,7 @@
         "capacity": "215",
         "enrolled": "215",
         "wl_capacity": "100",
-        "wl_occupied": "72",
+        "wl_occupied": "73",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -12806,7 +12806,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Perspectives",
             "Next Steps Eligible"
@@ -13470,7 +13470,7 @@
         "notes": "Enrollment limited to freshmen, sophomores, and juniors during initial registration. Seniors will be permitted to register for DS 1000 after the initial registration period has ended. There is no guarantee that there will be seats in the course after initial registration.",
         "status": "Open",
         "capacity": "60",
-        "enrolled": "49",
+        "enrolled": "48",
         "wl_capacity": "100",
         "wl_occupied": "0",
         "attributes": [
@@ -13788,7 +13788,7 @@
         "notes": "Enrollment limited to freshmen, sophomores, and juniors during initial registration. Seniors will be permitted to register for DS 1000 after the initial registration period has ended. There is no guarantee that there will be seats in the course after initial registration.",
         "status": "Open",
         "capacity": "60",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "75",
         "wl_occupied": "0",
         "attributes": [
@@ -21956,7 +21956,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "220",
-        "enrolled": "183",
+        "enrolled": "182",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -22075,7 +22075,7 @@
         "notes": "Open only by permission of the Associate Dean.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "7",
+        "enrolled": "8",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -39185,7 +39185,7 @@
             "1/11/27-4/23/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Allen, Robert C."
         ],
         "date_added": "2026-10-28T16:19:35.583201"
     },
@@ -39702,7 +39702,7 @@
             "1/11/27-4/23/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Hunt-Hawkins, Hailee M."
         ],
         "date_added": "2026-10-28T16:19:35.583263"
     },
@@ -47554,7 +47554,8 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Behague, Dominique P."
+            "Behague, Dominique P.",
+            "Moncayo, Abelardo C."
         ],
         "date_added": "2026-10-28T16:21:01.106871"
     },
@@ -66289,7 +66290,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "40",
+        "enrolled": "41",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -67633,7 +67634,7 @@
         "notes": "Core course requirement",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "27",
+        "enrolled": "28",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -80014,7 +80015,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Salinas, Fabian (Secondary)"
         ],
         "date_added": "2026-10-28T16:21:01.110455"
     },
@@ -80174,7 +80175,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Salinas, Fabian (Secondary)"
         ],
         "date_added": "2026-10-28T16:21:01.110470"
     },
@@ -80293,7 +80294,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Borissov, Gregory (Secondary)"
         ],
         "date_added": "2026-10-28T16:22:25.385046"
     },
@@ -80453,7 +80454,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Borissov, Gregory (Secondary)"
         ],
         "date_added": "2026-10-28T16:22:25.385062"
     },
@@ -82865,9 +82866,9 @@
         "requirements": "",
         "description": "Students will learn the context and the application of key interpersonal skills that are at the heart of running an effective independent school. To thrive as an independent school leader, one must have expertise in communication, negotiation, and conflict management - and be able to apply these skills across a full spectrum of human capital/talent management domains. This course will equip students with the development and implementation of these skills. [3]",
         "notes": "Open to ISL Students Only.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "25",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -83396,10 +83397,10 @@
         "requirements": "This course requires MUTH 2400 as prerequisite",
         "description": "In-depth study of the life and music of Bela Bartok; includes detailed investigation of salient theoretical concepts, formal structures, and the composer's integration of various regional folk musics into his own works. Prerequisites: MUTH 2400 or permission of instructor. SPRING [2] Slayton",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "12",
         "enrolled": "12",
-        "wl_capacity": "0",
+        "wl_capacity": "2",
         "wl_occupied": "0",
         "attributes": null,
         "meeting_days": [
@@ -86892,7 +86893,7 @@
         "notes": "This immersion trek to Japan will take place Jan 3 - 9.",
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "22",
+        "enrolled": "26",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -89828,7 +89829,7 @@
         "notes": "Accelerated section 1. Open only to students who completed MUTH 2100 / Accelerated, or by department approval.",
         "status": "Open",
         "capacity": "16",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -90139,7 +90140,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -97246,7 +97247,7 @@
         "notes": "The maximum enrollment is limited to 36 students due to classroom capacity. No additional seats will be made available.",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "18",
         "wl_occupied": "1",
         "attributes": [
@@ -104809,7 +104810,7 @@
         "notes": "Classes meet alternating Saturdays.",
         "status": "Open",
         "capacity": "45",
-        "enrolled": "39",
+        "enrolled": "40",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -106883,7 +106884,7 @@
         "notes": "Classes meet alternating Saturdays",
         "status": "Open",
         "capacity": "45",
-        "enrolled": "40",
+        "enrolled": "41",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -109190,7 +109191,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "4",
+        "enrolled": "5",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -113052,9 +113053,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "25",
-        "enrolled": "25",
+        "enrolled": "26",
         "wl_capacity": "20",
-        "wl_occupied": "9",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -120559,11 +120560,11 @@
         "requirements": "",
         "description": "The study of human society; the nature of culture and its organization. Processes of communication, socialization, mobility, population growth. Repeat credit for students who have completed 1010W or 1011. [3] (SBS) (CORE B, E) (LE SBS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "12",
-        "wl_occupied": "11",
+        "wl_occupied": "12",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -120724,11 +120725,11 @@
         "requirements": "",
         "description": "The study of human society; the nature of culture and its organization. Processes of communication, socialization, mobility, population growth. Repeat credit for students who have completed 1010W or 1011. [3] (SBS) (CORE B, E) (LE SBS)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "12",
-        "wl_occupied": "12",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -121207,7 +121208,7 @@
         "notes": "Classes meet alternating Saturdays.",
         "status": "Open",
         "capacity": "45",
-        "enrolled": "40",
+        "enrolled": "41",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -121435,7 +121436,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "40",
+        "enrolled": "41",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -127137,9 +127138,9 @@
         "requirements": "",
         "description": "In order to thrive in today's competitive educational market, independent school leaders must understand new and emergent forms of technology and their application in teaching and learning. This course explores innovations at the organizational and classroom level, and looks in depth at the application of technology to the context of independent schools. [3]",
         "notes": "ISL Students Only",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "25",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -136753,7 +136754,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "27",
+        "enrolled": "26",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -138778,7 +138779,7 @@
         "requirements": "",
         "description": "(Also listed as MATH 2600) Algebra of matrices, real and complex vector spaces, linear transformations, and systems of linear equations. Eigenvalues, eigenvectors, inner product spaces, and orthonormal bases. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "5",
         "enrolled": "0",
         "wl_capacity": "5",
@@ -141182,7 +141183,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "10",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -142939,7 +142940,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Sun, Summer (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.841336"
     },
@@ -142982,7 +142983,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Sun, Summer (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.841339"
     },
@@ -143086,8 +143087,8 @@
         "status": "Closed",
         "capacity": "45",
         "enrolled": "45",
-        "wl_capacity": "6",
-        "wl_occupied": "6",
+        "wl_capacity": "7",
+        "wl_occupied": "7",
         "attributes": [
             "CORE: A-Written & Creative Expression",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -143189,7 +143190,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Mayer, Sydney (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.841350"
     },
@@ -143232,7 +143233,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Mayer, Sydney (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.841353"
     },
@@ -143404,7 +143405,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            ""
         ],
         "date_added": "2026-10-28T16:23:50.841363"
     },
@@ -143697,7 +143698,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            ""
         ],
         "date_added": "2026-10-28T16:23:50.841381"
     },
@@ -144172,7 +144173,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Wolff, Kimber (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.841410"
     },
@@ -144258,7 +144259,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Wolff, Kimber (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.841415"
     },
@@ -151530,7 +151531,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Kalita, Jayashree (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.841886"
     },
@@ -151573,7 +151574,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Kalita, Jayashree (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.841888"
     },
@@ -154636,7 +154637,7 @@
         "notes": "ISL Students Only\n         \n            \n            Class will meet from March 13-14",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "23",
+        "enrolled": "24",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -155377,7 +155378,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Yi, Mohao (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.842121"
     },
@@ -155579,7 +155580,7 @@
             "1/11/27-4/26/27"
         ],
         "instructors": [
-            "Staff (Secondary)"
+            "Yi, Mohao (Secondary)"
         ],
         "date_added": "2026-10-28T16:23:50.842131"
     },
@@ -156296,7 +156297,7 @@
         "requirements": "",
         "description": "(Also listed as MATH 2610) First- and second-order differential equations, applications. Matrix methods for linear systems; stability theory of autonomous systems; existence and uniqueness theory. Intended for mathematics and advanced science majors. No credit for students who have earned credit for 2400 or 2420. No credit for students who have earned credit for 2610. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "5",
         "enrolled": "0",
         "wl_capacity": "5",
@@ -158272,7 +158273,7 @@
         "notes": "Students will be pre-enrolled in HOD 4952-01. Refer to YES note for HOD 4950 for Capstone details.",
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "148",
+        "enrolled": "147",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -159720,7 +159721,7 @@
         "notes": "Students will be pre-enrolled in HOD 4953-01. Refer to YES note for HOD 4950 for Capstone details.",
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "148",
+        "enrolled": "147",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -161066,7 +161067,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -161349,7 +161350,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "22",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -163032,7 +163033,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "135",
-        "enrolled": "62",
+        "enrolled": "63",
         "wl_capacity": "40",
         "wl_occupied": "0",
         "attributes": [
@@ -167925,7 +167926,7 @@
         "notes": "Not open to FR. Seats are reserved for HOD senior, junior, and sophomore majors and minors. This course will count in Domain 1: Individual/Interpersonal",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "13",
+        "enrolled": "14",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -169620,7 +169621,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -171353,7 +171354,7 @@
         "notes": "1. MAcc & MBA Students Only 2. No JD/MSF Students",
         "status": "Closed",
         "capacity": "0",
-        "enrolled": "65",
+        "enrolled": "67",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -172366,7 +172367,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "45",
-        "enrolled": "40",
+        "enrolled": "41",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -179438,7 +179439,7 @@
         "notes": "Full Topic: Social Identity Development and Human Flourishing. This course will survey theory and research on the development of social identities, from early childhood through early adulthood. We will begin by familiarizing ourselves with general cognitive and social-cognitive capacities that support our ability to identify as members of social groups, and will discuss the moral implications of identifying with some groups and not others. Then we will discuss the development of multiple dimensions of identity, potentially including ethnic, racial, gender, sexual, religious, and political identities. We will discuss how identity can support social connection, meaning-making, and may serve as a buffer against the psychosocial consequences of difficult experiences.\n         \n            \n            Not open to FR. Seats are reserved for HOD senior, junior, and sophomore majors and minors. This course will count in Domain 1: Individual/Interpersonal.\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "10",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -181080,7 +181081,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "120",
-        "enrolled": "110",
+        "enrolled": "109",
         "wl_capacity": "40",
         "wl_occupied": "0",
         "attributes": [
@@ -181363,7 +181364,7 @@
         "capacity": "21",
         "enrolled": "21",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -181445,7 +181446,7 @@
         "capacity": "21",
         "enrolled": "21",
         "wl_capacity": "12",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -182802,7 +182803,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "40",
-        "enrolled": "41",
+        "enrolled": "40",
         "wl_capacity": "12",
         "wl_occupied": "1",
         "attributes": [
@@ -189653,7 +189654,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "20",
-        "wl_occupied": "17",
+        "wl_occupied": "18",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: LB-Inquiry Lab",
@@ -192891,7 +192892,7 @@
         "notes": "Requires application to instructor.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "0",
+        "enrolled": "15",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -210301,7 +210302,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "85",
-        "enrolled": "48",
+        "enrolled": "49",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
