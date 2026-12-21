@@ -11452,7 +11452,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "40",
-        "wl_occupied": "15",
+        "wl_occupied": "14",
         "attributes": null,
         "meeting_days": [
             "F"
@@ -12806,7 +12806,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "12",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Perspectives",
             "Next Steps Eligible"
@@ -17043,7 +17043,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "32",
+        "enrolled": "31",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -40132,7 +40132,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -64891,7 +64891,7 @@
         "capacity": "18",
         "enrolled": "18",
         "wl_capacity": "15",
-        "wl_occupied": "3",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -68671,7 +68671,7 @@
         "notes": "MMark Only",
         "status": "Open",
         "capacity": "29",
-        "enrolled": "26",
+        "enrolled": "25",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -68788,7 +68788,7 @@
         "notes": "MBA Only",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "30",
+        "enrolled": "31",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -80809,7 +80809,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "22",
+        "enrolled": "21",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -82987,7 +82987,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "30",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "10",
         "wl_occupied": "3",
         "attributes": [
@@ -83279,7 +83279,7 @@
         "capacity": "25",
         "enrolled": "26",
         "wl_capacity": "15",
-        "wl_occupied": "7",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -83764,7 +83764,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -84339,7 +84339,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "25",
-        "wl_occupied": "6",
+        "wl_occupied": "7",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Medicine Health and Society",
@@ -84921,7 +84921,7 @@
         "capacity": "24",
         "enrolled": "24",
         "wl_capacity": "15",
-        "wl_occupied": "5",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Medicine Health and Society",
@@ -97956,7 +97956,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "150",
-        "enrolled": "133",
+        "enrolled": "134",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -98170,7 +98170,7 @@
         "capacity": "70",
         "enrolled": "61",
         "wl_capacity": "75",
-        "wl_occupied": "9",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Data Science Minor"
@@ -112807,7 +112807,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "25",
-        "enrolled": "25",
+        "enrolled": "24",
         "wl_capacity": "20",
         "wl_occupied": "5",
         "attributes": [
@@ -117729,7 +117729,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -121809,7 +121809,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "31",
-        "enrolled": "29",
+        "enrolled": "30",
         "wl_capacity": "40",
         "wl_occupied": "1",
         "attributes": [
@@ -127430,7 +127430,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "200",
-        "enrolled": "165",
+        "enrolled": "164",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -130172,7 +130172,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "20",
-        "wl_occupied": "3",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -141874,11 +141874,11 @@
         "requirements": "Prereqs for ECON 3170",
         "description": "Theories of benefit-cost analysis, externalities, and public goods applied to study environmental market failures. Empirical methods applied to nonmarket valuation of environmental amenities and policy evaluation. Theories of optimal control and use applied to study energy, forests, fisheries, water, and climate change. Prerequisites: 3012; 3032 or 3035. [3] (SBS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "12",
-        "wl_occupied": "11",
+        "wl_occupied": "12",
         "attributes": [
             "AXLE: Social and Behavioral Sciences"
         ],
@@ -143302,7 +143302,7 @@
         "notes": "FULL TITLE: \"How to Survive a Warming Planet: Understanding Climate Mitigation, Adaptation, and Resilience\" DESCRIPTION: The course moves beyond climate change science or impacts of the climate crisis to examine existing and potential climate policy responses, and their social, environmental, and ethical dimensions. Drawing from social science, public health, and environmental science fields, students will take a comparative, case-based approach to understanding policies of climate mitigation, adaptation, and resilience across the world. Exploring different nations, regions, and global efforts to reduce emissions and adapt to climate impacts, students will learn about how government, corporations, and civil society shape climate action and how to evaluate climate policies for their social and environmental impacts. Policies of particular interest may include but are not limited to systems of climate governance, finance, energy transitions, disaster preparedness, food system and water sustainability, and urban planning. CAPACITY TAGS: B,E. DEPARTMENT CREDIT: Available for elective credit in Climate and Environmental Studies major/minor.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -143767,7 +143767,7 @@
         "notes": "FULL TITLE: \"AI on Trial: Humans, Technology, and the Production of Meaning\" DESCRIPTION: This course examines artificial intelligence through the lens of the humanities, offering critical frameworks for understanding how technologies of thought and communication reshape culture, society, and the process of meaning making. Drawing on philosophy, history, media theory, and cultural studies, we trace a genealogy of techno-criticism from Plato to contemporary debates about machine learning, authorship, and labor. Students from any discipline will learn to analyze AI's promises and perils using humanistic methods: close reading, ethical reasoning, historical comparison, and critical evaluation of evidence. The course foregrounds urgent questions: How do AI training practices raise copyright and fair use concerns? What are the environmental costs of large-scale computation, and how should we weigh them against claimed benefits? How might dependence on AI-generated text affect cognitive skills, critical thinking capacity, and the ability",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -144486,7 +144486,7 @@
         "notes": "FULL TITLE: \"The Bible, Literature, and Art\" DESCRIPTION:This course explores the enormous influence of the Bible on literature and art from the Middle Ages to the present. We will focus in particular on how writers and artists have engaged with and retold incidents in the lives of major figures from the Old and New Testaments. From Adam and Eve to King David, from Jesus Christ to Saint Paul to the Whore of Babylon, we will examine the ways that these figures have been meaningful to people in very different historical moments, and how they have been used to further varying economic, social, political, and religious agendas. Texts by Chaucer, Spenser, Milton, Blake, and O'Connor, among many others. Visual artists include medieval and Renaissance masters as well as contemporary artists. Department Credit: Available for elective credit in the English major and minor. CAPACITY TAGS: A,C. DEPARTMENT CREDIT: Available for elective credit in English major/minor.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "19",
+        "enrolled": "18",
         "wl_capacity": "5",
         "wl_occupied": "3",
         "attributes": [
@@ -144778,7 +144778,7 @@
         "notes": "Students who enroll in PHIL 1005-01 are required to enroll in a PHIL 1005 discussion section.",
         "status": "Open",
         "capacity": "90",
-        "enrolled": "32",
+        "enrolled": "33",
         "wl_capacity": "25",
         "wl_occupied": "0",
         "attributes": [
@@ -145247,7 +145247,7 @@
         "notes": "Students who enroll in PHIL 1005-01 must enroll in a discussion section\n         \n            \n            Instructor: Abbott, Alyssa",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -147526,7 +147526,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "15",
-        "wl_occupied": "10",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Public Policy Studies"
@@ -150388,7 +150388,7 @@
         "notes": "To design a fall or summer capstone semester, register for HOD 4949 in spring. To design a spring capstone, register for HOD 4949 in fall. HOD 4949 is not offered in the summer. Requirements: Completed or enrolled in all HOD core classes. Note: You are permitted and required to take HOD 4949 while studying abroad if you are studying abroad the semester prior to your capstone semester.",
         "status": "Open",
         "capacity": "200",
-        "enrolled": "173",
+        "enrolled": "174",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -154192,7 +154192,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -164090,7 +164090,7 @@
         "capacity": "18",
         "enrolled": "18",
         "wl_capacity": "15",
-        "wl_occupied": "5",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -164211,7 +164211,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "25",
-        "wl_occupied": "7",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -164297,7 +164297,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "25",
-        "wl_occupied": "6",
+        "wl_occupied": "7",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -179155,7 +179155,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "25",
-        "wl_occupied": "14",
+        "wl_occupied": "15",
         "attributes": [
             "CORE: D-Data Literacy & Computational Thinking",
             "Eligible for Communication of Science and Tech",
@@ -180097,7 +180097,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "25",
-        "wl_occupied": "17",
+        "wl_occupied": "18",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -184354,7 +184354,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "18",
+        "enrolled": "17",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -187123,7 +187123,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -188435,7 +188435,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "12",
-        "wl_occupied": "8",
+        "wl_occupied": "9",
         "attributes": [
             "Next Steps Eligible"
         ],
@@ -188517,7 +188517,7 @@
         "notes": "Prerequisites waived for Spring 2027",
         "status": "Open",
         "capacity": "32",
-        "enrolled": "16",
+        "enrolled": "17",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -194272,7 +194272,7 @@
         "notes": "This course is for MEd student teachers Students must also register for ENED 7973, MTED 7973, SCED 7973, or SSED 7973",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -196655,7 +196655,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.\n         \n            \n            Must also register for EDUC 7972",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": null,
@@ -200435,7 +200435,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "20",
-        "wl_occupied": "4",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Undergraduate Business Minor"
@@ -216549,7 +216549,7 @@
         "notes": "Course is open to students in the online EdD in leadership and learning in organizations program only.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
