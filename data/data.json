@@ -3501,7 +3501,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "25",
+        "enrolled": "26",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -3849,7 +3849,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -11512,7 +11512,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "40",
-        "wl_occupied": "10",
+        "wl_occupied": "11",
         "attributes": null,
         "meeting_days": [
             "R"
@@ -23654,11 +23654,11 @@
         "requirements": "Students must have completed the first year of the MBA program to register.",
         "description": "This course is designed to provide an opportunity for students to improve their analytical thinking skills in the context of solving managerial problems. Topics include definition of managerial problems; comparison of intuitive and rational decision making processes; evaluation of evidence supporting managerial decisions; understanding and evaluation of the structure, content, and quality of arguments supporting managerial decisions; making more accurate predictions using Bayesian thinking. This class is graded pass/fail and is designed for MBA second year students only. [2]",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "50",
         "enrolled": "50",
         "wl_capacity": "10",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": null,
         "meeting_days": [
             "MW"
@@ -23738,7 +23738,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "45",
+        "enrolled": "46",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -39417,7 +39417,7 @@
         "capacity": "13",
         "enrolled": "14",
         "wl_capacity": "5",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "TR"
@@ -45377,9 +45377,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "20",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "12",
-        "wl_occupied": "7",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Perspectives",
             "CORE: B-Systemic & Structural Reasoning",
@@ -49553,7 +49553,7 @@
         "capacity": "12",
         "enrolled": "12",
         "wl_capacity": "12",
-        "wl_occupied": "3",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Humanities and the Creative Arts"
         ],
@@ -50646,7 +50646,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "6",
+        "enrolled": "7",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -84763,7 +84763,7 @@
         "notes": "Students registering for Sec 01 of 2222 lecture should register for Sec 21, 32, 52, 54, or 55 for discussion.",
         "status": "Open",
         "capacity": "24",
-        "enrolled": "23",
+        "enrolled": "22",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -85544,9 +85544,9 @@
         "requirements": "Prerequisite: CHEM 2211 or 2221. Corequisite: CHEM 2222L.",
         "description": "Continuation of 2221. Fundamental types of organic compounds. Nomenclature and classification. Preparations, reactions, and general application. Three hours of lecture and one hour of recitation each week. Serves as repeat credit for CHEM 2212. Prerequisite: 2211 or 2221. Corequisite: 2222L. [3] (MNS)",
         "notes": "Students registering for Sec 01 of 2222 lecture should register for Sec 21, 32, 52, 54, or 55 for discussion.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "24",
-        "enrolled": "23",
+        "enrolled": "24",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -85890,7 +85890,7 @@
         "capacity": "72",
         "enrolled": "72",
         "wl_capacity": "15",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -86054,7 +86054,7 @@
         "notes": "Required to register for CHEM 2222 (or CHEM 2212), discussion, and CHEM 2222L.\n         \n            \n            Some seats have been reserved for first-year students.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "69",
+        "enrolled": "70",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -86173,7 +86173,7 @@
         "notes": "Required to register for CHEM 2222 (or CHEM 2212), discussion, and CHEM 2222L.\n         \n            \n            Some seats have been reserved for first-year students.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "61",
+        "enrolled": "60",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -86216,7 +86216,7 @@
         "capacity": "72",
         "enrolled": "72",
         "wl_capacity": "20",
-        "wl_occupied": "7",
+        "wl_occupied": "8",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -92675,7 +92675,7 @@
         "capacity": "12",
         "enrolled": "12",
         "wl_capacity": "3",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "M"
@@ -92985,11 +92985,11 @@
         "requirements": "MSE 1500 is required as a corequisite for MSE 1500L",
         "description": "Laboratory for MSE 1500. One three-hour laboratory per week. Corequisite: MSE 1500. SPRING. [1]",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "12",
         "enrolled": "12",
         "wl_capacity": "3",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": null,
         "meeting_days": [
             "T"
@@ -96727,7 +96727,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "11",
+        "wl_occupied": "10",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97127,7 +97127,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "36",
-        "wl_occupied": "13",
+        "wl_occupied": "12",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97376,7 +97376,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "36",
-        "wl_occupied": "13",
+        "wl_occupied": "12",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97544,7 +97544,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "36",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97791,7 +97791,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "100",
-        "enrolled": "35",
+        "enrolled": "36",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -112644,7 +112644,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -112851,7 +112851,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "20",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -113949,11 +113949,11 @@
         "requirements": "CE 2205 and Math 2420 are prerequisites for this course",
         "description": "Development and solution of finite element equations for solid mechanics and heat transfer problems. Commercial finite element and pre- and post-processing software. Prerequisite: CE 2205, MATH 2420. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "5",
-        "wl_occupied": "4",
+        "wl_occupied": "5",
         "attributes": [
             "Eligible for Data Science Minor",
             "Eligible for Scientific Computing"
@@ -132019,11 +132019,11 @@
         "requirements": "Prerequisite: ECON 3010 or 3012.",
         "description": "Theories and empirical evidence of the determinants of wages and employment. Compensating differentials, education and human capital, migration and labor mobility, discrimination, incentive pay, wage inequality. Prerequisite: 3010 or 3012. [3] (SBS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "12",
-        "wl_occupied": "11",
+        "wl_occupied": "12",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for American Studies Major",
@@ -137739,7 +137739,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "33",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -142698,7 +142698,7 @@
         "notes": "FULL TITLE: Visualizing Empire: Africa and its Diaspora, Colonialism, and the Museum DESCRIPTION: Examines colonial propaganda and power in collecting and curation in museums related to Africa and its diaspora; colonial expositions, tourist media, cinema, painting, sculpture, photography, and prints; anticolonial art practices and counter-expositions. Few institutions have shaped modern understandings of Africa as powerfully as the museum. Museums cross multiple disciplines: anthropology, archaeology, history, natural history, film and media studies, art history, folklore, cultural studies, and public humanities. They emerged and expanded during periods of European conquest, colonial expansion, scientific racism, and imperial spectacle. This course asks students to consider what museums display; how objects were acquired, classified, and interpreted; whose knowledge is authorized; and how artists, filmmakers, scholars, and curators have challenged colonial modes of representation. CAPACITY TAGS: C,E. DEPARTMENT CREDIT: Available for elective credit in FRENCH/RLCD major/minor.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -145623,9 +145623,9 @@
         "requirements": "",
         "description": "A study of the nature of the Greek myths, with consideration of the related Near Eastern myths and the early history of myths in Greece. Both the divine and the heroic myths, with some attention to the development of these myths in Italy and to their influence upon art and literature. [3] (HCA) (CORE C) (LE HFA)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "32",
-        "enrolled": "30",
+        "enrolled": "32",
         "wl_capacity": "12",
         "wl_occupied": "1",
         "attributes": [
@@ -151098,7 +151098,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -161377,7 +161377,7 @@
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "30",
-        "wl_occupied": "4",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -161536,7 +161536,7 @@
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "30",
-        "wl_occupied": "28",
+        "wl_occupied": "27",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -163097,7 +163097,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.\n         \n            \n            Weekly course sessions will be held at John Early Museum Magnet Middle School.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": null,
@@ -168604,7 +168604,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "31",
+        "enrolled": "32",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -178130,9 +178130,9 @@
         "requirements": "Prerequisite: EECE 2112; CS 1100 or 1101 or 1103 or 1104.",
         "description": "Design of analog and digital electromechanical sensors and actuators, signal and power electronics, and application of digital microcontrollers to mechatronic systems. Prerequisite: EECE 2112; CS 1100 or 1101 or 1103 or 1104. SPRING. [3]",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "30",
-        "enrolled": "29",
+        "enrolled": "30",
         "wl_capacity": "25",
         "wl_occupied": "0",
         "attributes": null,
@@ -178397,9 +178397,9 @@
         "requirements": "Prerequisite: EECE 2112; CS 1100 or 1101 or 1103 or 1104.",
         "description": "Design of analog and digital electromechanical sensors and actuators, signal and power electronics, and application of digital microcontrollers to mechatronic systems. Prerequisite: EECE 2112; CS 1100 or 1101 or 1103 or 1104. SPRING. [3]",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "30",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "25",
         "wl_occupied": "0",
         "attributes": null,
@@ -183597,7 +183597,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "70",
-        "enrolled": "50",
+        "enrolled": "52",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -192624,7 +192624,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "12",
-        "enrolled": "10",
+        "enrolled": "11",
         "wl_capacity": "8",
         "wl_occupied": "0",
         "attributes": [
@@ -193536,7 +193536,7 @@
         "notes": "This 1 credit course is for FIRST year MEd students ONLY\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "48",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -200763,7 +200763,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "32",
-        "enrolled": "32",
+        "enrolled": "31",
         "wl_capacity": "12",
         "wl_occupied": "5",
         "attributes": [
@@ -222633,7 +222633,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "23",
+        "enrolled": "22",
         "wl_capacity": "21",
         "wl_occupied": "0",
         "attributes": null,
