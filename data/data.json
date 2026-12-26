@@ -2009,7 +2009,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "23",
+        "enrolled": "24",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -3255,7 +3255,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -9590,7 +9590,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "6",
         "wl_occupied": "1",
         "attributes": [
@@ -10749,9 +10749,9 @@
         "requirements": "",
         "description": "Ritual, symbols, belief, and emotion in health, illness, and therapeutic processes. Practices and politics of healing in western and non-western societies, including shamanism, faith healing, ecstatic religious experience, alternative medicine, and biomedicine. Mind-body interactions, medical pluralism, relations between patients and healers, and implications for improving medical care. [3] (P)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "30",
-        "enrolled": "29",
+        "enrolled": "30",
         "wl_capacity": "12",
         "wl_occupied": "1",
         "attributes": [
@@ -11300,7 +11300,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "40",
         "wl_occupied": "0",
         "attributes": null,
@@ -11468,7 +11468,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "15",
-        "wl_occupied": "3",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -11551,7 +11551,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "25",
-        "wl_occupied": "13",
+        "wl_occupied": "14",
         "attributes": null,
         "meeting_days": [
             "M"
@@ -14083,7 +14083,7 @@
         "notes": "Enrollment limited to freshmen, sophomores, and juniors during initial registration. Seniors will be permitted to register for DS 1000 after the initial registration period has ended. There is no guarantee that there will be seats in the course after initial registration.",
         "status": "Open",
         "capacity": "60",
-        "enrolled": "27",
+        "enrolled": "28",
         "wl_capacity": "75",
         "wl_occupied": "0",
         "attributes": [
@@ -17953,7 +17953,7 @@
         "notes": "Req USN/USMC",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "20",
+        "enrolled": "21",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -26851,9 +26851,9 @@
         "requirements": "Prerequisite: one of BME 3200, DS 1000, DS 2100, ECON 1500, ECON 1510, MATH 1010, MATH 1011, MATH 2810, MATH 2820, MATH 2821, PSY 2100, PSY-PC 2110, or SOC 2100.",
         "description": "(Previously BUS 2700) Provides an overview of operations in both service and manufacturing organizations. Process analysis, queuing, inventory management, quality management, lean operations, and optimization. Prerequisite: one of BME 3200, DS 1000, DS 2100, ECON 1500, ECON 1510, MATH 1010, MATH 1011, MATH 2810, MATH 2820, MATH 2821, PSY 2100, PSY-PC 2110, or SOC 2100. [1.5]",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "60",
-        "enrolled": "60",
+        "enrolled": "59",
         "wl_capacity": "6",
         "wl_occupied": "2",
         "attributes": [
@@ -32806,7 +32806,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "33",
+        "enrolled": "34",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -40898,9 +40898,9 @@
         "requirements": "NURS 5703 requisites",
         "description": "This didactic course is the second in a series examining pharmacologic concepts for nursing practice. Integration of pharmacogenetics, pharmacokinetics, health promotion, social determinants of health, and genetics and genomics influencing person-centered drug therapy across the lifespan will be discussed. Emphasis will be placed on the implications of drug therapy for individual patient populations including 1) children and adolescents with acute and chronic illnesses, and 2) individuals with psychiatric/mental health disorders. Exploration of prototype drugs within major drug classifications and safe medication calculation and administration will foster evaluation of the safety and efficacy of patient pharmacologic regimens in the clinical practice setting. The role of the nurse in modeling safe medication education, administration, evaluation, and documentation will be discussed. Prerequisites: 5600, 5610, 5615, 5625, 6022 and 8212. Corequisite: 5715 and 8214. [3]",
         "notes": "Refer to your program's class meeting schedule here: https://vanderbilt365.sharepoint.com/sites/VUSNStudents/SitePages/Block-Schedules,-Intensives,-and-Textbooks.aspx",
-        "status": "Closed",
+        "status": "Open",
         "capacity": "36",
-        "enrolled": "36",
+        "enrolled": "35",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -41484,7 +41484,7 @@
         "notes": "Refer to your program's class meeting schedule here: https://vanderbilt365.sharepoint.com/sites/VUSNStudents/SitePages/Block-Schedules,-Intensives,-and-Textbooks.aspx",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "29",
+        "enrolled": "30",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -42687,7 +42687,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "160",
-        "enrolled": "149",
+        "enrolled": "150",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -43564,7 +43564,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "140",
-        "enrolled": "70",
+        "enrolled": "69",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -44812,7 +44812,7 @@
         "notes": "See English Department Website for a more detailed course description.\n         \n            \n            Counts for ENGL major requirement: Pre-1800",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -49840,7 +49840,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "7",
+        "wl_occupied": "8",
         "attributes": [
             "Eligible for Undergraduate Business Minor"
         ],
@@ -51380,7 +51380,7 @@
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "14",
         "wl_occupied": "0",
         "attributes": [
@@ -51712,9 +51712,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "15",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -96349,7 +96349,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -96727,7 +96727,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "9",
+        "wl_occupied": "8",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -96926,7 +96926,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "16",
+        "wl_occupied": "17",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97209,7 +97209,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "15",
+        "wl_occupied": "16",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -99059,9 +99059,9 @@
         "requirements": "EES 1080 anti-requisite",
         "description": "The science of the atmosphere: principles of weather and climate; the atmosphere as part of the Earth system; weather forecasting; hurricanes, tornadoes, and severe storms; human impacts, such as air pollution and climate change. [3] (MNS)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "65",
-        "enrolled": "64",
+        "enrolled": "65",
         "wl_capacity": "25",
         "wl_occupied": "7",
         "attributes": [
@@ -101231,7 +101231,7 @@
         "notes": "Students work in small groups on the specification, design, implementation, and testing of a sizeable machine learning or deep learning project. Projects can be either application- or algorithm-oriented. No credit for students who have earned credit for CS 4359. SPRING. [3]\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "10",
-        "enrolled": "5",
+        "enrolled": "4",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -108283,7 +108283,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "25",
+        "enrolled": "26",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -113600,7 +113600,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "5",
+        "enrolled": "4",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -119988,7 +119988,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -127349,7 +127349,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "200",
-        "enrolled": "163",
+        "enrolled": "164",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -141778,11 +141778,11 @@
         "requirements": "Prereqs for ECON 3170",
         "description": "Theories of benefit-cost analysis, externalities, and public goods applied to study environmental market failures. Empirical methods applied to nonmarket valuation of environmental amenities and policy evaluation. Theories of optimal control and use applied to study energy, forests, fisheries, water, and climate change. Prerequisites: 3012; 3032 or 3035. [3] (SBS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "12",
-        "wl_occupied": "11",
+        "wl_occupied": "12",
         "attributes": [
             "AXLE: Social and Behavioral Sciences"
         ],
@@ -152846,7 +152846,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "26",
+        "enrolled": "25",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -153698,7 +153698,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "130",
-        "enrolled": "27",
+        "enrolled": "28",
         "wl_capacity": "25",
         "wl_occupied": "0",
         "attributes": [
@@ -156495,7 +156495,7 @@
         "capacity": "130",
         "enrolled": "130",
         "wl_capacity": "25",
-        "wl_occupied": "20",
+        "wl_occupied": "19",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -157153,7 +157153,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "10",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -157513,9 +157513,9 @@
         "requirements": "Prerequisite: CHEM 1601. Corequisite: CHEM 1602L. Not open to students who have earned credit for CHEM 1020 without permission.",
         "description": "Continuation of 1601. General principles of chemistry for science and engineering students. Composition and structure of matter, chemical reactions, bonding, solution chemistry, and kinetics. Thermodynamics, equilibrium, acids and bases, electrochemistry, and coordination compounds. Three lectures per week and a recitation period. Not open to students who have earned credit for CHEM 1020 without permission. Serves as repeat credit for 1020. Prerequisite: 1601. Corequisite: 1602L. [3] (MNS) (CORE D) (LE MNS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "25",
-        "enrolled": "25",
+        "enrolled": "24",
         "wl_capacity": "15",
         "wl_occupied": "2",
         "attributes": [
@@ -157759,7 +157759,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "23",
+        "enrolled": "24",
         "wl_capacity": "15",
         "wl_occupied": "2",
         "attributes": [
@@ -159339,7 +159339,7 @@
         "notes": "Required to register for 1602 lecture, discussion, and 1602L.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "96",
-        "enrolled": "95",
+        "enrolled": "94",
         "wl_capacity": "12",
         "wl_occupied": "6",
         "attributes": null,
@@ -159746,7 +159746,7 @@
         "notes": "Required to register for 1602 lecture, discussion, and 1602L.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "96",
-        "enrolled": "90",
+        "enrolled": "91",
         "wl_capacity": "12",
         "wl_occupied": "3",
         "attributes": null,
@@ -160774,7 +160774,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "20",
-        "wl_occupied": "18",
+        "wl_occupied": "19",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Next Steps Eligible"
@@ -161373,11 +161373,11 @@
         "requirements": "Not open to students who have earned credit for PHYS 1501 or 1901 without permission.",
         "description": "Normally accompanied by 1601L. Calculus-based introduction to general physics and its applications. Mechanics, heat, and sound. Potential majors are strongly advised to take MATH 1300 or a higher level calculus course. Prior study of calculus or concurrent enrollment in MATH 1200 or 1300 is expected. Serves as repeat credit for PHYS 1501. Not open to students who have earned credit for 1901 without permission. Credit for this course and 1901 will not exceed 5 hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. [3] (MNS) (LE MNS)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "135",
-        "enrolled": "134",
+        "enrolled": "135",
         "wl_capacity": "30",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -162898,7 +162898,7 @@
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "40",
-        "wl_occupied": "10",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -171573,7 +171573,7 @@
         "capacity": "24",
         "enrolled": "24",
         "wl_capacity": "20",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": null,
         "meeting_days": [
             "WR"
@@ -179915,7 +179915,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -180277,7 +180277,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "120",
-        "enrolled": "112",
+        "enrolled": "113",
         "wl_capacity": "35",
         "wl_occupied": "2",
         "attributes": null,
@@ -185852,7 +185852,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "10",
-        "wl_occupied": "8",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "Eligible for European Studies",
@@ -188895,7 +188895,7 @@
         "notes": "Satisfies LHS",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "8",
         "wl_occupied": "0",
         "attributes": [
@@ -189549,7 +189549,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "20",
-        "wl_occupied": "17",
+        "wl_occupied": "16",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: LB-Inquiry Lab",
@@ -192622,9 +192622,9 @@
         "requirements": "",
         "description": "History and development of queer theory. Key intellectual antecedents, significant theorists, and current trends. How sexuality intersects with gender, race, class, nationality, ability, and religion. [3] (P)",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "12",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "8",
         "wl_occupied": "0",
         "attributes": [
