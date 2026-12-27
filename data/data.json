@@ -4718,7 +4718,7 @@
         "notes": "Meeting Dates: January 29-30 February 26-27, and April 2-3.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "24",
+        "enrolled": "23",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -8873,7 +8873,7 @@
         "notes": "The combined enrollment capacity of EES 1510 and 1515 is 105. Although seats may appear open in a section, if the combined capacity has been reached the course will close.",
         "status": "Open",
         "capacity": "80",
-        "enrolled": "64",
+        "enrolled": "65",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -9237,7 +9237,7 @@
         "notes": "Requires field trip participation, dates to be announced.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "10",
+        "enrolled": "11",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -9709,7 +9709,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "31",
+        "enrolled": "30",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -11666,7 +11666,7 @@
         "requirements": "",
         "description": "(Also listed as MATH 3110) Complex numbers, analytic and elementary functions, transformations of regions. Complex integrals, Cauchy's integral theorem and formula, Taylor and Laurent series. The calculus of residues with applications, conformal mappings. No credit for students who have earned credit for 3110. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "5",
         "enrolled": "0",
         "wl_capacity": "5",
@@ -25849,7 +25849,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "10",
+        "enrolled": "11",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -26696,7 +26696,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "6",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "Eligible for Undergraduate Business Minor",
             "Next Steps Eligible"
@@ -27938,7 +27938,7 @@
         "notes": "Students who have pre-formed groups and confirmed faculty coaches must complete the chamber music enrollment request form instead of enrolling in this class: https://blair.vanderbilt.edu/pdfs/18-19-chamber-music-enrollment.pdf. Students who remain in this section of MUSE 2210 will be placed in groups by a faculty committee.",
         "status": "Open",
         "capacity": "60",
-        "enrolled": "26",
+        "enrolled": "25",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -36804,7 +36804,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "27",
+        "enrolled": "26",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -39737,7 +39737,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "20",
-        "wl_occupied": "9",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -39898,7 +39898,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "28",
+        "enrolled": "27",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -40857,9 +40857,9 @@
         "requirements": "This course requires CS 2281 as a Corequisite.",
         "description": "(Also listed as ECE 2281L). Laboratory for CS 2281. One three-hour laboratory per week. CS 2281L is not open for students who have earned credit for ECE 2281L without permission. Serves as repeat credit for ECE 2281L. Corequisite:  CS 2281. FALL, SPRING [1]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "16",
-        "enrolled": "16",
+        "enrolled": "15",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -41965,7 +41965,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "10",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: A-Written & Creative Expression",
@@ -42687,7 +42687,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "160",
-        "enrolled": "150",
+        "enrolled": "149",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -49840,7 +49840,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "Eligible for Undergraduate Business Minor"
         ],
@@ -55033,7 +55033,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "130",
-        "enrolled": "53",
+        "enrolled": "52",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -56881,7 +56881,7 @@
         "capacity": "12",
         "enrolled": "14",
         "wl_capacity": "8",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -63307,9 +63307,9 @@
         "requirements": "",
         "description": "This course is a masters-level introduction to evaluation research. It is designed for people who expect to work as agency directors, educational administrators, program directors, in-house evaluators, or evaluation consultants and who want to work with community agencies to evaluate the organization's programs. At the end, students will be able both to conduct local evaluations and to communicate and work with professional evaluators. The course covers multiple approaches and types of evaluations and how they are embedded in social and political contexts. It also includes practical techniques for program developers and administrators, such as needs assessment, performance evaluation, goal attainment scaling, cost-benefit analysis, qualitative approaches, and approaches to evaluation that take time and funding constraints into account. [3]",
         "notes": "Some seats are reserved.\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "20",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -67228,7 +67228,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "27",
+        "enrolled": "28",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -80711,7 +80711,7 @@
         "capacity": "25",
         "enrolled": "24",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: C-Cultural & Interpretive Investigation",
@@ -86294,7 +86294,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "23",
+        "enrolled": "22",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -90899,7 +90899,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -91219,7 +91219,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "0",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -93727,11 +93727,11 @@
         "requirements": "Prereq: BSCI 1510 & BSCI 1511",
         "description": "Topics vary. May be repeated for credit more than once by permission of the director of undergraduate studies. Students may enroll in more than one section of this course each semester. Prerequisites: BSCI 1510 and 1511. [3] (MNS)",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "5",
-        "wl_occupied": "4",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Math and Natural Sciences"
         ],
@@ -97791,7 +97791,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "100",
-        "enrolled": "36",
+        "enrolled": "35",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -97835,7 +97835,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "24",
-        "enrolled": "7",
+        "enrolled": "6",
         "wl_capacity": "8",
         "wl_occupied": "0",
         "attributes": null,
@@ -98085,7 +98085,7 @@
         "requirements": "Antirequisite: CS 1105",
         "description": "Foundations of computing using Python. Programming fundamentals. Designing, debugging, running programs. Scalar, vector, and matrix computations for scientific computing and data science. Numeric and text processing. Basic data visualization techniques. Intended for students other than computer science and computer engineering majors. Serves as repeat credit for DS 1100. Open to students who have earned credit for CS 1105 with instructor permission. FALL, SPRING. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "70",
         "enrolled": "60",
         "wl_capacity": "75",
@@ -98331,11 +98331,11 @@
         "requirements": "Antirequisite: CS 1105",
         "description": "Also listed as CS 1100. Foundations of computing using Python. Programming fundamentals. Designing, debugging, running programs. Scalar, vector, and matrix computations for scientific computing and data science. Numeric and text processing. Basic data visualization techniques. Intended for students other than computer science and computer engineering majors. Serves as repeat credit for CS 1100. Open to students who have earned credit for CS 1105 with instructor permission. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "70",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "75",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Data Science Minor"
@@ -112728,7 +112728,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "20",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -112851,7 +112851,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "20",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -112974,7 +112974,7 @@
         "capacity": "25",
         "enrolled": "26",
         "wl_capacity": "20",
-        "wl_occupied": "7",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -117529,7 +117529,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "10",
-        "enrolled": "2",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -117690,7 +117690,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "2",
+        "enrolled": "1",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -119988,7 +119988,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -127098,7 +127098,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "17",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -131979,7 +131979,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "75",
-        "enrolled": "57",
+        "enrolled": "56",
         "wl_capacity": "100",
         "wl_occupied": "1",
         "attributes": [
@@ -132451,7 +132451,7 @@
         "capacity": "20",
         "enrolled": "18",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Math and Natural Sciences"
         ],
@@ -136837,7 +136837,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "27",
+        "enrolled": "28",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -137696,9 +137696,9 @@
         "requirements": "Prerequisite: Math 2501, 2600, or all of 2100, 2300, and 2410.",
         "description": "Complex numbers, analytic and elementary functions, transformations of regions. Complex integrals, Cauchy's integral theorem and formula, Taylor and Laurent series. The calculus of residues with applications, conformal mappings. Prerequisite: 2501, 2600, or all of 2100, 2300, and 2410. [3] (MNS)",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "20",
-        "enrolled": "20",
+        "enrolled": "19",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -140056,7 +140056,7 @@
         "notes": "This class is designed for students with high school experience in French (placement test score between 260 and 349). It starts from zero but progresses twice as fast as a regular lower-level language course. Tenses of the present and the past timeframes will be studied. Prior experience with French strongly recommended. Class mostly taught in French. If you still have doubts or questions about the level required for this class, please contact the French language program director at alexis.finet@vanderbilt.edu.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "12",
+        "enrolled": "13",
         "wl_capacity": "9",
         "wl_occupied": "0",
         "attributes": [
@@ -150529,7 +150529,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "11",
+        "enrolled": "10",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -158722,7 +158722,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "23",
+        "enrolled": "24",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -161859,7 +161859,7 @@
         "notes": "This lab section is currently listed but closed. It will only be opened if sufficient TA staffing becomes available.",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "36",
         "wl_occupied": "0",
         "attributes": [
@@ -161978,11 +161978,11 @@
         "requirements": "Pre- or co-requisite 1501 or 1601. Not open to students who have earned credit for PHYS 1501L or 1901 without permission.",
         "description": "Laboratory to accompany Physics 1501 and Physics 1601. Satisfies the AXLE lab course requirement when completed with 1501 or 1601. Serves as repeat credit for PHYS 1501L. Not open to students who have earned credit for 1901 without permission. Credit for this course and 1901 will not exceed 5 credit hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. Pre- or co-requisite 1501 or 1601. [1] (No AXLE credit) (CORE: LB)",
         "notes": "The maximum enrollment is limited to 36 students due to classroom capacity. No additional seats will be made available.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "36",
-        "enrolled": "35",
+        "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "17",
+        "wl_occupied": "16",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -163379,7 +163379,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "60",
         "wl_occupied": "0",
         "attributes": [
@@ -182831,9 +182831,9 @@
         "requirements": "Not open to students who have earned credit for CS 1104 or CS 2204 without permission.",
         "description": "An intensive introduction to algorithm development and problem solving on the computer. Structured problem definition, top down and modular algorithm design. Running, debugging, and testing programs. Program documentation. FALL, SPRING. [3]",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "30",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -183266,7 +183266,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "27",
+        "enrolled": "26",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -184258,7 +184258,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -184299,7 +184299,7 @@
         "notes": "For students in the master of divinity degree program, the course fulfills a ministerial arts requirement. The course may be applied to the concentrations in Chaplaincy, to Pastoral and Prophetic Congregational Leadership, and to Spirituality and Social Activism.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -185682,7 +185682,7 @@
         "notes": "See English Department Website for a more detailed course description.\n         \n            \n            Topic: Mapping Literary Criticism",
         "status": "Open",
         "capacity": "16",
-        "enrolled": "3",
+        "enrolled": "2",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -200924,7 +200924,7 @@
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "40",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "Eligible for Scientific Computing"
         ],
@@ -201078,7 +201078,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "33",
+        "enrolled": "34",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -220783,7 +220783,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "12",
-        "enrolled": "10",
+        "enrolled": "11",
         "wl_capacity": "12",
         "wl_occupied": "2",
         "attributes": [
@@ -222783,7 +222783,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "23",
+        "enrolled": "24",
         "wl_capacity": "40",
         "wl_occupied": "0",
         "attributes": null,
