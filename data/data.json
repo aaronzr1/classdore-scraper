@@ -144,7 +144,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "13",
+        "enrolled": "14",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -5053,9 +5053,9 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "20",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "15",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -7009,7 +7009,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "10",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "Eligible for Cinema and Media Arts",
@@ -7486,7 +7486,7 @@
         "notes": "Open to HDC majors only.",
         "status": "Wait list",
         "capacity": "10",
-        "enrolled": "11",
+        "enrolled": "10",
         "wl_capacity": "5",
         "wl_occupied": "1",
         "attributes": null,
@@ -7565,7 +7565,7 @@
         "notes": "Open to HDC majors only.",
         "status": "Open",
         "capacity": "10",
-        "enrolled": "8",
+        "enrolled": "9",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -10208,7 +10208,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -26136,7 +26136,7 @@
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "15",
-        "wl_occupied": "10",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Perspectives",
             "Next Steps Eligible"
@@ -27305,7 +27305,7 @@
         "capacity": "16",
         "enrolled": "16",
         "wl_capacity": "12",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: 1000-level W course",
             "AXLE: Humanities and the Creative Arts",
@@ -27427,7 +27427,7 @@
         "notes": "See English Department Website for a more detailed course description.\n         \n            \n            Topic: The Art of World-Building",
         "status": "Wait list",
         "capacity": "16",
-        "enrolled": "16",
+        "enrolled": "15",
         "wl_capacity": "12",
         "wl_occupied": "10",
         "attributes": [
@@ -30557,7 +30557,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "15",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -31918,7 +31918,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "20",
-        "enrolled": "20",
+        "enrolled": "21",
         "wl_capacity": "12",
         "wl_occupied": "1",
         "attributes": null,
@@ -47277,7 +47277,7 @@
         "capacity": "10",
         "enrolled": "0",
         "wl_capacity": "10",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -49549,9 +49549,9 @@
         "requirements": "",
         "description": "Advanced study of select acting skills and techniques. Offered on a graded basis only. May be repeated for credit if there is no duplication in topic. [3] (HCA)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "12",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "12",
         "wl_occupied": "4",
         "attributes": [
@@ -50601,9 +50601,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Closed",
+        "status": "Open",
         "capacity": "15",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -51800,7 +51800,7 @@
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "13",
+        "enrolled": "14",
         "wl_capacity": "14",
         "wl_occupied": "0",
         "attributes": [
@@ -58942,7 +58942,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -66092,7 +66092,7 @@
         "notes": "Only open to LPO PhD students",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "1",
+        "enrolled": "2",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -83525,7 +83525,7 @@
         "notes": "Enrollment in this course is limited to students in the Doctor of Ministry degree program in integrative chaplaincy. Instruction is delivered online.",
         "status": "Open",
         "capacity": "37",
-        "enrolled": "31",
+        "enrolled": "32",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -85890,7 +85890,7 @@
         "capacity": "72",
         "enrolled": "72",
         "wl_capacity": "15",
-        "wl_occupied": "5",
+        "wl_occupied": "6",
         "attributes": [
             "Eligible for Neuroscience"
         ],
@@ -86054,7 +86054,7 @@
         "notes": "Required to register for CHEM 2222 (or CHEM 2212), discussion, and CHEM 2222L.\n         \n            \n            Some seats have been reserved for first-year students.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "69",
+        "enrolled": "68",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -86173,7 +86173,7 @@
         "notes": "Required to register for CHEM 2222 (or CHEM 2212), discussion, and CHEM 2222L.\n         \n            \n            Some seats have been reserved for first-year students.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "60",
+        "enrolled": "61",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -86340,7 +86340,7 @@
         "notes": "Not open to FR or SO. Seats are reserved for HOD senior and junior majors and minors. This course will count in Domain 3: Community/Policy.",
         "status": "Open",
         "capacity": "16",
-        "enrolled": "13",
+        "enrolled": "14",
         "wl_capacity": "10",
         "wl_occupied": "2",
         "attributes": [
@@ -89439,7 +89439,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "15",
-        "wl_occupied": "3",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Math and Natural Sciences"
         ],
@@ -90153,7 +90153,7 @@
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: A-Written & Creative Expression",
@@ -90403,7 +90403,7 @@
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: A-Written & Creative Expression",
@@ -90610,7 +90610,7 @@
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "12",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: A-Written & Creative Expression",
@@ -92161,7 +92161,7 @@
         "capacity": "95",
         "enrolled": "95",
         "wl_capacity": "10",
-        "wl_occupied": "7",
+        "wl_occupied": "6",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -94086,7 +94086,7 @@
         "capacity": "12",
         "enrolled": "12",
         "wl_capacity": "3",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "R"
@@ -97417,7 +97417,7 @@
         "capacity": "18",
         "enrolled": "18",
         "wl_capacity": "12",
-        "wl_occupied": "8",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Oral Communications course",
             "AXLE: Social and Behavioral Sciences",
@@ -98085,9 +98085,9 @@
         "requirements": "Antirequisite: CS 1105",
         "description": "Foundations of computing using Python. Programming fundamentals. Designing, debugging, running programs. Scalar, vector, and matrix computations for scientific computing and data science. Numeric and text processing. Basic data visualization techniques. Intended for students other than computer science and computer engineering majors. Serves as repeat credit for DS 1100. Open to students who have earned credit for CS 1105 with instructor permission. FALL, SPRING. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "70",
-        "enrolled": "60",
+        "enrolled": "59",
         "wl_capacity": "75",
         "wl_occupied": "8",
         "attributes": [
@@ -98331,7 +98331,7 @@
         "requirements": "Antirequisite: CS 1105",
         "description": "Also listed as CS 1100. Foundations of computing using Python. Programming fundamentals. Designing, debugging, running programs. Scalar, vector, and matrix computations for scientific computing and data science. Numeric and text processing. Basic data visualization techniques. Intended for students other than computer science and computer engineering majors. Serves as repeat credit for CS 1100. Open to students who have earned credit for CS 1105 with instructor permission. [3]",
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "70",
         "enrolled": "10",
         "wl_capacity": "75",
@@ -105069,7 +105069,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "3",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -112035,7 +112035,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "20",
-        "wl_occupied": "14",
+        "wl_occupied": "13",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -119540,7 +119540,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "35",
-        "enrolled": "45",
+        "enrolled": "44",
         "wl_capacity": "10",
         "wl_occupied": "4",
         "attributes": [
@@ -120891,7 +120891,7 @@
         "capacity": "16",
         "enrolled": "16",
         "wl_capacity": "12",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "Next Steps Eligible"
         ],
@@ -124541,7 +124541,7 @@
         "capacity": "150",
         "enrolled": "150",
         "wl_capacity": "5",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: International Cultures",
             "CORE: A-Written & Creative Expression",
@@ -127515,9 +127515,9 @@
         "requirements": "",
         "description": "The cultural, social, political, and economic contexts of the contemporary food system. Issues of health and nutrition. Land use, ecological relations, food chains, and links to climate change. Ethics of food production, distribution, and consumption. Agricultural policy, immigration, work conditions, animal welfare, and local economies. Roles of citizens and consumers. Rise of movements seeking sustainable alternatives. [3] (US)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "30",
-        "enrolled": "29",
+        "enrolled": "30",
         "wl_capacity": "12",
         "wl_occupied": "5",
         "attributes": [
@@ -128007,7 +128007,7 @@
         "capacity": "50",
         "enrolled": "48",
         "wl_capacity": "15",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Anthroplogy",
@@ -129381,7 +129381,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "2",
+        "enrolled": "3",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -136674,7 +136674,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -136837,7 +136837,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "27",
+        "enrolled": "26",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -138810,7 +138810,7 @@
         "notes": "The maximum enrollment is limited to 18 students due to classroom capacity. No additional seats will be made available.",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "18",
         "wl_occupied": "0",
         "attributes": [
@@ -139606,7 +139606,7 @@
         "capacity": "16",
         "enrolled": "16",
         "wl_capacity": "12",
-        "wl_occupied": "7",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -143249,9 +143249,9 @@
         "notes": "Students enrolled in MATH 1301 10 must also register for either MATH 1301 11 or MATH 1301 12.\n         \n            \n            All calculus sections will have evening midterm exams 7-8:15pm on 2/4, 3/4, and 4/8, as well as an evening final exam.",
         "status": "Wait list",
         "capacity": "36",
-        "enrolled": "36",
+        "enrolled": "37",
         "wl_capacity": "20",
-        "wl_occupied": "15",
+        "wl_occupied": "12",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -143294,7 +143294,7 @@
         "capacity": "18",
         "enrolled": "19",
         "wl_capacity": "15",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -143376,11 +143376,11 @@
         "requirements": "MATH 1300 or 1201 is a prerequisite to this course. Not open to students who have earned credit for MATH 1201 without permission.",
         "description": "Differentiation and integration of transcendental functions, applications, methods of integration, coordinate geometry, polar coordinates, infinite series. Not open to students who have earned credit for MATH 1201 without permission. Total credit for this course and MATH 1201 will not exceed 6 credit hours. Credit hours reduced from second course taken (or from test or transfer credit) as appropriate. Prerequisite: 1300 or 1201. [4] (MNS) (CORE B) (LE MNS)",
         "notes": "Students enrolled in MATH 1301 10 must also register for either MATH 1301 11 or MATH 1301 12.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "18",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "15",
-        "wl_occupied": "7",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -143456,9 +143456,9 @@
         "notes": "Students enrolled in MATH 1301 13 must also register for either MATH 1301 14 or MATH 1301 15.\n         \n            \n            All calculus sections will have evening midterm exams 7-8:15pm on 2/4, 3/4, and 4/8, as well as an evening final exam.",
         "status": "Wait list",
         "capacity": "36",
-        "enrolled": "37",
+        "enrolled": "38",
         "wl_capacity": "20",
-        "wl_occupied": "15",
+        "wl_occupied": "13",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -143542,9 +143542,9 @@
         "notes": "Students enrolled in MATH 1301 13 must also register for either MATH 1301 14 or MATH 1301 15.",
         "status": "Wait list",
         "capacity": "18",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "15",
-        "wl_occupied": "12",
+        "wl_occupied": "10",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -143715,9 +143715,9 @@
         "notes": "Students enrolled in MATH 1301 16 must also register for either MATH 1301 17 or MATH 1301 18\n         \n            \n            All calculus sections will have evening midterm exams 7-8:15pm on 2/4, 3/4, and 4/8, as well as an evening final exam.",
         "status": "Wait list",
         "capacity": "36",
-        "enrolled": "37",
+        "enrolled": "39",
         "wl_capacity": "20",
-        "wl_occupied": "6",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -143844,9 +143844,9 @@
         "notes": "Students enrolled in MATH 1301 16 must also register for either MATH 1301 17 or MATH 1301 18",
         "status": "Wait list",
         "capacity": "18",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "15",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -143887,9 +143887,9 @@
         "notes": "Students enrolled in MATH 1301 16 must also register for either MATH 1301 17 or MATH 1301 18",
         "status": "Wait list",
         "capacity": "18",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "15",
-        "wl_occupied": "4",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -143973,7 +143973,7 @@
         "notes": "Students enrolled in MATH 1301 19 must also register for either MATH 1301 20 or MATH 1301 21.\n         \n            \n            All calculus sections will have evening midterm exams 7-8:15pm on 2/4, 3/4, and 4/8, as well as an evening final exam.",
         "status": "Open",
         "capacity": "36",
-        "enrolled": "33",
+        "enrolled": "35",
         "wl_capacity": "20",
         "wl_occupied": "1",
         "attributes": [
@@ -144060,7 +144060,7 @@
         "notes": "Students enrolled in MATH 1301 19 must also register for either MATH 1301 20 or MATH 1301 21.",
         "status": "Open",
         "capacity": "18",
-        "enrolled": "16",
+        "enrolled": "17",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -144144,9 +144144,9 @@
         "requirements": "MATH 1300 or 1201 is a prerequisite to this course. Not open to students who have earned credit for MATH 1201 without permission.",
         "description": "Differentiation and integration of transcendental functions, applications, methods of integration, coordinate geometry, polar coordinates, infinite series. Not open to students who have earned credit for MATH 1201 without permission. Total credit for this course and MATH 1201 will not exceed 6 credit hours. Credit hours reduced from second course taken (or from test or transfer credit) as appropriate. Prerequisite: 1300 or 1201. [4] (MNS) (CORE B) (LE MNS)",
         "notes": "Students enrolled in MATH 1301 19 must also register for either MATH 1301 20 or MATH 1301 21.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "18",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "15",
         "wl_occupied": "1",
         "attributes": [
@@ -144349,7 +144349,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -149006,7 +149006,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "3",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -152439,7 +152439,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "36",
+        "enrolled": "35",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -152521,7 +152521,7 @@
         "notes": "Enrollment in this course is limited to students in the Doctor of Ministry degree program in integrative chaplaincy. Instruction is delivered online.",
         "status": "Open",
         "capacity": "34",
-        "enrolled": "30",
+        "enrolled": "31",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -156620,7 +156620,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "3",
+        "enrolled": "4",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -158004,7 +158004,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "24",
+        "enrolled": "23",
         "wl_capacity": "5",
         "wl_occupied": "1",
         "attributes": [
@@ -158886,7 +158886,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -159008,7 +159008,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "15",
         "wl_occupied": "1",
         "attributes": [
@@ -161099,7 +161099,7 @@
         "capacity": "28",
         "enrolled": "26",
         "wl_capacity": "12",
-        "wl_occupied": "11",
+        "wl_occupied": "10",
         "attributes": [
             "AXLE: Humanities and the Creative Arts"
         ],
@@ -161373,9 +161373,9 @@
         "requirements": "Not open to students who have earned credit for PHYS 1501 or 1901 without permission.",
         "description": "Normally accompanied by 1601L. Calculus-based introduction to general physics and its applications. Mechanics, heat, and sound. Potential majors are strongly advised to take MATH 1300 or a higher level calculus course. Prior study of calculus or concurrent enrollment in MATH 1200 or 1300 is expected. Serves as repeat credit for PHYS 1501. Not open to students who have earned credit for 1901 without permission. Credit for this course and 1901 will not exceed 5 hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. [3] (MNS) (LE MNS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "135",
-        "enrolled": "135",
+        "enrolled": "134",
         "wl_capacity": "30",
         "wl_occupied": "4",
         "attributes": [
@@ -161536,7 +161536,7 @@
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "30",
-        "wl_occupied": "25",
+        "wl_occupied": "26",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -161779,7 +161779,7 @@
         "capacity": "18",
         "enrolled": "18",
         "wl_capacity": "18",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -161941,7 +161941,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "12",
-        "wl_occupied": "10",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Math and Natural Sciences"
         ],
@@ -161978,11 +161978,11 @@
         "requirements": "Pre- or co-requisite 1501 or 1601. Not open to students who have earned credit for PHYS 1501L or 1901 without permission.",
         "description": "Laboratory to accompany Physics 1501 and Physics 1601. Satisfies the AXLE lab course requirement when completed with 1501 or 1601. Serves as repeat credit for PHYS 1501L. Not open to students who have earned credit for 1901 without permission. Credit for this course and 1901 will not exceed 5 credit hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. Pre- or co-requisite 1501 or 1601. [1] (No AXLE credit) (CORE: LB)",
         "notes": "The maximum enrollment is limited to 36 students due to classroom capacity. No additional seats will be made available.",
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "17",
+        "wl_occupied": "18",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -162173,7 +162173,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "14",
+        "wl_occupied": "15",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -162299,7 +162299,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "15",
+        "wl_occupied": "16",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -162582,7 +162582,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "15",
+        "wl_occupied": "16",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -163136,7 +163136,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "135",
-        "enrolled": "135",
+        "enrolled": "134",
         "wl_capacity": "40",
         "wl_occupied": "30",
         "attributes": [
@@ -167634,7 +167634,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "35",
         "wl_occupied": "0",
         "attributes": [
@@ -168125,7 +168125,7 @@
         "capacity": "28",
         "enrolled": "28",
         "wl_capacity": "10",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "Eligible for National Security"
         ],
@@ -168392,7 +168392,7 @@
         "capacity": "28",
         "enrolled": "28",
         "wl_capacity": "10",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "Eligible for National Security"
         ],
@@ -168524,7 +168524,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "4",
+        "wl_occupied": "5",
         "attributes": [
             "Eligible for Undergraduate Business Minor"
         ],
@@ -171259,7 +171259,7 @@
         "notes": "1. MAcc & MBA Students Only 2. No JD/MSF Students",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "70",
+        "enrolled": "71",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -176370,7 +176370,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "12",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: International Cultures",
             "CORE: B-Systemic & Structural Reasoning",
@@ -180591,7 +180591,7 @@
         "capacity": "0",
         "enrolled": "18",
         "wl_capacity": "50",
-        "wl_occupied": "22",
+        "wl_occupied": "21",
         "attributes": [
             "Additional fees associated with travel/accomodatn",
             "Travel: Travel Fee Applies",
@@ -186053,7 +186053,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "59",
+        "enrolled": "58",
         "wl_capacity": "50",
         "wl_occupied": "3",
         "attributes": [
@@ -186220,7 +186220,7 @@
         "capacity": "18",
         "enrolled": "18",
         "wl_capacity": "18",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -188370,7 +188370,7 @@
         "capacity": "76",
         "enrolled": "76",
         "wl_capacity": "15",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -188567,7 +188567,7 @@
         "capacity": "19",
         "enrolled": "18",
         "wl_capacity": "4",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -200601,7 +200601,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "30",
+        "enrolled": "31",
         "wl_capacity": "12",
         "wl_occupied": "1",
         "attributes": [
@@ -201241,7 +201241,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "40",
         "wl_occupied": "0",
         "attributes": [
@@ -210441,7 +210441,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "7",
+        "enrolled": "6",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -215311,7 +215311,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "3",
+        "enrolled": "2",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -221415,7 +221415,7 @@
         "capacity": "18",
         "enrolled": "17",
         "wl_capacity": "5",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": null,
         "meeting_days": [
             "TR"
@@ -223093,7 +223093,7 @@
         "capacity": "30",
         "enrolled": "28",
         "wl_capacity": "20",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "Immersion: Experiential"
         ],
@@ -224616,7 +224616,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "10",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: History and Culture of the United States",
             "CORE: C-Cultural & Interpretive Investigation",
@@ -225308,7 +225308,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "18",
+        "enrolled": "17",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -225349,7 +225349,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "19",
+        "enrolled": "20",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -225427,7 +225427,7 @@
         "notes": null,
         "status": "Closed",
         "capacity": "35",
-        "enrolled": "49",
+        "enrolled": "48",
         "wl_capacity": "10",
         "wl_occupied": "10",
         "attributes": null,
