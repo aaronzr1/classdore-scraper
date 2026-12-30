@@ -2009,7 +2009,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -4815,7 +4815,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "20",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "15",
         "wl_occupied": "1",
         "attributes": [
@@ -5055,7 +5055,7 @@
         "capacity": "20",
         "enrolled": "23",
         "wl_capacity": "15",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -5975,7 +5975,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "4",
+        "enrolled": "5",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -6692,9 +6692,9 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "20",
-        "enrolled": "21",
+        "enrolled": "22",
         "wl_capacity": "12",
-        "wl_occupied": "1",
+        "wl_occupied": "0",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -6780,7 +6780,7 @@
         "notes": "Full course title: Social Impact Design & Evaluation Project Implementation. Permission is required to enroll in this course.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "8",
+        "enrolled": "7",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -9590,7 +9590,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "30",
+        "enrolled": "29",
         "wl_capacity": "6",
         "wl_occupied": "1",
         "attributes": [
@@ -11466,9 +11466,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "25",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "15",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -25724,7 +25724,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "35",
         "wl_occupied": "1",
         "attributes": [
@@ -27577,7 +27577,7 @@
         "notes": "In this service-learning course, you will tutor a middle-school student in math and dive into cognitive science research on mathematics thinking, learning and teaching. This combination of readings and tutoring is meant to cultivate an understanding of what children know about mathematics and how they learn about it. Note: Some days, we will meet at John Early Middle School to tutor students during our regular class time (carpooling will be arranged).\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -30994,7 +30994,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "36",
-        "enrolled": "33",
+        "enrolled": "34",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -38368,11 +38368,11 @@
         "requirements": "",
         "description": "This course offers a broad overview of the dynamic, complex, and vast world of sports business. Students will explore the economic, financial, legal, and social factors that shape the industry, from professional leagues and franchises to athletes' rights and other emerging trends. Through interactive lectures, case studies, guest speakers, and real-world simulations, you will gain insight into the diverse business operations that fuel the global sports phenomenon. [1.5]",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "6",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "Eligible for Undergraduate Business Minor",
             "Eligible for the Sports and Society Minor"
@@ -46842,7 +46842,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.\n         \n            \n            Full topic: Aerosol Science and Engineering. The course will introduce key concepts of aerosol science and engineering and the fundamentals of particulate matter transport, formation and growth in natural and engineered systems.  Application areas covered will include nanoparticle technology, advanced materials, energy and environment, and other innovative domains.",
         "status": "Open",
         "capacity": "12",
-        "enrolled": "2",
+        "enrolled": "3",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -54818,7 +54818,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "130",
-        "enrolled": "130",
+        "enrolled": "129",
         "wl_capacity": "50",
         "wl_occupied": "12",
         "attributes": [
@@ -57047,7 +57047,7 @@
         "capacity": "25",
         "enrolled": "25",
         "wl_capacity": "5",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": null,
         "meeting_days": [
             "R"
@@ -58132,7 +58132,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "12",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "12",
         "wl_occupied": "1",
         "attributes": [
@@ -66461,7 +66461,7 @@
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "20",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "R"
@@ -83604,11 +83604,11 @@
         "requirements": "",
         "description": "Attention, pattern recognition, knowledge representation, language, reasoning, and human intelligence. [3] (SBS) (CORE B) (LE SBS)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "50",
         "enrolled": "50",
         "wl_capacity": "12",
-        "wl_occupied": "12",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -91381,9 +91381,9 @@
         "requirements": "Prerequisite: MATH 1100, MATH 1200, or MATH 1300. Not open to students who have earned credit for ECON 1510.",
         "description": "The use of quantitative data in understanding economic phenomena. Probability, sampling, inference, and regression analysis. Not open to students who have earned credit for 1510. Total credit for this course and 1510 will not exceed 3 credit hours. Credit hours reduced from second course taken (or from test or transfer credit) as appropriate. Prerequisite: Math 1100, 1200, or 1300. [3] (SBS) (CORE LB) (LE SBS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "40",
-        "enrolled": "40",
+        "enrolled": "39",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -93458,7 +93458,7 @@
         "capacity": "12",
         "enrolled": "12",
         "wl_capacity": "3",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": null,
         "meeting_days": [
             "W"
@@ -95073,7 +95073,7 @@
         "capacity": "10",
         "enrolled": "7",
         "wl_capacity": "10",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -103850,7 +103850,7 @@
         "notes": null,
         "status": "Closed",
         "capacity": "15",
-        "enrolled": "16",
+        "enrolled": "15",
         "wl_capacity": "10",
         "wl_occupied": "10",
         "attributes": [
@@ -112972,9 +112972,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "25",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "20",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -118002,7 +118002,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "30",
+        "enrolled": "31",
         "wl_capacity": "15",
         "wl_occupied": "1",
         "attributes": [
@@ -126608,9 +126608,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "15",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -127886,9 +127886,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Closed",
+        "status": "Open",
         "capacity": "15",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -141052,9 +141052,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "16",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "12",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -147137,9 +147137,9 @@
         "requirements": "Freshmen, Sophomores, Juniors registration groups",
         "description": "Introduction to the processes of human development and how such development can be influenced. Emphasis is placed on social development and implications for solving personal and professional problems. The course focuses on late adolescent and young adult development. [3]",
         "notes": "Open to all FR, SO, and JR. Not open to SR. Students must also enroll in a Wednesday discussion section, HOD 1250-02, -03, -04, -05, -06, -07, -08, or -17.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "80",
-        "enrolled": "79",
+        "enrolled": "80",
         "wl_capacity": "20",
         "wl_occupied": "13",
         "attributes": [
@@ -150854,7 +150854,7 @@
         "requirements": "Freshmen, Sophomores, Juniors registration groups",
         "description": "Designed to improve the student's ability to analyze behavioral patterns in groups such as leadership, conflict, and decision making and group roles. The student is expected to improve his/her abilities by effective participation in the group as well as in written analyses. Problems for analysis are drawn from events in the group and from theoretical readings. [3]",
         "notes": "Open to all SO, JR and non-HOD FR. Not open to Seniors. Lab days for this class are on Thursdays - if you are a student athlete that travels on multiple Thursdays, please do not enroll. LAB ABSENCES CANNOT BE ACCOMMODATED.",
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "30",
         "enrolled": "29",
         "wl_capacity": "15",
@@ -152439,7 +152439,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "35",
+        "enrolled": "34",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -161099,7 +161099,7 @@
         "capacity": "28",
         "enrolled": "26",
         "wl_capacity": "12",
-        "wl_occupied": "10",
+        "wl_occupied": "11",
         "attributes": [
             "AXLE: Humanities and the Creative Arts"
         ],
@@ -162775,11 +162775,11 @@
         "requirements": "Pre- or co-requisite 1501 or 1601. Not open to students who have earned credit for PHYS 1501L or 1901 without permission.",
         "description": "Laboratory to accompany Physics 1501 and Physics 1601. Satisfies the AXLE lab course requirement when completed with 1501 or 1601. Serves as repeat credit for PHYS 1501L. Not open to students who have earned credit for 1901 without permission. Credit for this course and 1901 will not exceed 5 credit hours. Credit reduced from second course taken (or test or transfer credit) as appropriate. Pre- or co-requisite 1501 or 1601. [1] (No AXLE credit) (CORE: LB)",
         "notes": "The maximum enrollment is limited to 36 students due to classroom capacity. No additional seats will be made available.",
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "17",
+        "wl_occupied": "18",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -163136,7 +163136,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "135",
-        "enrolled": "135",
+        "enrolled": "134",
         "wl_capacity": "40",
         "wl_occupied": "29",
         "attributes": [
@@ -172150,11 +172150,11 @@
         "requirements": "Prerequisite: NSC 1400.",
         "description": "Discovery and development of novel medicines for neurological and psychiatric illness. History of drug discovery, target identification and validation, and medicinal chemistry. In vitro high-throughput screening, drug metabolism, and pharmacokinetics. Prerequisite: NSC 1400 (formerly 2201). [3] (MNS)",
         "notes": "Course open to Juniors or Seniors only.",
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "10",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Math and Natural Sciences"
         ],
@@ -178807,7 +178807,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "16",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -180355,7 +180355,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "120",
-        "enrolled": "107",
+        "enrolled": "106",
         "wl_capacity": "35",
         "wl_occupied": "2",
         "attributes": null,
@@ -181921,7 +181921,7 @@
         "notes": "Social media's role in health communication, health promotion, and public health. Health information creation, dissemination, and engagement across digital platforms. Audience characteristics, health literacy, platform design, misinformation, ethics, equity, and health outcomes. Evaluation and creation of evidence-based health communication for diverse audiences.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "32",
+        "enrolled": "31",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -182667,7 +182667,7 @@
         "notes": "Seats are reserved for freshmen and sophomores. Reservations will be released during open enrollment.\n         \n            \n            NSC 1400 pre-req not required. Email program admin and/or Dr. Popp for registration issues.\n         \n            \n            Mathematical, programming, and data science foundations for modern neuroscience, including introductory programming in Python. Computational concepts across scales, from neurons and networks to behavior, with connections to artificial intelligence. Designed for students with no prior computational experience.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "13",
+        "enrolled": "12",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -183348,7 +183348,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "70",
-        "enrolled": "24",
+        "enrolled": "23",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -187815,9 +187815,9 @@
         "requirements": "Freshmen, Sophomores, Juniors registration groups",
         "description": "Introduction to the processes of human development and how such development can be influenced. Emphasis is placed on social development and implications for solving personal and professional problems. The course focuses on late adolescent and young adult development. [3]",
         "notes": "Open to all FR, SO, and JR. Not open to SR. Students must also enroll be enrolled in HOD 1250-01.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "10",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "2",
         "wl_occupied": "0",
         "attributes": [
@@ -189389,7 +189389,7 @@
         "capacity": "76",
         "enrolled": "76",
         "wl_capacity": "15",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -190177,11 +190177,11 @@
         "requirements": "",
         "description": "This course offers an introduction to social science research methods covering qualitative and quantitative approaches. Students will develop the ability to critically analyze research studies as well as collaborate with others to conduct studies of their own, reporting their results in a professional format. [3]",
         "notes": "Not open to first-year students. All seats are reserved for HOD SO, JR and SR majors and minors until open enrollment, then open to all SO, JR, SR. Students must also be enrolled in HOD 2500-06.",
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "19",
         "enrolled": "19",
         "wl_capacity": "3",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -193614,7 +193614,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -195803,7 +195803,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "50",
-        "enrolled": "40",
+        "enrolled": "41",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -211996,9 +211996,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "40",
-        "enrolled": "39",
+        "enrolled": "40",
         "wl_capacity": "12",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Next Steps Eligible"
@@ -225062,7 +225062,7 @@
         "notes": "Second course in statistics for undergraduates. Multi factor analysis of variance designs (including repeated measures), and goodness of fit and contingency analyses.\n         \n            \n            Prerequisite: PSY-PC 2110 or PSY 2100. [3]",
         "status": "Open",
         "capacity": "104",
-        "enrolled": "68",
+        "enrolled": "69",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
