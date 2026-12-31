@@ -8012,7 +8012,7 @@
         "capacity": "18",
         "enrolled": "18",
         "wl_capacity": "5",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": null,
         "meeting_days": [
             "R"
@@ -11429,7 +11429,7 @@
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "40",
-        "wl_occupied": "15",
+        "wl_occupied": "14",
         "attributes": null,
         "meeting_days": [
             "F"
@@ -13447,7 +13447,7 @@
         "notes": "Enrollment limited to freshmen, sophomores, and juniors during initial registration. Seniors will be permitted to register for DS 1000 after the initial registration period has ended. There is no guarantee that there will be seats in the course after initial registration.",
         "status": "Open",
         "capacity": "60",
-        "enrolled": "55",
+        "enrolled": "54",
         "wl_capacity": "100",
         "wl_occupied": "0",
         "attributes": [
@@ -14083,7 +14083,7 @@
         "notes": "Enrollment limited to freshmen, sophomores, and juniors during initial registration. Seniors will be permitted to register for DS 1000 after the initial registration period has ended. There is no guarantee that there will be seats in the course after initial registration.",
         "status": "Open",
         "capacity": "60",
-        "enrolled": "27",
+        "enrolled": "28",
         "wl_capacity": "75",
         "wl_occupied": "0",
         "attributes": [
@@ -23578,7 +23578,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -26851,9 +26851,9 @@
         "requirements": "Prerequisite: one of BME 3200, DS 1000, DS 2100, ECON 1500, ECON 1510, MATH 1010, MATH 1011, MATH 2810, MATH 2820, MATH 2821, PSY 2100, PSY-PC 2110, or SOC 2100.",
         "description": "(Previously BUS 2700) Provides an overview of operations in both service and manufacturing organizations. Process analysis, queuing, inventory management, quality management, lean operations, and optimization. Prerequisite: one of BME 3200, DS 1000, DS 2100, ECON 1500, ECON 1510, MATH 1010, MATH 1011, MATH 2810, MATH 2820, MATH 2821, PSY 2100, PSY-PC 2110, or SOC 2100. [1.5]",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "60",
-        "enrolled": "60",
+        "enrolled": "59",
         "wl_capacity": "6",
         "wl_occupied": "2",
         "attributes": [
@@ -26934,7 +26934,7 @@
         "notes": "Total class capacity is 36 with seats reserved for students interested in the VU-NYC program for Fall 2027. If the course appears closed and the total class capacity has not been reached, please contact engineering oas@vanderbilt.edu for permission to enroll in this course if you are applying for the VU-NYC program.",
         "status": "Open",
         "capacity": "28",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "16",
         "wl_occupied": "2",
         "attributes": [
@@ -37849,7 +37849,7 @@
         "notes": "Course only open to students in the Online Masters in Engineering Management program.\n         \n            \n            Optional Thursday evening class meeting times.",
         "status": "Open",
         "capacity": "17",
-        "enrolled": "3",
+        "enrolled": "2",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -66576,7 +66576,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -69412,7 +69412,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -81345,7 +81345,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "50",
+        "enrolled": "49",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -83250,7 +83250,7 @@
         "capacity": "18",
         "enrolled": "18",
         "wl_capacity": "5",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": null,
         "meeting_days": [
             "MW"
@@ -83735,7 +83735,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "27",
+        "enrolled": "26",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -90852,7 +90852,7 @@
         "requirements": "",
         "description": "Theory and practice of communicating science to general audiences. Public speaking and communicating in other media. Problems of audience analysis, content, organization, delivery, and language. [3] (CORE A, B) (LE: SBS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "20",
         "enrolled": "19",
         "wl_capacity": "10",
@@ -94557,7 +94557,7 @@
         "capacity": "0",
         "enrolled": "23",
         "wl_capacity": "50",
-        "wl_occupied": "7",
+        "wl_occupied": "6",
         "attributes": [
             "Additional fees associated with travel/accomodatn",
             "Travel: Travel Fee Applies",
@@ -96727,7 +96727,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "18",
-        "wl_occupied": "7",
+        "wl_occupied": "8",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97127,7 +97127,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "36",
-        "wl_occupied": "12",
+        "wl_occupied": "11",
         "attributes": [
             "CORE: LB-Inquiry Lab"
         ],
@@ -97665,11 +97665,11 @@
         "requirements": "",
         "description": "(Previously BUS 2600) Success in business is driven by providing goods and services that consumers need and want. This course covers how to achieve such success through analyses of companies, customers, and competitors, and making the right decisions regarding what products to offer, and how to price, promote, and distribute them. Course content spans a wide variety of settings including consumer goods, hi-tech, and service firms, and puts a particular emphasis on digital marketing opportunities and the evolving role of social media.  [1.5]",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "60",
-        "enrolled": "59",
+        "enrolled": "60",
         "wl_capacity": "6",
-        "wl_occupied": "6",
+        "wl_occupied": "4",
         "attributes": [
             "Eligible for Undergraduate Business Minor",
             "Next Steps Eligible"
@@ -97747,11 +97747,11 @@
         "requirements": "",
         "description": "(Previously BUS 2600) Success in business is driven by providing goods and services that consumers need and want. This course covers how to achieve such success through analyses of companies, customers, and competitors, and making the right decisions regarding what products to offer, and how to price, promote, and distribute them. Course content spans a wide variety of settings including consumer goods, hi-tech, and service firms, and puts a particular emphasis on digital marketing opportunities and the evolving role of social media.  [1.5]",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "6",
-        "wl_occupied": "6",
+        "wl_occupied": "5",
         "attributes": [
             "Eligible for Undergraduate Business Minor",
             "Next Steps Eligible"
@@ -111950,7 +111950,7 @@
         "capacity": "25",
         "enrolled": "26",
         "wl_capacity": "20",
-        "wl_occupied": "6",
+        "wl_occupied": "7",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -114188,7 +114188,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "32",
-        "enrolled": "22",
+        "enrolled": "21",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -117648,7 +117648,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "25",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -127349,7 +127349,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "200",
-        "enrolled": "162",
+        "enrolled": "163",
         "wl_capacity": "50",
         "wl_occupied": "0",
         "attributes": [
@@ -130091,7 +130091,7 @@
         "capacity": "25",
         "enrolled": "26",
         "wl_capacity": "20",
-        "wl_occupied": "3",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -137162,11 +137162,11 @@
         "requirements": "Prerequisite: Not open to students who have earned credit for BUS 1350 without permission, as students will forfeit credit hours.",
         "description": "(Previously BUS 2100) Emphasis on mandated corporate disclosure. Economic concepts that guide the development and use of accounting conventions as well as the institutional context that disciplines producers and users. Not open to students who have earned credit for BUS 1350 without permission, as students will forfeit credit hours. Serves as repeat credit for BUS 1350. [1.5]",
         "notes": null,
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "60",
         "enrolled": "60",
         "wl_capacity": "6",
-        "wl_occupied": "5",
+        "wl_occupied": "6",
         "attributes": [
             "Eligible for Undergraduate Business Minor"
         ],
@@ -143497,9 +143497,9 @@
         "requirements": "A&S Sophomore, Junior, Senior, or transfer students only. Max 2 course enrollments",
         "description": "Topics vary.  Courses in this series explore big questions and complex problems from a variety of disciplinary perspectives. As part of the new A&S College Core, Exploratory Core courses are designed for the second year, are broad in topic, and help students discover paths to new interests and more specialized study. Students are limited to two completions of CORE 2500. Limited to A&S students. Not open to freshmen. [3]",
         "notes": "FULL TITLE: \"Myth and its Afterlives\" DESCRIPTION: In this course we will explore a series of Greek myths and the literary, artistic and broader cultural variations these myths have generated over time. We will consider how these narratives were uniquely constructed in their original context, and how artists, authors, philosophers, poets and scientists have molded, altered, transformed, broken, and reconfigured them in later places and periods, such as the Renaissance, Early Modern, and Modern eras. In doing so, we will seek answers to the following questions: Why is myth a useful or productive tool for making sense of the world, in particular in pondering the problems and challenges faced by humanity? How do distinct iterations of these myths represent universal human experiences, such as war and political conflict, love, the divine, familial relationships, creativity, social differences, and death? How do the broader social and historical circumstances of their production inform their shape and their message? How do these myths and their reception continue to inform our vision and understanding of contemporary life? What are the limitations to considering human culture through a mythic lens? CAPACITY TAGS: A,C. DEPARTMENT CREDIT: Available for elective credit in Classical and Religious Studies Major/Minor.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "25",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -143717,7 +143717,7 @@
         "capacity": "36",
         "enrolled": "39",
         "wl_capacity": "20",
-        "wl_occupied": "3",
+        "wl_occupied": "4",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -143846,7 +143846,7 @@
         "capacity": "18",
         "enrolled": "20",
         "wl_capacity": "15",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -144103,7 +144103,7 @@
         "notes": "FULL TITLE: \"Creative Industries: Rock Stars, Artists, and Influencers\" DESCRIPTION: This course examines the dynamics involved in the creation, production, and reception of creative products such as music, film, and novels. The course offers a broad overview of the roots of mass culture, cultural change, and the career of creative products, drawing on sociological and interdisciplinary readings about art, culture, organizations, and the economy. CAPACITY TAGS: B,C. DEPARTMENT CREDIT: Available for credit as SOC 3210. No credit for students wo have already taken SOC 3210.",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -145108,7 +145108,7 @@
         "notes": "FULL TITLE: \"Bigger: Issues in Scaling Brains, Bodies and Other Complex Systems\" DESCRIPTION: Does bigger always mean better and more capable? What are the costs and benefits of scaling the size of brains, bodies, and other complex systems such as artificial networks, communities, cities? These are crucial issues in a world that values relentless growth. This Exploratory Core course addresses the question of how biological and non-biological complex systems scale, using brains, bodies, artificial networks and cities as case studies. Scaling is the consequence of growth, and so students will learn to think about the various intersecting issues pertaining to size-related properties of systems as well as to growth itself, including supply, function, capacity, potential and limitations. CAPACITY TAGS: B,C. DEPARTMENT CREDIT: Available for elective credit in Psychology and Neuroscience major/minor.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "7",
+        "enrolled": "6",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -155755,7 +155755,7 @@
         "capacity": "96",
         "enrolled": "85",
         "wl_capacity": "12",
-        "wl_occupied": "7",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -156081,7 +156081,7 @@
         "capacity": "24",
         "enrolled": "25",
         "wl_capacity": "12",
-        "wl_occupied": "1",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -159550,7 +159550,7 @@
         "capacity": "72",
         "enrolled": "72",
         "wl_capacity": "12",
-        "wl_occupied": "4",
+        "wl_occupied": "3",
         "attributes": null,
         "meeting_days": [
             "T"
@@ -159746,7 +159746,7 @@
         "notes": "Required to register for 1602 lecture, discussion, and 1602L.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "96",
-        "enrolled": "90",
+        "enrolled": "89",
         "wl_capacity": "12",
         "wl_occupied": "3",
         "attributes": null,
@@ -159980,7 +159980,7 @@
         "notes": "Required to register for 1602 lecture, discussion, and 1602L\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "65",
+        "enrolled": "66",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -160369,9 +160369,9 @@
         "requirements": "",
         "description": "Leadership lessons for life and work. Reflections on character, virtue, and practical wisdom. Humanistic and social scientific theories of individual and social flourishing. Broad perspectives from visiting speakers. [3] (HCA) (CORE C, E) (LE: HFA)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "150",
-        "enrolled": "150",
+        "enrolled": "149",
         "wl_capacity": "15",
         "wl_occupied": "7",
         "attributes": [
@@ -168392,7 +168392,7 @@
         "capacity": "28",
         "enrolled": "28",
         "wl_capacity": "10",
-        "wl_occupied": "2",
+        "wl_occupied": "3",
         "attributes": [
             "Eligible for National Security"
         ],
@@ -168524,7 +168524,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "5",
+        "wl_occupied": "4",
         "attributes": [
             "Eligible for Undergraduate Business Minor"
         ],
@@ -168563,7 +168563,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "28",
-        "enrolled": "20",
+        "enrolled": "21",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -168646,7 +168646,7 @@
         "notes": "What is a \"great\" work? Why does it endure over centuries? What is its contemporary relevance? These are some of the questions that will inform our readings of German authors from the Middle Ages to the present. Approaching texts from the twelfth-century epic poem The Nibelungenlied to authors in contemporary Germany, we will examine traditions of German narrative and drama, observing how notions of heroism, choice, death, and war change radically over time; how humor, violence, and love play different roles in stories; and how literary works both reflect their historical circumstances and transcend them to offer orientation to readers in far different situations. We will consider translation, adaptation, parody, and canonization as literary processes, as well. The authors we will read include Goethe, Jean Paul, Georg B\u00fcchner, Franz Kafka, Heiner M\u00fcller, Elfriede Jelinek, and others.\n         \n            \n            Knowledge of German is not required; we texts will be available in English translation. Taught in English. [3] (INT)",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "27",
+        "enrolled": "26",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -180591,7 +180591,7 @@
         "capacity": "0",
         "enrolled": "18",
         "wl_capacity": "50",
-        "wl_occupied": "21",
+        "wl_occupied": "20",
         "attributes": [
             "Additional fees associated with travel/accomodatn",
             "Travel: Travel Fee Applies",
@@ -180908,7 +180908,7 @@
         "capacity": "24",
         "enrolled": "22",
         "wl_capacity": "5",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "TR"
@@ -183515,7 +183515,7 @@
         "capacity": "32",
         "enrolled": "32",
         "wl_capacity": "12",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Undergraduate Business Minor"
@@ -199156,7 +199156,7 @@
         "capacity": "20",
         "enrolled": "20",
         "wl_capacity": "20",
-        "wl_occupied": "15",
+        "wl_occupied": "14",
         "attributes": [
             "AXLE: 2000-level and above W course",
             "AXLE: Humanities and the Creative Arts",
@@ -200286,7 +200286,7 @@
         "notes": "Course only open to students in the Online Masters in Engineering Management program\n         \n            \n            Optional Wednesday evening class meeting times",
         "status": "Open",
         "capacity": "17",
-        "enrolled": "4",
+        "enrolled": "3",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -200719,9 +200719,9 @@
         "requirements": "",
         "description": "Contemporary challenges in leading change in organizations and building effective management teams. The context and dynamics of negotiation; components, structure, and management of negotiations; and varying requirements across the spectrum of negotiation types. [3] (SBS)",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "32",
-        "enrolled": "31",
+        "enrolled": "32",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -215991,7 +215991,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "16",
+        "enrolled": "17",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -216656,7 +216656,7 @@
         "capacity": "50",
         "enrolled": "50",
         "wl_capacity": "40",
-        "wl_occupied": "27",
+        "wl_occupied": "28",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: D-Data Literacy & Computational Thinking",
@@ -220367,7 +220367,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "25",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -221415,7 +221415,7 @@
         "capacity": "18",
         "enrolled": "17",
         "wl_capacity": "5",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": null,
         "meeting_days": [
             "TR"
