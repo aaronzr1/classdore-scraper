@@ -5135,7 +5135,7 @@
         "notes": "Robot Motion Planning and Optimal Control. Theoretical and algorithmic foundations of robot motion planning, drawing on AI, optimal control, and operations research, with applications in autonomous vehicles, surgical robotics, and humanoid manipulation. Assignments require implementing algorithms and written analysis. Background in linear algebra, probability, graph algorithms, and programming expected.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "10",
+        "enrolled": "11",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -9836,7 +9836,7 @@
         "capacity": "5",
         "enrolled": "0",
         "wl_capacity": "5",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -10916,7 +10916,7 @@
         "capacity": "235",
         "enrolled": "235",
         "wl_capacity": "100",
-        "wl_occupied": "13",
+        "wl_occupied": "14",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "CORE: B-Systemic & Structural Reasoning",
@@ -16366,7 +16366,7 @@
         "notes": "The Cognitive Science of Learning and Development Research Forum serves as a venue for delivering and hosting research presentations relevant to cognitive science, learning and development hosted by graduate students and faculty within the Psychological Sciences program, as well as researchers from other departments and Universities. May be repeated for credit. This is a 1 credit year-long course. Students register for 0 credit hours in the Fall and 1 credit hour in the Spring.",
         "status": "Open",
         "capacity": "40",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": null,
@@ -16774,7 +16774,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "12",
-        "enrolled": "9",
+        "enrolled": "8",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -17137,7 +17137,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "14",
-        "enrolled": "3",
+        "enrolled": "4",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -17220,7 +17220,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "21",
+        "enrolled": "22",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -21892,7 +21892,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "17",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -41714,7 +41714,7 @@
         "notes": "FULL TITLE: \"The United States and Vietnam War\" DEPARTMENT CREDIT: Available for elective credit in History credit and National Security major/minor. No credit for students who have already taken HIST 1740\n         \n            \n            Eligible for Exploratory Core - CORE 2500",
         "status": "Open",
         "capacity": "60",
-        "enrolled": "54",
+        "enrolled": "55",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -42886,7 +42886,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "15",
-        "enrolled": "9",
+        "enrolled": "10",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -43564,7 +43564,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "140",
-        "enrolled": "66",
+        "enrolled": "67",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -43688,7 +43688,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "16",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -43895,7 +43895,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "16",
-        "enrolled": "11",
+        "enrolled": "10",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -57045,9 +57045,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "25",
-        "enrolled": "24",
+        "enrolled": "25",
         "wl_capacity": "5",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "R"
@@ -80666,7 +80666,7 @@
         "capacity": "125",
         "enrolled": "125",
         "wl_capacity": "25",
-        "wl_occupied": "20",
+        "wl_occupied": "19",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Medical School Catalog",
@@ -132289,7 +132289,7 @@
         "notes": "This is an advanced course on algebraic number theory. The course will start by introducing the structure of a number field, including its ring of integers, the unit group, and the factorization of elements and ideals. Then we will define the ideal class group and prove the class number is finite. We will study the unit group and prove Dirichlet's unit theorem. The course will conclude with the structure of local and global fields, including a discussion of CM fields, global function fields, and cyclotomic fields. Prerequisites: Math 4301 or Math 3800 and Math 3300\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "7",
+        "enrolled": "8",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
@@ -143206,7 +143206,7 @@
         "notes": "FULL TITLE: \"How to Survive a Warming Planet: Understanding Climate Mitigation, Adaptation, and Resilience\" DESCRIPTION: The course moves beyond climate change science or impacts of the climate crisis to examine existing and potential climate policy responses, and their social, environmental, and ethical dimensions. Drawing from social science, public health, and environmental science fields, students will take a comparative, case-based approach to understanding policies of climate mitigation, adaptation, and resilience across the world. Exploring different nations, regions, and global efforts to reduce emissions and adapt to climate impacts, students will learn about how government, corporations, and civil society shape climate action and how to evaluate climate policies for their social and environmental impacts. Policies of particular interest may include but are not limited to systems of climate governance, finance, energy transitions, disaster preparedness, food system and water sustainability, and urban planning. CAPACITY TAGS: B,E. DEPARTMENT CREDIT: Available for elective credit in Climate and Environmental Studies major/minor.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "21",
+        "enrolled": "20",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -145195,7 +145195,7 @@
         "notes": "FULL TITLE: \"Black Theater in America\" DESCRIPTION: Using the ten plays of August Wilsons Pittsburgh cycle as roadmap and 18th century productions of Shakespeare by African-Americans as a starting point, this course will focus on the ecology of Black Theater in America. CAPACITY TAGS: A,C. DEPARTMENT CREDIT: Available for elective credit in African American and Diaspora Studies, American Studies, Art, Cinema and Media Arts, or English major/minor.",
         "status": "Open",
         "capacity": "35",
-        "enrolled": "23",
+        "enrolled": "22",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -146388,7 +146388,7 @@
         "capacity": "15",
         "enrolled": "15",
         "wl_capacity": "10",
-        "wl_occupied": "7",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: 2000-level and above W course",
             "AXLE: Humanities and the Creative Arts",
@@ -154586,9 +154586,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "40",
-        "enrolled": "39",
+        "enrolled": "40",
         "wl_capacity": "18",
-        "wl_occupied": "9",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "Eligible for Public Policy Studies"
@@ -158132,11 +158132,11 @@
         "requirements": "",
         "description": "Philosophical questions concerning the nature, possibility, and ethics of artificial intelligence. [3] (HCA) (CORE B, D) (LE HFA)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "10",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: B-Systemic & Structural Reasoning",
@@ -160373,7 +160373,7 @@
         "capacity": "150",
         "enrolled": "150",
         "wl_capacity": "15",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: C-Cultural & Interpretive Investigation",
@@ -161536,7 +161536,7 @@
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "30",
-        "wl_occupied": "26",
+        "wl_occupied": "27",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -163138,7 +163138,7 @@
         "capacity": "135",
         "enrolled": "135",
         "wl_capacity": "40",
-        "wl_occupied": "28",
+        "wl_occupied": "29",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "LE: MNS-Math and Natural Sciences"
@@ -168646,7 +168646,7 @@
         "notes": "What is a \"great\" work? Why does it endure over centuries? What is its contemporary relevance? These are some of the questions that will inform our readings of German authors from the Middle Ages to the present. Approaching texts from the twelfth-century epic poem The Nibelungenlied to authors in contemporary Germany, we will examine traditions of German narrative and drama, observing how notions of heroism, choice, death, and war change radically over time; how humor, violence, and love play different roles in stories; and how literary works both reflect their historical circumstances and transcend them to offer orientation to readers in far different situations. We will consider translation, adaptation, parody, and canonization as literary processes, as well. The authors we will read include Goethe, Jean Paul, Georg B\u00fcchner, Franz Kafka, Heiner M\u00fcller, Elfriede Jelinek, and others.\n         \n            \n            Knowledge of German is not required; we texts will be available in English translation. Taught in English. [3] (INT)",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -171064,7 +171064,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "50",
+        "enrolled": "51",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": null,
@@ -192865,7 +192865,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "27",
+        "enrolled": "26",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": null,
@@ -193261,7 +193261,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "27",
+        "enrolled": "28",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -200761,9 +200761,9 @@
         "requirements": "",
         "description": "Contemporary challenges in leading change in organizations and building effective management teams. The context and dynamics of negotiation; components, structure, and management of negotiations; and varying requirements across the spectrum of negotiation types. [3] (SBS)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "32",
-        "enrolled": "32",
+        "enrolled": "31",
         "wl_capacity": "12",
         "wl_occupied": "2",
         "attributes": [
@@ -218377,7 +218377,7 @@
         "notes": "We will choose a well-known open problem in geometric group theory, learn the necessary mathematical background, and then see whether we can make some progress by building a multi-agent proof system and analyzing its output.",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "7",
+        "enrolled": "8",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": null,
