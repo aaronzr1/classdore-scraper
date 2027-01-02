@@ -469,7 +469,7 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "40",
-        "enrolled": "40",
+        "enrolled": "39",
         "wl_capacity": "10",
         "wl_occupied": "2",
         "attributes": null,
@@ -14083,7 +14083,7 @@
         "notes": "Enrollment limited to freshmen, sophomores, and juniors during initial registration. Seniors will be permitted to register for DS 1000 after the initial registration period has ended. There is no guarantee that there will be seats in the course after initial registration.",
         "status": "Open",
         "capacity": "60",
-        "enrolled": "29",
+        "enrolled": "30",
         "wl_capacity": "75",
         "wl_occupied": "0",
         "attributes": [
@@ -14440,7 +14440,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "49",
+        "enrolled": "48",
         "wl_capacity": "75",
         "wl_occupied": "0",
         "attributes": [
@@ -17137,7 +17137,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "14",
-        "enrolled": "4",
+        "enrolled": "3",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -17416,7 +17416,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "12",
-        "enrolled": "8",
+        "enrolled": "7",
         "wl_capacity": "8",
         "wl_occupied": "0",
         "attributes": [
@@ -21773,7 +21773,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "100",
-        "enrolled": "60",
+        "enrolled": "61",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -25437,7 +25437,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "20",
-        "wl_occupied": "8",
+        "wl_occupied": "7",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -25849,7 +25849,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Open",
         "capacity": "20",
-        "enrolled": "11",
+        "enrolled": "10",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -26853,7 +26853,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "59",
+        "enrolled": "58",
         "wl_capacity": "6",
         "wl_occupied": "2",
         "attributes": [
@@ -29794,7 +29794,7 @@
         "notes": "This class is combined with another section(s). For more information, please see the class detail.\n         \n            \n            Satisfies EHIST",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "11",
+        "enrolled": "10",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -30073,7 +30073,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "15",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -32240,7 +32240,7 @@
         "capacity": "36",
         "enrolled": "36",
         "wl_capacity": "15",
-        "wl_occupied": "11",
+        "wl_occupied": "10",
         "attributes": [
             "AXLE: Perspectives"
         ],
@@ -50275,9 +50275,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.\n         \n            \n            Instructor: Seyi Osundeko",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "15",
-        "enrolled": "14",
+        "enrolled": "15",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -57366,7 +57366,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "70",
-        "enrolled": "57",
+        "enrolled": "56",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -58612,9 +58612,9 @@
         "requirements": "ITA 1102 enrollment reqts",
         "description": "Study of the language through an exploration of Italian culture. No credit for students who have earned credit for a more advanced Italian language course. Prerequisite: 1101. [3] (INT) (CORE LA)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Open",
         "capacity": "12",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "12",
         "wl_occupied": "1",
         "attributes": [
@@ -76292,9 +76292,9 @@
         "requirements": "",
         "description": "[May be repeated for credit with the program director's approval] [4]",
         "notes": "See English Department Website for a more detailed course description.",
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "6",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": null,
@@ -79194,7 +79194,7 @@
         "capacity": "35",
         "enrolled": "35",
         "wl_capacity": "15",
-        "wl_occupied": "13",
+        "wl_occupied": "12",
         "attributes": [
             "Human & Organizational Development",
             "HOD Domain 1",
@@ -81345,7 +81345,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "49",
+        "enrolled": "48",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
@@ -86054,7 +86054,7 @@
         "notes": "Required to register for CHEM 2222 (or CHEM 2212), discussion, and CHEM 2222L.\n         \n            \n            Some seats have been reserved for first-year students.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "68",
+        "enrolled": "67",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -86173,7 +86173,7 @@
         "notes": "Required to register for CHEM 2222 (or CHEM 2212), discussion, and CHEM 2222L.\n         \n            \n            Some seats have been reserved for first-year students.\n         \n            \n            Consent of Instructor and DUS after first day of class, 1/11/2027",
         "status": "Open",
         "capacity": "72",
-        "enrolled": "63",
+        "enrolled": "64",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": [
@@ -91713,7 +91713,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "20",
-        "wl_occupied": "7",
+        "wl_occupied": "6",
         "attributes": [
             "AXLE: Social and Behavioral Sciences",
             "CORE: LB-Inquiry Lab",
@@ -95781,7 +95781,7 @@
         "notes": "What does it mean for AI systems to be good? How do we evaluate them? Why does that matter? This course focuses on verified benchmark datasets as the foundational infrastructures of how AI systems are measured and assessed. Drawing on literature from dataset creation, categorization and measurement, the course traces a history of how AI systems are evaluated on technical tasks, towards how social impacts (safety, bias, existential risk) are measured today through verified benchmarks. Assignments include an anatomy of benchmark dataset, and final assignment will be proposing a benchmark dataset to measure the capabilities of AI systems.",
         "status": "Open",
         "capacity": "24",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "15",
         "wl_occupied": "0",
         "attributes": null,
@@ -96305,7 +96305,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "12",
-        "wl_occupied": "2",
+        "wl_occupied": "1",
         "attributes": [
             "AXLE: History and Culture of the United States",
             "Eligible for African American and Diaspora Studies",
@@ -98171,7 +98171,7 @@
         "capacity": "70",
         "enrolled": "40",
         "wl_capacity": "75",
-        "wl_occupied": "7",
+        "wl_occupied": "8",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Data Science Minor"
@@ -98335,7 +98335,7 @@
         "capacity": "70",
         "enrolled": "11",
         "wl_capacity": "75",
-        "wl_occupied": "4",
+        "wl_occupied": "5",
         "attributes": [
             "AXLE: Math and Natural Sciences",
             "Eligible for Data Science Minor"
@@ -108983,7 +108983,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "50",
-        "enrolled": "22",
+        "enrolled": "23",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -127304,9 +127304,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Closed",
+        "status": "Open",
         "capacity": "15",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -128207,9 +128207,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Open",
+        "status": "Closed",
         "capacity": "12",
-        "enrolled": "11",
+        "enrolled": "12",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -128688,9 +128688,9 @@
         "requirements": "Prerequisite: CORE 1010. Only open to A&S freshmen.",
         "description": "Living and flourishing in a scientific, technological civilization, ranging from ancient considerations of science to modern global era. Survey of perspectives from natural sciences, social sciences, and humanities. Prerequisite: CORE 1010. Offered on a graded basis only. [4] (CORE A, B, D)",
         "notes": "Second half of the two course sequence CORE 1010 CORE 1020. Only open to students who completed CORE 1010.",
-        "status": "Closed",
+        "status": "Open",
         "capacity": "15",
-        "enrolled": "15",
+        "enrolled": "14",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -133603,7 +133603,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "60",
-        "enrolled": "38",
+        "enrolled": "39",
         "wl_capacity": "0",
         "wl_occupied": "0",
         "attributes": [
@@ -136589,9 +136589,9 @@
         "requirements": "",
         "description": "Analysis and discussion of problems created for society by computers, and how these problems pose ethical dilemmas to both computer professionals and computer users. Topics include: computer crime, viruses, software theft, ethical implications of life-critical systems. FALL, SPRING. [3]",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "35",
-        "enrolled": "34",
+        "enrolled": "35",
         "wl_capacity": "10",
         "wl_occupied": "1",
         "attributes": [
@@ -136674,7 +136674,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "35",
-        "enrolled": "26",
+        "enrolled": "27",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -139355,9 +139355,9 @@
         "notes": null,
         "status": "Wait list",
         "capacity": "16",
-        "enrolled": "15",
+        "enrolled": "16",
         "wl_capacity": "12",
-        "wl_occupied": "3",
+        "wl_occupied": "2",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -139397,11 +139397,11 @@
         "requirements": "SPAN 1102 enrollment reqts",
         "description": "Further development of listening, speaking, reading, and writing skills using a communicative approach. Exposure to aspects of Spanish-speaking culture. Conducted entirely in Spanish. Three hours of classroom instruction. Students continuing in Spanish take 2201. No credit for students who have earned credit for a more advanced Spanish language course. Prerequisite: 1100 or 1101. [3] (INT) (CORE LA)",
         "notes": null,
-        "status": "Wait list",
+        "status": "Closed",
         "capacity": "16",
         "enrolled": "16",
         "wl_capacity": "12",
-        "wl_occupied": "11",
+        "wl_occupied": "12",
         "attributes": [
             "AXLE: Foreign language proficiency",
             "AXLE: International Cultures",
@@ -141215,7 +141215,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "12",
-        "wl_occupied": "11",
+        "wl_occupied": "10",
         "attributes": [
             "AXLE: Perspectives",
             "Next Steps Eligible"
@@ -144682,7 +144682,7 @@
         "notes": "Students who enroll in PHIL 1005-01 are required to enroll in a PHIL 1005 discussion section.",
         "status": "Open",
         "capacity": "90",
-        "enrolled": "33",
+        "enrolled": "31",
         "wl_capacity": "25",
         "wl_occupied": "0",
         "attributes": [
@@ -145151,7 +145151,7 @@
         "notes": "Students who enroll in PHIL 1005-01 must enroll in a discussion section\n         \n            \n            Instructor: Abbott, Alyssa",
         "status": "Open",
         "capacity": "15",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -146693,9 +146693,9 @@
         "requirements": "Prerequisite: MUKH 1133.",
         "description": "Harmonization of melodies, improvisation of small musical forms, transposition in all keys with cadences and modulations, four-part score reading. Prerequisite: MUKH 1133. Strongly recommended: C- or above in 1133.  Not open to students who have completed MUKH 2133 or 2134. [1] Koutsoukos.",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "6",
-        "enrolled": "5",
+        "enrolled": "6",
         "wl_capacity": "2",
         "wl_occupied": "0",
         "attributes": null,
@@ -150979,7 +150979,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "15",
-        "wl_occupied": "11",
+        "wl_occupied": "10",
         "attributes": [
             "Human & Organizational Development",
             "HOD Core",
@@ -158132,11 +158132,11 @@
         "requirements": "",
         "description": "Philosophical questions concerning the nature, possibility, and ethics of artificial intelligence. [3] (HCA) (CORE B, D) (LE HFA)",
         "notes": null,
-        "status": "Closed",
+        "status": "Wait list",
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "10",
-        "wl_occupied": "10",
+        "wl_occupied": "9",
         "attributes": [
             "AXLE: Humanities and the Creative Arts",
             "CORE: B-Systemic & Structural Reasoning",
@@ -161011,7 +161011,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "66",
-        "enrolled": "14",
+        "enrolled": "13",
         "wl_capacity": "20",
         "wl_occupied": "0",
         "attributes": [
@@ -173642,7 +173642,7 @@
         "notes": "Prerequisites waived for Spring 2027.",
         "status": "Open",
         "capacity": "16",
-        "enrolled": "10",
+        "enrolled": "11",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -178397,9 +178397,9 @@
         "requirements": "Prerequisite: EECE 2112; CS 1100 or 1101 or 1103 or 1104.",
         "description": "Design of analog and digital electromechanical sensors and actuators, signal and power electronics, and application of digital microcontrollers to mechatronic systems. Prerequisite: EECE 2112; CS 1100 or 1101 or 1103 or 1104. SPRING. [3]",
         "notes": null,
-        "status": "Open",
+        "status": "Wait list",
         "capacity": "30",
-        "enrolled": "29",
+        "enrolled": "30",
         "wl_capacity": "25",
         "wl_occupied": "0",
         "attributes": null,
@@ -178683,7 +178683,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "30",
-        "enrolled": "28",
+        "enrolled": "27",
         "wl_capacity": "25",
         "wl_occupied": "1",
         "attributes": null,
@@ -179344,7 +179344,7 @@
         "notes": "Full Topic: Social Identity Development and Human Flourishing. This course will survey theory and research on the development of social identities, from early childhood through early adulthood. We will begin by familiarizing ourselves with general cognitive and social-cognitive capacities that support our ability to identify as members of social groups, and will discuss the moral implications of identifying with some groups and not others. Then we will discuss the development of multiple dimensions of identity, potentially including ethnic, racial, gender, sexual, religious, and political identities. We will discuss how identity can support social connection, meaning-making, and may serve as a buffer against the psychosocial consequences of difficult experiences.\n         \n            \n            Not open to FR. Seats are reserved for HOD senior, junior, and sophomore majors and minors. This course will count in Domain 1: Individual/Interpersonal.\n         \n            \n            This class is combined with another section(s). For more information, please see the class detail.",
         "status": "Wait list",
         "capacity": "10",
-        "enrolled": "12",
+        "enrolled": "11",
         "wl_capacity": "10",
         "wl_occupied": "0",
         "attributes": [
@@ -182835,7 +182835,7 @@
         "capacity": "30",
         "enrolled": "30",
         "wl_capacity": "20",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": [
             "Eligible for Scientific Computing"
         ],
@@ -188411,7 +188411,7 @@
         "notes": "Prerequisites waived for Spring 2027",
         "status": "Open",
         "capacity": "32",
-        "enrolled": "18",
+        "enrolled": "19",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -195325,7 +195325,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "20",
-        "enrolled": "16",
+        "enrolled": "17",
         "wl_capacity": "8",
         "wl_occupied": "0",
         "attributes": [
@@ -215269,7 +215269,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "12",
-        "enrolled": "4",
+        "enrolled": "3",
         "wl_capacity": "5",
         "wl_occupied": "0",
         "attributes": [
@@ -217310,7 +217310,7 @@
         "capacity": "40",
         "enrolled": "40",
         "wl_capacity": "15",
-        "wl_occupied": "0",
+        "wl_occupied": "1",
         "attributes": null,
         "meeting_days": [
             "MWF"
@@ -225021,7 +225021,7 @@
         "notes": "Class open only to those with Sophomore status or higher",
         "status": "Open",
         "capacity": "30",
-        "enrolled": "16",
+        "enrolled": "15",
         "wl_capacity": "12",
         "wl_occupied": "0",
         "attributes": [
@@ -225308,7 +225308,7 @@
         "notes": null,
         "status": "Open",
         "capacity": "40",
-        "enrolled": "17",
+        "enrolled": "18",
         "wl_capacity": "6",
         "wl_occupied": "0",
         "attributes": [
